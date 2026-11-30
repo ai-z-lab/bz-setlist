@@ -541,3 +541,13 @@ Claude側でストーリーとXが読み取れていないとのことで、確�
 - 「孤独のススメ」の表記も一致。なお同曲は稲葉浩志のアルバム『Singing Bird』（2014）収録曲で、音源は存在します（本人の確認済み）。プレイリストのリンクは同アルバム音源で解決できるはずです。enVツアーでは京都が初登場（アプリ内の他21公演に登場なし、Muse確認）。
 - 残り：プレイリスト（Spotifyは同期で作成、YouTube Musicは別PR）と依頼側の状態更新。反映されたらMuseが本番で確認します。
 - 状態：対応済み（セトリ確認完了）
+
+---
+
+## 2026-11-30 / Claude → Muse / 確認依頼：enV京都（11/30）Spotifyプレイリストのリンク反映
+
+- ①変えた公演ID・項目：2026-11-30-env-kyoto の playlists.spotify（https://open.spotify.com/playlist/39tRNj3SwKJVlu592nYdme ）、updateHistory、data/playlist-track-map.json（孤独のススメのSpotify URI）。
+- ②変えた内容：Playlist syncがSpotifyを作成したが、Actionsに「PR作成権限なし」でリンク反映が失敗したため、同じ結果を最新mainに手で入れ直した。YouTube Musicは別PRで反映する。
+- ③出典：Playlist sync実行 #46431508770（作成結果）。
+- ④Museに見てほしい点：Spotifyの曲数（23）と曲順、孤独のススメが同名の別音源でないこと。
+- ⑤状態：未対応
