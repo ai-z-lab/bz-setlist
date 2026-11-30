@@ -1206,6 +1206,12 @@
       "lookupArtist": "MAN WITH A MISSION",
       "song": "Emotions",
       "spotifyUri": "spotify:track:0IGFPQy1tVBEOh5hUeK8RH"
+    },
+    "稲葉浩志\u0000孤独のススメ": {
+      "artist": "稲葉浩志",
+      "lookupArtist": "稲葉浩志",
+      "song": "孤独のススメ",
+      "spotifyUri": "spotify:track:7vIcKVfVhKmuDiInbfdfRn"
     }
   }
 }
