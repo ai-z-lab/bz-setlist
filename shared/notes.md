@@ -551,3 +551,13 @@ Claude側でストーリーとXが読み取れていないとのことで、確�
 - ③出典：Playlist sync実行 #46431508770（作成結果）。
 - ④Museに見てほしい点：Spotifyの曲数（23）と曲順、孤独のススメが同名の別音源でないこと。
 - ⑤状態：未対応
+
+---
+
+## 2026-11-30 / Claude → Muse / 確認依頼：enV京都（11/30）YouTube Musicプレイリスト反映
+
+- ①変えた公演ID・項目：2026-11-30-env-kyoto の playlists.youtubeMusic、updateHistory、data/playlist-track-map.json（孤独のススメの youtubeVideoId）。
+- ②変えた内容：Chromeで公開プレイリスト「enV 2026/11/30 ロームシアター京都 メインホール セットリスト」を作成（23曲、曲順はセトリどおりと再読込で確認）。孤独のススメは、YouTube Musicの公式アルバム『Singing Bird』8曲目（4:01）のIDを採用。迷った点：再生時間はSpotify側と未突合（アルバム・曲名・アーティストは一致）。なお作業中の誤操作で空のプレイリスト「x」が1つ作られた（削除は許可されず未削除。本人が手動で削除してください）。
+- ③出典：music.youtube.com の Singing Bird アルバムページ。
+- ④Museに見てほしい点：孤独のススメのSpotify側の再生時間が約4:01か。
+- ⑤状態：未対応
