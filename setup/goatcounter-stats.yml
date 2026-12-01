@@ -1,0 +1,42 @@
+name: GoatCounter daily stats
+
+on:
+  schedule:
+    - cron: "30 14 * * *" # 日本時間 23:30
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: 取り直す日付(YYYY-MM-DD、空白区切り)。空なら昨日と今日
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goatcounter-stats
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch stats
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          DATES: ${{ github.event.inputs.dates }}
+        run: node scripts/fetch-goatcounter-stats.mjs $DATES
+      - name: Commit if changed
+        run: |
+          [ -d stats ] || { echo "stats なし(トークン未設定)"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "アクセス数を自動取得"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

@@ -1,0 +1,52 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { jstDate, jstDayRange, fetchDayStats } from '../scripts/fetch-goatcounter-stats.mjs';
+
+test('日本時間の日付と範囲', () => {
+  assert.equal(jstDate(new Date('2026-12-01T15:30:00Z')), '2026-12-02');
+  assert.deepEqual(jstDayRange('2026-12-01'), { start: '2026-11-30T15:00:00Z', end: '2026-12-01T15:00:00Z' });
+});
+
+test('API の結果をまとめる(ページ送り・イベント分け・プレイリスト集計)', async () => {
+  const calls = [];
+  const json = (body) => ({ ok: true, status: 200, json: async () => body, text: async () => '' });
+  const fetchImpl = async (url, opts) => {
+    calls.push(url);
+    assert.equal(opts.headers.Authorization, 'Bearer t');
+    const u = new URL(url);
+    if (u.pathname.endsWith('/stats/total')) return json({ total: 432, total_events: 12 });
+    if (u.pathname.endsWith('/stats/toprefs')) return json({ stats: [{ name: 't.co', count: 50 }, { name: '', count: 300 }] });
+    if (u.pathname.endsWith('/stats/hits')) {
+      if (!u.searchParams.get('exclude_paths')) {
+        return json({ more: true, hits: [
+          { path_id: 1, path: '/bz-setlist/', title: 'top', event: false, count: 400 },
+          { path_id: 2, path: 'event-pl-spotify-x', title: 'pl', event: true, count: 5 },
+        ] });
+      }
+      assert.equal(u.searchParams.get('exclude_paths'), '1,2');
+      return json({ more: false, hits: [
+        { path_id: 3, path: 'event-plg-youtubeMusic-x', title: 'plg', event: true, count: 2 },
+        { path_id: 4, path: 'event-tab-cal', title: 'tab', event: true, count: 9 },
+      ] });
+    }
+    throw new Error('unexpected ' + url);
+  };
+  const r = await fetchDayStats('2026-12-01', { token: 't', fetchImpl, sleep: async () => {}, now: new Date('2026-12-01T14:30:00Z') });
+  assert.equal(r.visits, 432);
+  assert.equal(r.playlistClicks, 7);
+  assert.equal(r.pages.length, 1);
+  assert.equal(r.events.length, 3);
+  assert.equal(r.complete, false);
+  assert.equal(r.topReferrers[1].name, '(なし・直接)');
+  assert.equal(calls.length, 4);
+});
+
+test('トークンが無いときは何もせず正常終了する', () => {
+  const script = fileURLToPath(new URL('../scripts/fetch-goatcounter-stats.mjs', import.meta.url));
+  const env = { ...process.env };
+  delete env.GOATCOUNTER_TOKEN;
+  const out = execFileSync(process.execPath, [script], { env, encoding: 'utf8' });
+  assert.match(out, /スキップ/);
+});
