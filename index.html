@@ -676,6 +676,14 @@ function gcSend(name, title){
 }
 // 計測スクリプト(async)の読み込みが遅いと、すぐには送れない。渡せるまで0.5秒ごとに最大20秒待ち、
 // 渡せたときだけ onSent を呼ぶ(送れないまま「送信済み」にしない)。
+// 外部サイトを開くリンク用。クリックの瞬間に同期で送る(ページ移動・別タブで計測が消えないように)。
+function gcBeacon(name, title){
+ try{
+  const url = "https://bz-setlist.goatcounter.com/count?e=true&p="+encodeURIComponent("event-"+name)+"&t="+encodeURIComponent(title||name)+"&rnd="+Math.random().toString(36).slice(2);
+  if(navigator.sendBeacon && navigator.sendBeacon(url)) return;
+  new Image().src = url;
+ }catch(e){ gcSend(name, title); }
+}
 function gcEvent(name, title, onSent){
  let tries = 0;
  const attempt = () => {
@@ -899,7 +907,7 @@ function drawShow(id){
  const noteHtml=x=>x&&x.note?` <span class='muted'>（${escapeHtml(x.note)}）</span>`:"";
  const guestTableHtml=guestSongs.length?`<h3 class="setlistHead">ゲスト ${escapeHtml(guestSrc.artist)}${(s.id||id||"").includes("unite02")?"<span class='muted'>（当日の演奏順：ゲスト → B'z）</span>":""}</h3><table><thead><tr><th>曲順</th><th>曲名</th></tr></thead><tbody>${guestSongs.map((x,i)=>`<tr><td>${x.order||i+1}</td><td>${displaySongName(x.song)}${noteHtml(x)}</td></tr>`).join("")}</tbody></table>`:"";
  const __box=document.querySelector("#showBox"); __box.innerHTML=`<div class="card"><h2>${s.label} ${s.venue}</h2><div class="muted">${s.date} / ${s.area} / ${s.tour}</div>${shNoteHtml}${playlistHtml}${plNoteHtml}${guestHtml}${changesHtml}${guestTableHtml}${guestTableHtml?`<h3 class="setlistHead">B'z</h3>`:""}<table><thead><tr><th>曲順</th><th>曲名</th><th>区分</th></tr></thead><tbody>${Array.from({length:max},(_,i)=>{const x=r.find(y=>y.order===i+1)||{song:"",section:i>=18?"Encore":"Main"}; const changed=changes.some(c=>c.order===i+1); return `<tr class="${changed?'changedLine':''}"><td>${i+1}</td><td>${x.song?displaySongName(x.song)+noteHtml(x):"<span class='blank'>未入力</span>"}</td><td>${x.section||""}</td></tr>`}).join("")}</tbody></table></div>`;
- __box.querySelectorAll("a[data-gc]").forEach(a=>a.addEventListener("click",()=>gcEvent(a.dataset.gc,a.dataset.gcTitle)));
+ __box.querySelectorAll("a[data-gc]").forEach(a=>a.addEventListener("click",()=>gcBeacon(a.dataset.gc,a.dataset.gcTitle)));
 }
 function renderSongs(){
  const done=visibleShows().filter(s=>s.status==="入力済").length;
