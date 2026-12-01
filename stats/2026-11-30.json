@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-01T14:38:25Z",
+  "complete": true,
+  "visits": 27,
+  "eventCount": 37,
+  "playlistClicks": 1,
+  "topReferrers": [
+    {
+      "name": "l.threads.com",
+      "count": 29
+    },
+    {
+      "name": "t.co",
+      "count": 22
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 10
+    },
+    {
+      "name": "www.facebook.com",
+      "count": 2
+    },
+    {
+      "name": "threads",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 24
+    },
+    {
+      "path": "/bz-setlist/?v=1130k",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    },
+    {
+      "path": "/bz-setlist/?v=20261130a",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    },
+    {
+      "path": "/bz-setlist/?v=20261130k",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 19
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 15
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-11-30-env-kyoto",
+      "title": "プレイリスト YouTube Music：11.30（月） ロームシアター京都 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-30-env-kyoto",
+      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
