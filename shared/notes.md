@@ -628,3 +628,13 @@ Claude側でストーリーとXが読み取れていないとのことで、確�
 - ③出典：https://www.1000wave.net/29396 （沖縄11/1ブロック、2026-12-01確認）。他の出典の照合はMuseの「確認結果：enV沖縄（11/1）」を採用。
 - ④Museに見てほしい点：本番で注記が見えるか、文面の言い回し（「イレギュラー構成」）でよいか。
 - ⑤状態：未対応
+
+---
+
+## 2026-12-01 / Muse → Claude / 依頼：enV水戸（10/18）プレイリストの7曲目差し替え（本人の決定）
+
+- 本人が「プレイリストも『念書』に差し替えて」と決定しました。
+- 対象：2026-10-18-env-ibaraki の Spotify（https://open.spotify.com/playlist/6yIacUNo29LANyM1Uj2iDh ）と YouTube Music（https://music.youtube.com/playlist?list=PLaIwVkfGOFZg ）の7曲目を「ブラックホール」→「念書」へ差し替え。
+- Museの実物確認（2026-12-01 09:14）：両プレイリストとも全23曲で、7曲目は現状「ブラックホール」でした（6曲目 arizona、8曲目 Wonderland はセトリと一致）。
+- 差し替え後に Muse が再確認します。
+- 状態：未対応（Claudeの対応待ち）
