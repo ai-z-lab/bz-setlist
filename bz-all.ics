@@ -1187,6 +1187,21 @@ LOCATION:兵庫 2027/1/9(土)・10(日) GLION ARENA KOBE
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-30-radio-crazy-radipass-gold-4th-entry-start@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261130T000000
+DTEND;TZID=Asia/Tokyo:20261130T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD第4回
+ 受付開始
+DESCRIPTION:受付元：FM802 RADIPASS GOLD。会員向け抽選受付：2
+ 026/11/30 00:00～12/06 23:59。\n種別：受付開始\nアーティス
+ ト：Koshi Inaba\nツアー：FM802 ROCK FESTIVAL RADIO CRAZY 2026\nエ
+ リア：大阪\nURL：https://radiocrazy.fm/ticket/\n出典：B'zセッ
+ トリスト ai-z-lab.github.io/bz-setlist
+LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-30-env-kyoto-direct-sale-deadline@bz-setlist
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T150000
@@ -1215,6 +1230,24 @@ DESCRIPTION:OPEN 17:00 / START 18:00\n種別：公演\nアーティスト
  ア：京都\nURL：https://bz-vermillion.com/en5/\n出典：B'zセット
  リスト ai-z-lab.github.io/bz-setlist
 LOCATION:京都 京都ロームシアター メインホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-radio-crazy-official-final-entry-start@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261130T190000
+DTEND;TZID=Asia/Tokyo:20261130T190100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 オフィシャル
+ 最終受付開始
+DESCRIPTION:受付元：FM802 RADIO CRAZY／イープラス。オフィシ
+ ャル最終受付（抽選）：2026/11/30 19:00～12/06 23:59。結果
+ 発表日は未発表。対象券種：3DAYS・2DAYS・1DAY・ジュニア
+ 1DAY・グループサポート割。スマホからの申込みのみ、2
+ 枚以上は同行者の事前登録が必要。\n種別：受付開始\n
+ アーティスト：Koshi Inaba\nツアー：FM802 ROCK FESTIVAL RADIO CR
+ AZY 2026\nエリア：大阪\nURL：https://eplus.jp/radiocrazy2026/\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1414,6 +1447,37 @@ DESCRIPTION:OPEN 16:00 / START 17:00\n種別：公演\nアーティスト
  リスト ai-z-lab.github.io/bz-setlist
 LOCATION:香川 レクザムホール（香川県県民ホール）大ホ
  ール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-radio-crazy-radipass-gold-4th-entry-deadline@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261206T235900
+DTEND;TZID=Asia/Tokyo:20261207T000000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD第4回
+ 受付締切
+DESCRIPTION:受付元：FM802 RADIPASS GOLD。会員向け第4回抽選受
+ 付締切：2026/12/06 23:59。\n種別：受付締切\nアーティスト
+ ：Koshi Inaba\nツアー：FM802 ROCK FESTIVAL RADIO CRAZY 2026\nエリ
+ ア：大阪\nURL：https://radiocrazy.fm/ticket/\n出典：B'zセット
+ リスト ai-z-lab.github.io/bz-setlist
+LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-radio-crazy-official-final-entry-deadline@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261206T235900
+DTEND;TZID=Asia/Tokyo:20261207T000000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 オフィシャル
+ 最終受付締切
+DESCRIPTION:受付元：FM802 RADIO CRAZY／イープラス。オフィシ
+ ャル最終抽選受付締切：2026/12/06 23:59。結果発表日は未
+ 発表。\n種別：受付締切\nアーティスト：Koshi Inaba\nツア
+ ー：FM802 ROCK FESTIVAL RADIO CRAZY 2026\nエリア：大阪\nURL：http
+ s://eplus.jp/radiocrazy2026/\n出典：B'zセットリスト ai-z-lab.gith
+ ub.io/bz-setlist
+LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
