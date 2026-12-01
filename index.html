@@ -679,6 +679,10 @@ function gcSend(name, title){
 // 外部サイトを開くリンク用。クリックの瞬間に同期で送る(ページ移動・別タブで計測が消えないように)。
 function gcBeacon(name, title){
  try{
+  // count.js と同じ除外(計測オフ設定・ローカル・file:・iframe内)を守る
+  try{ if(localStorage.getItem("skipgc")==="t") return; }catch(e){}
+  if(location.protocol==="file:" || window!==window.parent) return;
+  if(/(localhost$|^127\.|^10\.|^172\.(1[6-9]|2[0-9]|3[0-1])\.|^192\.168\.|^0\.0\.0\.0$)/.test(location.hostname)) return;
   const url = "https://bz-setlist.goatcounter.com/count?e=true&p="+encodeURIComponent("event-"+name)+"&t="+encodeURIComponent(title||name)+"&rnd="+Math.random().toString(36).slice(2);
   if(navigator.sendBeacon && navigator.sendBeacon(url)) return;
   new Image().src = url;
