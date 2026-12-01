@@ -1,3 +1,4 @@
+# このファイルを .github/workflows/goatcounter-stats.yml に移すと毎日動きます(GitHubの画面で「名前を変えて保存」)。
 name: GoatCounter daily stats
 
 on:

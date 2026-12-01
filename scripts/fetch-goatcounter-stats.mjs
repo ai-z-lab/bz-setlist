@@ -81,7 +81,8 @@ export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms
     timezone: 'Asia/Tokyo',
     fetchedAt: now.toISOString().replace(/\.\d{3}Z$/, 'Z'),
     complete: now.getTime() >= new Date(range.end).getTime(),
-    visits: total.total ?? 0,
+    // total はイベント(ボタンのクリック等)を含むので、それを引いた数を訪問数にする
+    visits: Math.max(0, (total.total ?? 0) - (total.total_events ?? 0)),
     eventCount: total.total_events ?? 0,
     playlistClicks: sum(events.filter((h) => /^event-plg?-/.test(h.path))),
     topReferrers,
@@ -110,7 +111,11 @@ async function main() {
     console.log(`${day}: 訪問 ${data.visits} / プレイリストのクリック ${data.playlistClicks}`);
     if (!latest || day > latest.date) latest = data;
   }
-  if (latest) fs.writeFileSync(path.join(dir, 'latest.json'), JSON.stringify(latest, null, 2) + '\n');
+  // 過去の日付を取り直したときに latest.json を古い日へ戻さない
+  const latestFile = path.join(dir, 'latest.json');
+  let current = null;
+  try { current = JSON.parse(fs.readFileSync(latestFile, 'utf8')).date; } catch {}
+  if (latest && (!current || latest.date >= current)) fs.writeFileSync(latestFile, JSON.stringify(latest, null, 2) + '\n');
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

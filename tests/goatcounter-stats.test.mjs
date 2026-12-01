@@ -34,7 +34,7 @@ test('API の結果をまとめる(ページ送り・イベント分け・プレ
     throw new Error('unexpected ' + url);
   };
   const r = await fetchDayStats('2026-12-01', { token: 't', fetchImpl, sleep: async () => {}, now: new Date('2026-12-01T14:30:00Z') });
-  assert.equal(r.visits, 432);
+  assert.equal(r.visits, 420);
   assert.equal(r.playlistClicks, 7);
   assert.equal(r.pages.length, 1);
   assert.equal(r.events.length, 3);
