@@ -1,0 +1,121 @@
+// GoatCounter の API から日別のアクセス数を取り、stats/YYYY-MM-DD.json と stats/latest.json に書く。
+// 使い方: GOATCOUNTER_TOKEN=... node scripts/fetch-goatcounter-stats.mjs [YYYY-MM-DD ...]
+// 日付を省くと「日本時間の昨日と今日」を取る(昨日分は丸一日のデータで上書きされる)。
+// トークンが無いときは何もせず正常終了する。
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const API_BASE = 'https://bz-setlist.goatcounter.com/api/v0';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// 日本時間の YYYY-MM-DD
+export function jstDate(d = new Date()) {
+  return new Date(d.getTime() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+// 日本時間のその日 0:00〜翌日 0:00 を UTC の時刻で返す(API は1時間単位)
+export function jstDayRange(day) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) throw new Error(`日付の形式が違います: ${day}`);
+  const start = new Date(`${day}T00:00:00+09:00`);
+  const end = new Date(start.getTime() + 24 * 3600 * 1000);
+  const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
+  return { start: iso(start), end: iso(end) };
+}
+
+function makeGet(token, fetchImpl, sleep) {
+  return async function get(endpoint, params) {
+    const qs = new URLSearchParams(params).toString();
+    const url = `${API_BASE}${endpoint}?${qs}`;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const res = await fetchImpl(url, {
+        headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      });
+      if (res.status === 429) {
+        const wait = Number(res.headers?.get?.('X-Rate-Limit-Reset')) || 2;
+        await sleep(wait * 1000);
+        continue;
+      }
+      if (!res.ok) {
+        const body = await res.text().catch(() => '');
+        throw new Error(`GoatCounter API ${endpoint} が ${res.status} を返しました: ${body.slice(0, 200)}`);
+      }
+      await sleep(300); // 1秒4回までの制限に余裕を持たせる
+      return res.json();
+    }
+    throw new Error(`GoatCounter API ${endpoint} が混雑していて取れませんでした`);
+  };
+}
+
+export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), now = new Date() } = {}) {
+  const get = makeGet(token, fetchImpl, sleep);
+  const range = jstDayRange(day);
+
+  const total = await get('/stats/total', range);
+
+  // ページ・イベントごとの数。100件ずつ、取ったものを除外しながら全部取る。
+  const seen = new Map();
+  for (let page = 0; page < 50; page++) {
+    const params = { ...range, limit: '100' };
+    if (seen.size) params.exclude_paths = [...seen.keys()].join(',');
+    const r = await get('/stats/hits', params);
+    let added = 0;
+    for (const h of r.hits || []) {
+      if (seen.has(h.path_id)) continue;
+      seen.set(h.path_id, { path: h.path, title: h.title || '', event: !!h.event, count: h.count ?? 0 });
+      added++;
+    }
+    if (!r.more || added === 0) break;
+  }
+  const hits = [...seen.values()].sort((a, b) => b.count - a.count || a.path.localeCompare(b.path));
+
+  const refs = await get('/stats/toprefs', { ...range, limit: '20' });
+  const topReferrers = (refs.stats || []).map((s) => ({ name: s.name || '(なし・直接)', count: s.count ?? 0 }));
+
+  const pages = hits.filter((h) => !h.event);
+  const events = hits.filter((h) => h.event);
+  const sum = (list) => list.reduce((n, h) => n + h.count, 0);
+
+  return {
+    date: day,
+    timezone: 'Asia/Tokyo',
+    fetchedAt: now.toISOString().replace(/\.\d{3}Z$/, 'Z'),
+    complete: now.getTime() >= new Date(range.end).getTime(),
+    visits: total.total ?? 0,
+    eventCount: total.total_events ?? 0,
+    playlistClicks: sum(events.filter((h) => /^event-plg?-/.test(h.path))),
+    topReferrers,
+    pages,
+    events,
+  };
+}
+
+async function main() {
+  const token = process.env.GOATCOUNTER_TOKEN;
+  if (!token) {
+    console.log('GOATCOUNTER_TOKEN が未設定のため、取得をスキップしました(リポジトリの Secrets に登録すると動きます)。');
+    return;
+  }
+  const now = new Date();
+  const days = process.argv.slice(2).length
+    ? process.argv.slice(2)
+    : [jstDate(new Date(now.getTime() - 24 * 3600 * 1000)), jstDate(now)];
+
+  const dir = path.join(ROOT, 'stats');
+  fs.mkdirSync(dir, { recursive: true });
+  let latest = null;
+  for (const day of days) {
+    const data = await fetchDayStats(day, { token, now });
+    fs.writeFileSync(path.join(dir, `${day}.json`), JSON.stringify(data, null, 2) + '\n');
+    console.log(`${day}: 訪問 ${data.visits} / プレイリストのクリック ${data.playlistClicks}`);
+    if (!latest || day > latest.date) latest = data;
+  }
+  if (latest) fs.writeFileSync(path.join(dir, 'latest.json'), JSON.stringify(latest, null, 2) + '\n');
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((e) => {
+    console.error(e.message);
+    process.exit(1);
+  });
+}
