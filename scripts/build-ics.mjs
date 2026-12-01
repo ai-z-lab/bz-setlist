@@ -8,10 +8,11 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 export const FEEDS = [
-  { file: "bz-live.ics", name: "B'z 公演", types: ["live"] },
-  { file: "bz-ticket.ics", name: "B'z チケット", types: ["entry_start","entry_deadline","lottery_result","general_sale","resale","door_sale"] },
-  { file: "bz-goods.ics", name: "B'z グッズ", types: ["goods"] },
-  { file: "bz-all.ics", name: "B'z すべて", types: null }
+  // アプリのカレンダーの分類タブ（calendarEventCategory）と同じ分け方にする
+  { file: "bz-live.ics", name: "B'z ライブ日程", category: "live" },
+  { file: "bz-ticket.ics", name: "B'z チケット", category: "ticket" },
+  { file: "bz-goods.ics", name: "B'z グッズ", category: "goods" },
+  { file: "bz-all.ics", name: "B'z すべて", category: null }
 ];
 
 export function buildFeeds(htmlPath = path.join(root, "index.html")) {
@@ -22,7 +23,7 @@ export function buildFeeds(htmlPath = path.join(root, "index.html")) {
   const a = html.indexOf("const CALENDAR_TYPE_LABELS");
   const b = html.indexOf("function calendarIcsExportableEvents");
   if (a < 0 || b < 0) throw new Error("ICS生成の関数が見つかりません");
-  const api = new Function("data", html.slice(a, b) + ";return {calendarEvents, calendarIcsTiming, buildCalendarIcs};")(BZ);
+  const api = new Function("data", html.slice(a, b) + ";return {calendarEvents, calendarIcsTiming, buildCalendarIcs, calendarEventCategory};")(BZ);
   const dtstamp = `${String(BZ.updated || "2026-01-01").replace(/-/g, "")}T000000Z`;
   // 購読で古い予定が散らからないよう、データの更新日の30日前以降のものだけ入れる(実行日に依存しない)
   const cutoff = new Date(`${BZ.updated || "2026-01-01"}T00:00:00+09:00`);
@@ -31,7 +32,7 @@ export function buildFeeds(htmlPath = path.join(root, "index.html")) {
   const all = api.calendarEvents().filter(e => api.calendarIcsTiming(e) && (e.endDate || e.date) >= cutoffStr);
   const out = {};
   for (const f of FEEDS) {
-    const events = f.types ? all.filter(e => f.types.includes(e.type)) : all;
+    const events = f.category ? all.filter(e => api.calendarEventCategory(e) === f.category) : all;
     out[f.file] = api.buildCalendarIcs(events, { name: f.name, dtstamp });
   }
   return out;

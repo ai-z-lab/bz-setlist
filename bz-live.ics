@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//bz-setlist//calendar export//JA
 CALSCALE:GREGORIAN
-X-WR-CALNAME:B'z 公演
+X-WR-CALNAME:B'z ライブ日程
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Asia/Tokyo
@@ -17,6 +17,23 @@ TZOFFSETTO:+0900
 TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-10-13-tak-ikebe-special-exhibition@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261013T110000
+DTEND;TZID=Asia/Tokyo:20261013T110100
+SUMMARY:Tak Matsumoto⁠‌​‌⁠｜松本孝弘 実機特別展示（
+ イケシブ）
+DESCRIPTION:期間：2026/10/13〜11/1。11:00〜20:00。イケシブ入
+ 口で松本孝弘の実機を展示。10/13から1FでTMG Ⅲ SAYONARA CD
+ 入荷次第販売・先着特典あり（開始時刻未定）。\n種別
+ ：注意事項\nアーティスト：Tak Matsumoto\nツアー：Tak Matsu
+ moto Special Exhibition\nエリア：東京\n受付元：池部楽器店\n
+ URL：https://www.ikebe-gakki.com/blog/20261013-1101-tak-matsumoto/\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:東京 イケシブSHOWCASE
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-env-live-沖縄-沖縄コンベンションセンター-劇
  場棟@bz-setlist
@@ -287,6 +304,22 @@ DESCRIPTION:稲葉浩志の出演は17:35〜（11/11 公式発表）。イ
  io/bz-setlist
 LOCATION:千葉 幕張メッセ国際展示場1～11ホール・イベン
  トホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-nhk-kouhaku-koshi-inaba@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261231T192000
+DTEND;TZID=Asia/Tokyo:20261231T192100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜第77回NHK紅白歌合戦 稲葉浩
+ 志ソロ初出場
+DESCRIPTION:放送 19:20〜23:45（公式発表 11/13）。披露曲は特
+ 別企画で「タッチ」。稲葉浩志の出演順・出演時刻は
+ 未発表のため要確認。\n種別：注意事項\nアーティスト
+ ：Koshi Inaba\nツアー：第77回NHK紅白歌合戦\n受付元：公式
+ サイト\nURL：https://bz-vermillion.com/news/261113.html\n出典：B'z
+ セットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:NHK（放送）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
