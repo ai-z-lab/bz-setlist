@@ -118,9 +118,31 @@ async function main() {
   if (latest && (!current || latest.date >= current)) fs.writeFileSync(latestFile, JSON.stringify(latest, null, 2) + '\n');
 }
 
+// 失敗したときの切り分け用。公開ログに出るので、状態コードと「bz-setlist に権限があるか」だけを出す。
+async function diagnose(token) {
+  const h = { headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' } };
+  for (const ep of ['/me', '/sites', '/stats/total', '/stats/hits']) {
+    try {
+      const res = await fetch(`${API_BASE}${ep}`, h);
+      let note = '';
+      if (ep === '/sites' && res.ok) {
+        const body = await res.json().catch(() => ({}));
+        const codes = (body.sites || []).map((x) => x.code);
+        note = ` サイト数=${codes.length} bz-setlistあり=${codes.includes('bz-setlist')}`;
+      } else if (!res.ok) {
+        note = ' ' + (await res.text().catch(() => '')).slice(0, 120);
+      }
+      console.error(`診断 ${ep}: ${res.status}${note}`);
+    } catch (e) {
+      console.error(`診断 ${ep}: ${e.message}`);
+    }
+  }
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  main().catch((e) => {
+  main().catch(async (e) => {
     console.error(e.message);
+    if (process.env.GOATCOUNTER_TOKEN) await diagnose(process.env.GOATCOUNTER_TOKEN);
     process.exit(1);
   });
 }
