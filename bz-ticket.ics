@@ -1131,6 +1131,22 @@ LOCATION:千葉 幕張メッセ（稲葉浩志は12/29出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-env-arena-general-sale-tba@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20261223T000000
+DTEND;TZID=Asia/Tokyo:20261223T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 B'z TICKET リセ
+ ール 稼働予定
+DESCRIPTION:公式ツアーページ記載：アリーナ公演分のB'z T
+ ICKETリセールは2026/12/23(水)より稼働予定。一般発売は12/
+ 05 10:00（別項目）。\n種別：注意事項\nアーティスト：Ko
+ shi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\nURL：https:/
+ /bz-vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io
+ /bz-setlist
+LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-en-dome-bz-ticket-2-entry-start@bz-setlist
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Asia/Tokyo:20261225T120000
@@ -1348,6 +1364,20 @@ DESCRIPTION:一般発売に関する受付URL等は公式ページで案
  内予定。\n種別：一般発売\nアーティスト：Koshi Inaba\nツ
  アー：Koshi Inaba LIVE 2027 ～en-DOME～\nURL：https://bz-vermillion.
  com/en-dome/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-03-en-dome-bz-ticket-resale-start@bz-setlist
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Tokyo:20270803T000000
+DTEND;TZID=Asia/Tokyo:20270803T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜B'z TICKET リセール 稼働予定
+DESCRIPTION:公式ページ記載：B'z TICKETリセールは2027/8/3(火)
+ より稼働予定（全て抽選）。\n種別：注意事項\nアーテ
+ ィスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2027 ～en-DOME～\n
+ 受付元：B'z TICKET\nURL：https://bz-vermillion.com/en-dome/\n出典
+ ：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
