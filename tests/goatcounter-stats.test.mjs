@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { jstDate, jstDayRange, fetchDayStats } from '../scripts/fetch-goatcounter-stats.mjs';
+import { jstDate, jstDayRange, fetchDayStats, defaultDays } from '../scripts/fetch-goatcounter-stats.mjs';
 
 test('日本時間の日付と範囲', () => {
   assert.equal(jstDate(new Date('2026-12-01T15:30:00Z')), '2026-12-02');
@@ -49,4 +49,28 @@ test('トークンが無いときは何もせず正常終了する', () => {
   delete env.GOATCOUNTER_TOKEN;
   const out = execFileSync(process.execPath, [script], { env, encoding: 'utf8' });
   assert.match(out, /スキップ/);
+});
+
+test('日付を省いたとき：深夜は昨日だけ、正午以降は昨日と今日', () => {
+  assert.deepEqual(defaultDays(new Date('2026-12-02T15:20:00Z')), ['2026-12-02']); // 12/3 0:20
+  assert.deepEqual(defaultDays(new Date('2026-12-02T21:20:00Z')), ['2026-12-02']); // 12/3 6:20
+  assert.deepEqual(defaultDays(new Date('2026-12-02T14:30:00Z')), ['2026-12-01', '2026-12-02']); // 12/2 23:30
+});
+
+test('一時的な 404 は取り直す', async () => {
+  let n = 0;
+  const json = (body) => ({ ok: true, status: 200, json: async () => body, text: async () => '' });
+  const fetchImpl = async (url) => {
+    const u = new URL(url);
+    if (u.pathname.endsWith('/stats/total')) {
+      n++;
+      if (n === 1) return { ok: false, status: 404, json: async () => ({}), text: async () => '{"error":"not found"}' };
+      return json({ total: 10, total_events: 2 });
+    }
+    if (u.pathname.endsWith('/stats/toprefs')) return json({ stats: [] });
+    return json({ more: false, hits: [] });
+  };
+  const r = await fetchDayStats('2026-12-01', { token: 't', fetchImpl, sleep: async () => {} });
+  assert.equal(r.visits, 8);
+  assert.equal(n, 2);
 });
