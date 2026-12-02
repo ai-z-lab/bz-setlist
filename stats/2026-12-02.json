@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-02T16:03:37Z",
+  "complete": true,
+  "visits": 61,
+  "eventCount": 147,
+  "playlistClicks": 1,
+  "topReferrers": [
+    {
+      "name": "l.threads.com",
+      "count": 163
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 43
+    },
+    {
+      "name": "threads",
+      "count": 2
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 61
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 58
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 18
+    },
+    {
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
+      "event": true,
+      "count": 15
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 15
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-tour-FYOP naked",
+      "title": "ツアー：FYOP naked2026",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-tour-FYOP+",
+      "title": "ツアー：FYOP+2026",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tab-matrix",
+      "title": "タブ：マトリクス",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tour-FYOP",
+      "title": "ツアー：FYOP2025",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tab-dash",
+      "title": "タブ：Dashboard",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-pairs",
+      "title": "タブ：1日目/2日目比較",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-ALL",
+      "title": "カレンダー分類：すべて",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-cal-category-ticket",
+      "title": "カレンダー分類：チケット",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-11-30-env-kyoto",
+      "title": "プレイリスト YouTube Music：11.30（月） ロームシアター京都 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2021-09-18-unite01-osaka",
+      "title": "公演を表示：9.18（土）｜大阪｜大阪城ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2021-09-28-unite01-yokohama",
+      "title": "公演を表示：9.28（火）｜神奈川｜横浜アリーナ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-28-env-wakayama",
+      "title": "公演を表示：11.28（土）｜和歌山｜和歌山県民文化会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-all",
+      "title": "カレンダー購読：すべて",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-live",
+      "title": "カレンダー購読：公演",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-1CHANCE FESTIVAL 2026",
+      "title": "ツアー：1CHANCE FESTIVAL 20262026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-ULTRA MISSION",
+      "title": "ツアー：ULTRA MISSION2026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-UNITE #01",
+      "title": "ツアー：UNITE #012021",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-UNITE #02",
+      "title": "ツアー：UNITE #022025",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
