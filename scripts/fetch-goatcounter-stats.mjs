@@ -1,6 +1,7 @@
 // GoatCounter の API から日別のアクセス数を取り、stats/YYYY-MM-DD.json と stats/latest.json に書く。
 // 使い方: GOATCOUNTER_TOKEN=... node scripts/fetch-goatcounter-stats.mjs [YYYY-MM-DD ...]
-// 日付を省くと「日本時間の昨日と今日」を取る(昨日分は丸一日のデータで上書きされる)。
+// 日付を省くと、日本時間の正午より前は「昨日」だけ、正午以降は「昨日と今日」を取る
+// (深夜0時すぎの実行で、朝の報告用の latest.json が昨日の丸一日分になるように)。
 // トークンが無いときは何もせず正常終了する。
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,6 +13,13 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // 日本時間の YYYY-MM-DD
 export function jstDate(d = new Date()) {
   return new Date(d.getTime() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+// 日付を省いたときに取る日。正午前は昨日だけ(latest.json を昨日のままにする)。
+export function defaultDays(now = new Date()) {
+  const yesterday = jstDate(new Date(now.getTime() - 24 * 3600 * 1000));
+  const jstHour = new Date(now.getTime() + 9 * 3600 * 1000).getUTCHours();
+  return jstHour < 12 ? [yesterday] : [yesterday, jstDate(now)];
 }
 
 // 日本時間のその日 0:00〜翌日 0:00 を UTC の時刻で返す(API は1時間単位)
@@ -27,6 +35,7 @@ function makeGet(token, fetchImpl, sleep) {
   return async function get(endpoint, params) {
     const qs = new URLSearchParams(params).toString();
     const url = `${API_BASE}${endpoint}?${qs}`;
+    let lastError = '';
     for (let attempt = 0; attempt < 4; attempt++) {
       const res = await fetchImpl(url, {
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
@@ -36,6 +45,12 @@ function makeGet(token, fetchImpl, sleep) {
         await sleep(wait * 1000);
         continue;
       }
+      // 2026-12-01・02 に /stats/total が一時的に 404 を返し、取り直すと通った。404 も少し待って取り直す。
+      if (res.status === 404 && attempt < 3) {
+        lastError = `GoatCounter API ${endpoint} が 404 を返しました`;
+        await sleep(5000);
+        continue;
+      }
       if (!res.ok) {
         const body = await res.text().catch(() => '');
         throw new Error(`GoatCounter API ${endpoint} が ${res.status} を返しました: ${body.slice(0, 200)}`);
@@ -43,7 +58,7 @@ function makeGet(token, fetchImpl, sleep) {
       await sleep(300); // 1秒4回までの制限に余裕を持たせる
       return res.json();
     }
-    throw new Error(`GoatCounter API ${endpoint} が混雑していて取れませんでした`);
+    throw new Error(lastError || `GoatCounter API ${endpoint} が混雑していて取れませんでした`);
   };
 }
 
@@ -100,7 +115,7 @@ async function main() {
   const now = new Date();
   const days = process.argv.slice(2).length
     ? process.argv.slice(2)
-    : [jstDate(new Date(now.getTime() - 24 * 3600 * 1000)), jstDate(now)];
+    : defaultDays(now);
 
   const dir = path.join(ROOT, 'stats');
   fs.mkdirSync(dir, { recursive: true });
