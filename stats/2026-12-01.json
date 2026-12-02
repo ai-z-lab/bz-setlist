@@ -1,19 +1,19 @@
 {
   "date": "2026-12-01",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-01T14:40:19Z",
-  "complete": false,
-  "visits": 128,
-  "eventCount": 342,
+  "fetchedAt": "2026-12-02T16:04:12Z",
+  "complete": true,
+  "visits": 136,
+  "eventCount": 356,
   "playlistClicks": 3,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 380
+      "count": 400
     },
     {
       "name": "(なし・直接)",
-      "count": 73
+      "count": 75
     },
     {
       "name": "t.co",
@@ -29,7 +29,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 126
+      "count": 134
     },
     {
       "path": "/bz-setlist/?v=20261201a",
@@ -49,25 +49,25 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 115
+      "count": 123
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 40
+      "count": 42
     },
     {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
       "event": true,
-      "count": 34
+      "count": 36
     },
     {
       "path": "event-inapp-view",
       "title": "アプリ内ブラウザで表示",
       "event": true,
-      "count": 27
+      "count": 29
     },
     {
       "path": "event-tab-songs",
