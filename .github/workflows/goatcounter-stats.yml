@@ -4,6 +4,9 @@ name: GoatCounter daily stats
 on:
   schedule:
     - cron: "30 14 * * *" # 日本時間 23:30
+    - cron: "20 15 * * *" # 0:20 JST
+    - cron: "20 18 * * *" # 3:20 JST
+    - cron: "20 21 * * *" # 6:20 JST
   workflow_dispatch:
     inputs:
       dates:
