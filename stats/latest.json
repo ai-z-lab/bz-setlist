@@ -1,39 +1,35 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-03T21:00:55Z",
-  "complete": true,
-  "visits": 12,
-  "eventCount": 16,
+  "fetchedAt": "2026-12-04T08:45:16Z",
+  "complete": false,
+  "visits": 9,
+  "eventCount": 10,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 17
+      "count": 16
     },
     {
       "name": "l.threads.com",
-      "count": 7
+      "count": 2
     },
     {
-      "name": "t.co",
-      "count": 3
-    },
-    {
-      "name": "threads",
+      "name": "www.facebook.com",
       "count": 1
     }
   ],
   "pages": [
     {
-      "path": "/bz-setlist",
-      "title": "B'z Live Calendar & Setlist",
-      "event": false,
-      "count": 9
-    },
-    {
       "path": "/",
       "title": "B'z Live Setlist DB",
+      "event": false,
+      "count": 6
+    },
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
       "event": false,
       "count": 3
     }
@@ -43,35 +39,17 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 9
+      "count": 8
     },
     {
-      "path": "event-cal-category-ticket",
-      "title": "カレンダー分類：チケット",
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
       "event": true,
-      "count": 2
+      "count": 1
     },
     {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-cal-category-ALL",
-      "title": "カレンダー分類：すべて",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-cal-filter-type",
-      "title": "カレンダー絞り込み（種類）",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tab-shows",
-      "title": "タブ：セトリ（公演別）",
       "event": true,
       "count": 1
     }
