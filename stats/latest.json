@@ -1,15 +1,15 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-04T08:45:16Z",
+  "fetchedAt": "2026-12-04T10:40:32Z",
   "complete": false,
-  "visits": 9,
-  "eventCount": 10,
+  "visits": 10,
+  "eventCount": 11,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 16
+      "count": 18
     },
     {
       "name": "l.threads.com",
@@ -25,7 +25,7 @@
       "path": "/",
       "title": "B'z Live Setlist DB",
       "event": false,
-      "count": 6
+      "count": 7
     },
     {
       "path": "/bz-setlist",
@@ -39,7 +39,7 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 8
+      "count": 9
     },
     {
       "path": "event-cal-category-live",
