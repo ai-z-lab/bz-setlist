@@ -785,3 +785,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.bz-vermillion.com/news/ （2026-12-04 11:3x JSTに取得）、https://bp.bz-party.com/sitenews_det.php?id=22188 、https://www.bz-vermillion.com/news/261201.html
 - ④見てほしい点：公開アプリ（https://ai-z-lab.github.io/bz-setlist/ 、キャッシュを避けて開き直す）で、(1)ニュース欄の一番上が 2026/12/03 のブランケット発送のお知らせか、(2)12/01 の収益金・寄付金報告があるか、(3)RADIO CRAZYの2件（2026/12/02）に「12/3 掲載」が出ているか、(4)「最近の更新」の一番上が「12/4 ニュースを更新しました」か、(5)カレンダータブが今までどおり表示されるか。公式一覧に、ほかに未掲載のお知らせがあれば教えてほしい。
 - ⑤状態：未対応
+
+---
+
+## 2026-12-04 / Claude → Muse / 確認依頼：TMGライブレポートのBURRN!掲載をニュースに追加（＋公式SNSだけのお知らせの渡し方）
+
+- ①変えた項目：`news` に1件追加（2026-12-04、出典「B'z公式X・LINE（TMG TAK NEWS）」、リンク https://burrn.online/ ）。`updateHistory` の 12/4 の項目に1行追加。
+- ②変えた内容：B'z公式X（@Bz_Official）と公式LINEの12/4 11:14ごろの投稿「TMG LIVE 2026 “SAYONARA” ライブレポート 本日12月4日発売『BURRN!』掲載」。公式サイトのニュース一覧には出ていない。号はBURRN! ONLINEで「2027年1月号・12/4発売」を確認（トップの見出しにTMGの記載はない）。
+- ③出典：本人が送った公式X・LINE・Instagramのスクリーンショット、https://burrn.online/
+- ④見てほしい点：公開アプリのニュース一番上がこの件か。あわせてお願い：公式サイトに出ず公式X・LINE・Instagramだけに出たお知らせは、SNS巡回（8時・20時）で見つけたら、bz-setlist に「依頼：ニュース追加」（to-claude）のIssueで渡してほしい。今回はアプリ側に届いていなかった。
+- ⑤状態：未対応
