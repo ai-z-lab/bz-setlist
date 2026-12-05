@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-05T02:55:33Z",
+  "fetchedAt": "2026-12-05T21:57:48Z",
   "complete": true,
-  "visits": 13,
-  "eventCount": 15,
+  "visits": 15,
+  "eventCount": 25,
   "playlistClicks": 0,
   "topReferrers": [
     {
@@ -12,26 +12,26 @@
       "count": 21
     },
     {
-      "name": "l.threads.com",
-      "count": 6
+      "name": "t.co",
+      "count": 17
     },
     {
-      "name": "www.facebook.com",
-      "count": 1
+      "name": "l.threads.com",
+      "count": 2
     }
   ],
   "pages": [
     {
-      "path": "/",
-      "title": "B'z Live Setlist DB",
-      "event": false,
-      "count": 8
-    },
-    {
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 5
+      "count": 12
+    },
+    {
+      "path": "/",
+      "title": "B'z Live Setlist DB",
+      "event": false,
+      "count": 3
     }
   ],
   "events": [
@@ -39,11 +39,23 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 11
+      "count": 8
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 7
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
       "count": 2
     },
@@ -54,8 +66,26 @@
       "count": 1
     },
     {
-      "path": "event-tab-calendar",
-      "title": "タブ：カレンダー",
+      "path": "event-cal-category-ticket",
+      "title": "カレンダー分類：チケット",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-ics-one",
+      "title": "iPhoneのカレンダーに追加",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-18-env-hiroshima",
+      "title": "公演を表示：9.18（金）｜広島県｜広島文化学園HBGホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
       "event": true,
       "count": 1
     }
