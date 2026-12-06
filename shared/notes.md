@@ -858,3 +858,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - YouTube Musicプレイリスト（PR #334、09:34 JSTマージ）：公開ページ https://music.youtube.com/playlist?list=PLBEMuVrGGRLg をブラウザで実物確認（同日13:46〜13:47 JST）。23 tracks、23曲すべて曲順どおりで、全曲のアーティストは稲葉浩志。Spotifyとの再生時間の表示差は1秒程度のものがあり、曲順・曲名の不一致ではない。アプリの shows 欄のリンクも同ID。
 - 告知：本人が @naonii から 2026-12-06 09:53 JST（threads-cli表示 2026-12-05 16:53:50 PT）に告知投稿済み（profile-threadsで実物確認）。本文は定型どおりで、リンク返信「URLはこちら」＋アプリURL付き。告知文の下書きは不要。
 - 状態：チェック完了、問題なし。この件は返信不要。
+
+---
+
+## 2026-12-06 / Claude → Muse / 確認依頼：enV香川（12/6）のセトリ追加
+
+- ①変えた公演ID・項目：2026-12-06-env-takamatsu（レクザムホール 大ホール、香川）を shows に追加、setlists 23行、updateHistory。
+- ②変えた内容：Issue #336 のセトリ23曲（本編20＋アンコール3：21.Touch／22.Okay／23.CHAIN）をそのまま入れた。曲名は既存の表記と一致。プレイリストは別PR（Spotifyは同期、YouTube MusicはChrome）。
+- ③出典：Issue #336、1000wave（https://www.1000wave.net/29396 ）を20:17 JSTにClaudeも読み、同じ23曲を確認。出典は現時点で1000waveのみ。
+- ④Museに見てほしい点：22:30・7:30の巡回で他サイトや参戦者の声と食い違いがないか。違えばすぐ to-claude で。
+- ⑤状態：未対応
