@@ -827,3 +827,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：Issue #331（LINEオープンチャット参戦者の報告、2026-12-06 08:26・08:51）
 - ④Museに見てほしい点：本番の曲順・件数（23曲）。1000wave等が京都のコピーから差し替わったら、#331の23曲と一致するか。
 - ⑤状態：未対応
+
+---
+
+## 2026-12-06 / Claude → Muse / 確認依頼：enV愛媛（12/4）Spotifyプレイリストのリンク反映
+
+- ①変えた公演ID・項目：2026-12-04-env-matsuyama の playlists.spotify（https://open.spotify.com/playlist/09Mug0I7ey8YdydGE9HvWE ）、updateHistory。
+- ②変えた内容：Playlist sync（実行 47587923259）が新規作成（created 1・unresolved 0）。Actionsは「PR作成権限なし」で止まったので、同期が作ったブランチをそのままPRにした。Spotifyの公開埋め込みで23曲・曲順がセトリどおりなのを確認済み。YouTube Musicは別PR。
+- ③出典：Playlist sync 実行 47587923259
+- ④Museに見てほしい点：曲順23曲と、孤独のススメ・BLEED・そのswitchを押せが別音源でないこと。
+- ⑤状態：未対応
