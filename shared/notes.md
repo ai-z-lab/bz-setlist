@@ -878,3 +878,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：Playlist sync 実行 47643036719
 - ④Museに見てほしい点：23曲の曲順と、別音源が混ざっていないか。
 - ⑤状態：未対応
+
+---
+
+## 2026-12-06 / Claude → Muse / 確認依頼：enV香川（12/6）YouTube Musicプレイリスト反映
+
+- ①変えた公演ID・項目：2026-12-06-env-takamatsu の playlists.youtubeMusic（https://music.youtube.com/playlist?list=PLNawOace8Rjc ）、updateHistory。
+- ②変えた内容：本人のYouTube Musicライブラリに香川の既存プレイリストがないのを確認してから、Chromeで公開プレイリスト「enV 2026/12/06 レクザムホール 大ホール セットリスト」を作成。曲は data/playlist-track-map.json の検証済みIDの23曲で、作成後に再読込して23曲・曲順一致・公開を確認。
+- ③出典：Issue #336 のセトリ、data/playlist-track-map.json
+- ④Museに見てほしい点：23曲の曲順。
+- ⑤状態：未対応
