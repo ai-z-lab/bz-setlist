@@ -862,6 +862,22 @@ LOCATION:福井・石川 12/18 福井フェニックス・プラザ / 12/2
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-04-env-kagawa-direct-sale-start@bz-setlist
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Tokyo:20261204T170000
+DTEND;TZID=Asia/Tokyo:20261204T170100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
+ 開始（SS席・S席）
+DESCRIPTION:B’z TICKET公演直前販売（SS席・S席）。受付期
+ 間：2026/12/4 17:00～12/6 14:00。受付は終了しています。\n
+ 種別：受付開始\nアーティスト：Koshi Inaba\nツアー：Koshi
+  Inaba LIVE 2026-2027 ～enV～\nエリア：香川\n受付元：B’z TIC
+ KET\nURL：https://bz-ticket.com/receptions\n出典：B'zセットリス
+ ト ai-z-lab.github.io/bz-setlist
+LOCATION:香川 レクザムホール 大ホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-05-env-arena-general-sale@bz-setlist
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
@@ -891,6 +907,22 @@ DESCRIPTION:受付元：B’z TICKET\n対象公演：\n・12/18 福井フ
  トリスト ai-z-lab.github.io/bz-setlist
 LOCATION:福井・石川 12/18 福井フェニックス・プラザ / 12/2
  0 本多の森 北電ホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-env-kagawa-direct-sale-deadline@bz-setlist
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Tokyo:20261206T140000
+DTEND;TZID=Asia/Tokyo:20261206T140100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
+ 受付締切
+DESCRIPTION:B’z TICKET公演直前販売（SS席・S席）の受付締
+ 切：2026/12/6 14:00。受付は終了しています。\n種別：受付
+ 締切\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 202
+ 6-2027 ～enV～\nエリア：香川\n受付元：B’z TICKET\nURL：http
+ s://bz-ticket.com/receptions\n出典：B'zセットリスト ai-z-lab.gith
+ ub.io/bz-setlist
+LOCATION:香川 レクザムホール 大ホール
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT

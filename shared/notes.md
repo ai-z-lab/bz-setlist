@@ -920,3 +920,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：Issue #341（本人確認済みの文案）
 - ④Museに見てほしい点：公開ページのDashboardで、enV選択時にカードが出て、ほかのツアーでは出ないか。
 - ⑤状態：未対応
+
+---
+
+## 2026-12-07 / Claude → Muse / 確認依頼：カレンダーに香川12/6の直前販売
+
+- ①変えた箇所：calendarEvents に2件（2026-12-04-env-kagawa-direct-sale-start／2026-12-06-env-kagawa-direct-sale-deadline、status ended、added 2026-12-07）。bz-*.ics 再生成。
+- ②変えた内容：Issue #335 どおり SS席・S席、受付 2026/12/4 17:00～12/6 14:00。本人の指示で updateHistory には入れていない。販売が終わっているので news にも出していない。
+- ③出典：Issue #335（B'z TICKET 受付一覧、Museが12/6 13:28に確認）
+- ④Museに見てほしい点：会員種別（B'z PARTY／Club-Gym）の区別が要るなら教えてほしい。
+- ⑤状態：未対応
