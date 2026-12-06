@@ -1,23 +1,31 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-06T02:22:28Z",
+  "fetchedAt": "2026-12-06T21:59:47Z",
   "complete": true,
-  "visits": 15,
-  "eventCount": 25,
-  "playlistClicks": 0,
+  "visits": 154,
+  "eventCount": 360,
+  "playlistClicks": 17,
   "topReferrers": [
     {
+      "name": "l.threads.com",
+      "count": 349
+    },
+    {
       "name": "(なし・直接)",
-      "count": 21
+      "count": 82
     },
     {
       "name": "t.co",
-      "count": 17
+      "count": 67
     },
     {
-      "name": "l.threads.com",
-      "count": 2
+      "name": "threads",
+      "count": 15
+    },
+    {
+      "name": "ig_text_post_permalink",
+      "count": 1
     }
   ],
   "pages": [
@@ -25,13 +33,31 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 12
+      "count": 150
     },
     {
-      "path": "/",
-      "title": "B'z Live Setlist DB",
+      "path": "/bz-setlist/?media_author_id=63407789731&media_id=4046140571936892282_63407789731&ranking_info_token=GCAzMTljMWY1M2Y5Njk0MjcyOTBhNWQyMTQ4ZmRiZDEwYiWOvoYGFZADFsLeqrENGBM0MDQ2MTQwNTcyMzE0NDIwMDgyKANzbmI4EXRocmVhZHNfZWxvX3Y5X3FlAA%3D%3D",
+      "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 3
+      "count": 1
+    },
+    {
+      "path": "/bz-setlist/?v=20261206ehime",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    },
+    {
+      "path": "/bz-setlist/?v=52cd546",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    },
+    {
+      "path": "/bz-setlist/?v=675854b",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
     }
   ],
   "events": [
@@ -39,25 +65,145 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 8
+      "count": 117
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 7
+      "count": 110
     },
     {
-      "path": "event-tab-calendar",
-      "title": "タブ：カレンダー",
+      "path": "event-show-2026-12-04-env-matsuyama",
+      "title": "公演を表示：12.4（金）｜愛媛｜松山市民会館 大ホール",
       "event": true,
-      "count": 3
+      "count": 20
+    },
+    {
+      "path": "event-show-2026-11-30-env-kyoto",
+      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
+      "event": true,
+      "count": 14
     },
     {
       "path": "event-tour-enV",
       "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
+      "count": 11
+    },
+    {
+      "path": "event-pl-spotify-2026-12-04-env-matsuyama",
+      "title": "プレイリスト Spotify：12.4（金） 松山市民会館 大ホール",
+      "event": true,
+      "count": 8
+    },
+    {
+      "path": "event-show-2026-11-28-env-wakayama",
+      "title": "公演を表示：11.28（土）｜和歌山｜和歌山県民文化会館 大ホール",
+      "event": true,
+      "count": 7
+    },
+    {
+      "path": "event-show-2026-11-23-env-akita",
+      "title": "公演を表示：11.23（月・祝）｜秋田｜あきた芸術劇場 ミルハス 大ホール",
+      "event": true,
+      "count": 6
+    },
+    {
+      "path": "event-show-2026-11-22-env-sendai",
+      "title": "公演を表示：11.22（日）｜宮城｜仙台サンプラザホール",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-show-2026-12-06-env-takamatsu",
+      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-show-2026-11-20-env-fukushima",
+      "title": "公演を表示：11.20（金）｜福島｜けんしん郡山文化センター 大ホール",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-12-06-env-takamatsu",
+      "title": "プレイリスト YouTube Music：12.6（日） レクザムホール 大ホール",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-show-2026-11-14-env-sapporo",
+      "title": "公演を表示：11.14（土）｜北海道｜札幌文化芸術劇場 hitaru",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tab-pairs",
+      "title": "タブ：1日目/2日目比較",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-pl-spotify-2026-12-06-env-takamatsu",
+      "title": "プレイリスト Spotify：12.6（日） レクザムホール 大ホール",
+      "event": true,
       "count": 2
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-12-04-env-matsuyama",
+      "title": "プレイリスト YouTube Music：12.4（金） 松山市民会館 大ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-10-02-env-yamanashi",
+      "title": "公演を表示：10.2（金）｜山梨県｜YCC県民文化ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-10-04-env-gunma",
+      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-FYOP naked",
+      "title": "ツアー：FYOP naked2026",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-ALL",
+      "title": "カレンダー分類：すべて",
+      "event": true,
+      "count": 1
     },
     {
       "path": "event-cal-category-live",
@@ -66,14 +212,26 @@
       "count": 1
     },
     {
-      "path": "event-cal-category-ticket",
-      "title": "カレンダー分類：チケット",
+      "path": "event-cal-filter-type",
+      "title": "カレンダー絞り込み（種類）",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-ics-one",
-      "title": "iPhoneのカレンダーに追加",
+      "path": "event-pl-spotify-2026-06-27-fyop-naked-yokohama1",
+      "title": "プレイリスト Spotify：6.27（土） Kアリーナ横浜",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2026-11-30-env-kyoto",
+      "title": "プレイリスト Spotify：11.30（月） ロームシアター京都 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-06-27-fyop-naked-yokohama1",
+      "title": "公演を表示：6.27（土）｜神奈川｜Kアリーナ横浜",
       "event": true,
       "count": 1
     },
@@ -84,8 +242,86 @@
       "count": 1
     },
     {
-      "path": "event-tab-news",
-      "title": "タブ：ニュース",
+      "path": "event-show-2026-09-23-env-tsuyama",
+      "title": "公演を表示：9.23（水・祝）｜岡山県｜津山文化センター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-12-env-nara",
+      "title": "公演を表示：10.12（月・祝）｜奈良県｜なら100年会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-18-env-ibaraki",
+      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-24-env-tochigi",
+      "title": "公演を表示：10.24（土）｜栃木県｜栃木県総合文化センター メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-01-env-okinawa",
+      "title": "公演を表示：11.1（日）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-05-env-oita",
+      "title": "公演を表示：11.5（木）｜大分県｜iichikoグランシアタ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-07-env-fukuoka",
+      "title": "公演を表示：11.7（土）｜福岡県｜福岡市民ホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-08-env-fukuoka",
+      "title": "公演を表示：11.8（日）｜福岡県｜福岡市民ホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-16-env-obihiro",
+      "title": "公演を表示：11.16（月）｜北海道｜帯広市民文化ホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-all",
+      "title": "カレンダー購読：すべて",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-goods",
+      "title": "カレンダー購読：グッズ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-live",
+      "title": "カレンダー購読：公演",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-ticket",
+      "title": "カレンダー購読：チケット",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
       "event": true,
       "count": 1
     }
