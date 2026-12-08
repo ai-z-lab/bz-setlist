@@ -1,15 +1,19 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-08T04:30:00Z",
+  "fetchedAt": "2026-12-08T06:06:23Z",
   "complete": false,
-  "visits": 1,
-  "eventCount": 4,
+  "visits": 2,
+  "eventCount": 5,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "(なし・直接)",
       "count": 5
+    },
+    {
+      "name": "l.threads.com",
+      "count": 2
     }
   ],
   "pages": [
@@ -17,7 +21,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 1
+      "count": 2
     }
   ],
   "events": [
@@ -30,6 +34,12 @@
     {
       "path": "event-gcal-one",
       "title": "Googleカレンダーに追加",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
       "event": true,
       "count": 1
     },
