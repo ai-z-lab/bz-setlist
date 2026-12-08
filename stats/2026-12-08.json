@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-08T03:41:20Z",
+  "complete": false,
+  "visits": 1,
+  "eventCount": 4,
+  "playlistClicks": 0,
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 5
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
+    }
+  ],
+  "events": [
+    {
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-gcal-one",
+      "title": "Googleカレンダーに追加",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-copy",
+      "title": "購読URLコピー：チケットのURLをコピー",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
