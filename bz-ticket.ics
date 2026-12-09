@@ -976,6 +976,24 @@ LOCATION:千葉 幕張メッセ（稲葉浩志は12/29出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-09-env-mie-direct-sale-start@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261209T000000
+DTEND;TZID=Asia/Tokyo:20261209T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/11三重 直前販売
+ 開始（SS席：B’z PARTY先着／S席：B’z PARTY・Club-Gym抽選
+ ）
+DESCRIPTION:B’z PARTY直前販売（SS席・先着・B’z PARTY正規
+ 会員限定）・B’z PARTY・Club-Gym直前販売（S席・抽選）。
+ 受付期間：2026/12/9 0:00～12/10 22:00。\n種別：受付開始\nア
+ ーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～e
+ nV～\nエリア：三重\n受付元：B’z TICKET\nURL：https://bz-tick
+ et.com/receptions\n出典：B'zセットリスト ai-z-lab.github.io/bz-se
+ tlist
+LOCATION:三重 三重県文化会館 大ホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-en-dome-bz-ticket-1-lottery-result@bz-setlist
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261210T120000
@@ -986,6 +1004,23 @@ DESCRIPTION:種別：当落発表\nアーティスト：Koshi Inaba\nツ
  アー：Koshi Inaba LIVE 2027 ～en-DOME～\nURL：https://bz-vermillion.
  com/en-dome/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-env-mie-direct-sale-deadline@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261210T220000
+DTEND;TZID=Asia/Tokyo:20261210T220100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/11三重 直前販売
+ 受付締切（SS席：B’z PARTY先着／S席：B’z PARTY・Club-Gym
+ 抽選）
+DESCRIPTION:B’z PARTY直前販売（SS席・先着）・B’z PARTY・Cl
+ ub-Gym直前販売（S席・抽選）の受付締切：2026/12/10 22:00。
+ \n種別：受付締切\nアーティスト：Koshi Inaba\nツアー：Kos
+ hi Inaba LIVE 2026-2027 ～enV～\nエリア：三重\n受付元：B’z T
+ ICKET\nURL：https://bz-ticket.com/receptions\n出典：B'zセットリス
+ ト ai-z-lab.github.io/bz-setlist
+LOCATION:三重 三重県文化会館 大ホール
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
