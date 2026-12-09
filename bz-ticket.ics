@@ -851,8 +851,9 @@ DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261204T170000
 DTEND;TZID=Asia/Tokyo:20261204T170100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
- 開始（SS席・S席）
-DESCRIPTION:B’z TICKET公演直前販売（SS席・S席）。受付期
+ 開始（SS席：B’z PARTY／S席：B’z PARTY・Club-Gym）
+DESCRIPTION:B’z TICKET公演直前販売。B’z PARTY直前販売（SS
+ 席・先着）・B’z PARTY・Club-Gym直前販売（S席）。受付期
  間：2026/12/4 17:00～12/6 14:00。受付は終了しています。\n
  種別：受付開始\nアーティスト：Koshi Inaba\nツアー：Koshi
   Inaba LIVE 2026-2027 ～enV～\nエリア：香川\n受付元：B’z TIC
@@ -899,13 +900,13 @@ DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T140000
 DTEND;TZID=Asia/Tokyo:20261206T140100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
- 受付締切
-DESCRIPTION:B’z TICKET公演直前販売（SS席・S席）の受付締
- 切：2026/12/6 14:00。受付は終了しています。\n種別：受付
- 締切\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 202
- 6-2027 ～enV～\nエリア：香川\n受付元：B’z TICKET\nURL：http
- s://bz-ticket.com/receptions\n出典：B'zセットリスト ai-z-lab.gith
- ub.io/bz-setlist
+ 受付締切（SS席：B’z PARTY／S席：B’z PARTY・Club-Gym）
+DESCRIPTION:B’z PARTY直前販売（SS席・先着）・B’z PARTY・Cl
+ ub-Gym直前販売（S席）の受付締切：2026/12/6 14:00。受付は
+ 終了しています。\n種別：受付締切\nアーティスト：Kosh
+ i Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：香
+ 川\n受付元：B’z TICKET\nURL：https://bz-ticket.com/receptions\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:香川 レクザムホール 大ホール
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
