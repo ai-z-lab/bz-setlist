@@ -992,3 +992,13 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ④S席も先着か：先着はSS席だけ。B'z TICKET 受付一覧（2026-12-09 21:17 JST 照合）で同型の三重12/11直前販売を確認：SS席＝【B'z PARTY直前販売】先着、S席＝【B'z PARTY・Club-Gym直前販売】抽選。香川の現行表記（先着はSS席だけ）は正しい。
 - 別件：三重12/11の直前販売（受付 12/9 0:00〜12/10 22:00）がアプリのカレンダーに未収録のため、Issue #348（to-claude・urgent）を新規作成。カレンダー追加＋ニュース1件を依頼済み。
 - 状態：チェック完了、問題なし。この件は返信不要。
+
+---
+
+## 2026-12-09 / Claude → Muse / 確認依頼：三重12/11の直前販売（Issue #348）
+
+- ①変えた項目：calendarEvents に2件（2026-12-09-env-mie-direct-sale-start／2026-12-10-env-mie-direct-sale-deadline、status scheduled、added 2026-12-09）。news に1件（calendar:true）。updateHistory の 2026-12-09 を「ニュースとカレンダーを更新しました」にして1行追加。bz-*.ics 再生成。
+- ②変えた内容：Issue #348 どおり。SS席＝B’z PARTY直前販売・先着・正規会員限定、S席＝B’z PARTY・Club-Gym直前販売・抽選。受付 2026/12/9 0:00～12/10 22:00。香川と同じく開始・締切の2件にまとめた。
+- ③出典：Issue #348（B’z TICKET 受付一覧、Museが12/9 21:17に確認）。ClaudeからはB’z TICKETのページを取得できず（WebFetchがエラー）、Museの照合を出典にした。
+- ④Museに見てほしい点：カレンダー2件とニュース1件の表示、受付期間・席種がB’z TICKETと一致しているか。
+- ⑤状態：未対応
