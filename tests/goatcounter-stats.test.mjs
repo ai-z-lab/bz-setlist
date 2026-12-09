@@ -17,7 +17,8 @@ test('API の結果をまとめる(ページ送り・イベント分け・プレ
     assert.equal(opts.headers.Authorization, 'Bearer t');
     const u = new URL(url);
     if (u.pathname.endsWith('/stats/total')) return json({ total: 432, total_events: 12 });
-    if (u.pathname.endsWith('/stats/toprefs')) return json({ stats: [{ name: 't.co', count: 50 }, { name: '', count: 300 }] });
+    if (u.pathname.endsWith('/stats/toprefs')) throw new Error('toprefs はイベントも数えるので使わない');
+    if (u.pathname.endsWith('/stats/hits/1')) return json({ more: false, refs: [{ name: 't.co', count: 100 }, { name: '', count: 300 }] });
     if (u.pathname.endsWith('/stats/hits')) {
       if (!u.searchParams.get('exclude_paths')) {
         return json({ more: true, hits: [
@@ -39,7 +40,10 @@ test('API の結果をまとめる(ページ送り・イベント分け・プレ
   assert.equal(r.pages.length, 1);
   assert.equal(r.events.length, 3);
   assert.equal(r.complete, false);
-  assert.equal(r.topReferrers[1].name, '(なし・直接)');
+  // 流入元はページ(訪問)だけ。合計がページの数と一致する
+  assert.deepEqual(r.topReferrers, [{ name: '(なし・直接)', count: 300 }, { name: 't.co', count: 100 }]);
+  assert.equal(r.topReferrers.reduce((n, x) => n + x.count, 0), r.pages[0].count);
+  assert.equal(r.pages[0].id, undefined);
   assert.equal(calls.length, 4);
 });
 
@@ -67,7 +71,6 @@ test('一時的な 404 は取り直す', async () => {
       if (n === 1) return { ok: false, status: 404, json: async () => ({}), text: async () => '{"error":"not found"}' };
       return json({ total: 10, total_events: 2 });
     }
-    if (u.pathname.endsWith('/stats/toprefs')) return json({ stats: [] });
     return json({ more: false, hits: [] });
   };
   const r = await fetchDayStats('2026-12-01', { token: 't', fetchImpl, sleep: async () => {} });

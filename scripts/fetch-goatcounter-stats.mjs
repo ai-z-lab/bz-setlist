@@ -77,18 +77,39 @@ export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms
     let added = 0;
     for (const h of r.hits || []) {
       if (seen.has(h.path_id)) continue;
-      seen.set(h.path_id, { path: h.path, title: h.title || '', event: !!h.event, count: h.count ?? 0 });
+      seen.set(h.path_id, { id: h.path_id, path: h.path, title: h.title || '', event: !!h.event, count: h.count ?? 0 });
       added++;
     }
     if (!r.more || added === 0) break;
   }
   const hits = [...seen.values()].sort((a, b) => b.count - a.count || a.path.localeCompare(b.path));
 
-  const refs = await get('/stats/toprefs', { ...range, limit: '20' });
-  const topReferrers = (refs.stats || []).map((s) => ({ name: s.name || '(なし・直接)', count: s.count ?? 0 }));
-
   const pages = hits.filter((h) => !h.event);
   const events = hits.filter((h) => h.event);
+
+  // 流入元はページを開いた分(訪問)だけで数える。/stats/toprefs はボタン操作(イベント)も数えて
+  // 訪問より多くなる(2026-12-09 は訪問6に対し Threads 16)ので、ページごとのリファラを足し合わせる。
+  let topReferrers = [];
+  let referrersError;
+  try {
+    const byName = new Map();
+    for (const p of pages) {
+      for (let offset = 0; offset < 1000; offset += 100) {
+        const r = await get(`/stats/hits/${p.id}`, { ...range, limit: '100', offset: String(offset) });
+        const list = r.refs || r.stats || [];
+        for (const x of list) {
+          const name = x.name || '(なし・直接)';
+          byName.set(name, (byName.get(name) || 0) + (x.count ?? 0));
+        }
+        if (!r.more || list.length === 0) break;
+      }
+    }
+    topReferrers = [...byName].map(([name, count]) => ({ name, count }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, 20);
+  } catch (e) {
+    referrersError = String(e.message || e).slice(0, 200);
+  }
+  for (const h of hits) delete h.id;
   const sum = (list) => list.reduce((n, h) => n + h.count, 0);
 
   return {
@@ -101,6 +122,7 @@ export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms
     eventCount: total.total_events ?? 0,
     playlistClicks: sum(events.filter((h) => /^event-plg?-/.test(h.path))),
     topReferrers,
+    ...(referrersError ? { referrersError } : {}),
     pages,
     events,
   };
