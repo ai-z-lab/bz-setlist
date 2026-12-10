@@ -1,19 +1,19 @@
 {
   "date": "2026-12-10",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-10T09:43:37Z",
-  "complete": false,
-  "visits": 5,
-  "eventCount": 12,
+  "fetchedAt": "2026-12-10T22:54:19Z",
+  "complete": true,
+  "visits": 10,
+  "eventCount": 24,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 3
+      "count": 7
     },
     {
       "name": "l.threads.com",
-      "count": 2
+      "count": 3
     }
   ],
   "pages": [
@@ -21,10 +21,22 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 5
+      "count": 10
     }
   ],
   "events": [
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 6
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 4
+    },
     {
       "path": "event-cal-category-ticket",
       "title": "カレンダー分類：チケット",
@@ -32,32 +44,38 @@
       "count": 3
     },
     {
-      "path": "event-tab-calendar",
-      "title": "タブ：カレンダー",
+      "path": "event-gcal-one",
+      "title": "Googleカレンダーに追加",
       "event": true,
       "count": 3
-    },
-    {
-      "path": "event-howto-open",
-      "title": "使い方を開いた",
-      "event": true,
-      "count": 2
     },
     {
       "path": "event-cal-filter-artist",
       "title": "カレンダー絞り込み（アーティスト）",
       "event": true,
-      "count": 1
+      "count": 2
     },
     {
       "path": "event-cal-filter-type",
       "title": "カレンダー絞り込み（種類）",
       "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-ALL",
+      "title": "カレンダー分類：すべて",
+      "event": true,
       "count": 1
     },
     {
-      "path": "event-gcal-one",
-      "title": "Googleカレンダーに追加",
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-copy",
+      "title": "購読URLコピー：チケットのURLをコピー",
       "event": true,
       "count": 1
     },
