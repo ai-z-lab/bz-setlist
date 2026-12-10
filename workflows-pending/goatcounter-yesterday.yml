@@ -1,0 +1,70 @@
+# 朝7:52の報告までに「前日分の確定した数字」を stats/ に置くためのワークフロー。
+# GitHub の定時実行は1〜15時間遅れる(2026-12 実測)ので、日中に何度か起動し、
+# 日本時間0時を過ぎるまで待ってから前日分を取る。すでに確定済みなら何もしない。
+name: GoatCounter yesterday (確定分)
+
+on:
+  schedule:
+    - cron: "0 0,2,4,6,8,10,12,14 * * *" # 日本時間 9時〜23時に2時間おき(遅れても朝までにどれかが動く)
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 取り直す日付(YYYY-MM-DD)。空なら段取りどおり
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goatcounter-yesterday
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Plan
+        id: plan
+        env:
+          DAY_INPUT: ${{ github.event.inputs.day }}
+        run: |
+          if [ -n "$DAY_INPUT" ]; then
+            echo "day=$DAY_INPUT" >> "$GITHUB_OUTPUT"; echo "wait=0" >> "$GITHUB_OUTPUT"; echo "skip=false" >> "$GITHUB_OUTPUT"; echo "force=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          plan=$(node scripts/yesterday-plan.mjs)
+          echo "$plan"
+          echo "day=$(echo "$plan" | jq -r .day)" >> "$GITHUB_OUTPUT"
+          echo "wait=$(echo "$plan" | jq -r .waitSeconds)" >> "$GITHUB_OUTPUT"
+          echo "skip=$(echo "$plan" | jq -r .skip)" >> "$GITHUB_OUTPUT"
+          echo "force=false" >> "$GITHUB_OUTPUT"
+      - name: Wait until the day ends (JST)
+        if: steps.plan.outputs.skip != 'true' && steps.plan.outputs.wait != '0'
+        run: sleep ${{ steps.plan.outputs.wait }}
+      - name: Fetch if not complete yet
+        if: steps.plan.outputs.skip != 'true'
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          DAY: ${{ steps.plan.outputs.day }}
+          FORCE: ${{ steps.plan.outputs.force }}
+        run: |
+          git pull -q --rebase
+          if [ "$FORCE" != "true" ] && [ -f "stats/$DAY.json" ] && [ "$(jq -r .complete "stats/$DAY.json")" = "true" ]; then
+            echo "$DAY は確定済み"; exit 0
+          fi
+          node scripts/fetch-goatcounter-stats.mjs "$DAY"
+          [ -d stats ] || { echo "stats なし(トークン未設定)"; exit 0; }
+          [ "$(jq -r .complete "stats/$DAY.json")" = "true" ] || { echo "$DAY がまだ確定していません"; exit 1; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "前日のアクセス数(確定)を自動取得"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
