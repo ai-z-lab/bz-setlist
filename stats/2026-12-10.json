@@ -1,19 +1,19 @@
 {
   "date": "2026-12-10",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-10T07:38:31Z",
+  "fetchedAt": "2026-12-10T09:43:37Z",
   "complete": false,
-  "visits": 3,
-  "eventCount": 7,
+  "visits": 5,
+  "eventCount": 12,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 2
+      "count": 3
     },
     {
       "name": "l.threads.com",
-      "count": 1
+      "count": 2
     }
   ],
   "pages": [
@@ -21,7 +21,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 3
+      "count": 5
     }
   ],
   "events": [
@@ -29,11 +29,17 @@
       "path": "event-cal-category-ticket",
       "title": "カレンダー分類：チケット",
       "event": true,
-      "count": 2
+      "count": 3
     },
     {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
       "event": true,
       "count": 2
     },
@@ -52,6 +58,12 @@
     {
       "path": "event-gcal-one",
       "title": "Googleカレンダーに追加",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
       "event": true,
       "count": 1
     }
