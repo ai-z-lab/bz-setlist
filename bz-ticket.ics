@@ -1042,6 +1042,25 @@ LOCATION:福井・石川 12/18 福井フェニックス・プラザ / 12/2
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-music-stadium-2027-fc-entry-start@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261211T180000
+DTEND;TZID=Asia/Tokyo:20261211T180100
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
+ 会員先行 受付開始
+DESCRIPTION:アーティストFC会員先行受付（d ticket）。対象
+ ：B’z PARTY正規会員（2026年10月31日までに入会継続手続
+ きを完了している方）。B’z PARTYサイトの該当ニュース
+ ページからd ticketへ移動して申込（d ticketの会員登録が
+ 別途必要）。B’z TICKETでの取り扱いはなし。受付期間
+ ：2026/12/11 18:00～12/20 23:59。\n種別：受付開始\nアーティ
+ スト：B'z\nツアー：docomo presents THE MUSIC STADIUM 2027\nエリ
+ ア：東京\n受付元：d ticket\nURL：https://bz-vermillion.com/news/2
+ 61210.html\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-14-countdown-japan-official-resale-deadline@bz-setlist
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261214T160000
@@ -1075,6 +1094,21 @@ DESCRIPTION:受付元：FM802番組特別受付。抽選受付：2026/12/1
  ：https://radiocrazy.fm/ticket/\n出典：B'zセットリスト ai-z-lab.
  github.io/bz-setlist
 LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-music-stadium-2027-fc-entry-deadline@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261220T235900
+DTEND;TZID=Asia/Tokyo:20261221T000000
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
+ 会員先行 受付締切
+DESCRIPTION:アーティストFC会員先行受付（d ticket）の受付
+ 締切：2026/12/20 23:59。\n種別：受付締切\nアーティスト：
+ B'z\nツアー：docomo presents THE MUSIC STADIUM 2027\nエリア：東
+ 京\n受付元：d ticket\nURL：https://bz-vermillion.com/news/261210.htm
+ l\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1123,6 +1157,21 @@ DESCRIPTION:申込期間：2026/12/25 12:00 ～ 2027/1/6 23:59。対象：
  ～\nURL：https://bz-vermillion.com/en-dome/\n出典：B'zセットリス
  ト ai-z-lab.github.io/bz-setlist
 LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-music-stadium-2027-fc-lottery-result@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261225T150000
+DTEND;TZID=Asia/Tokyo:20261225T150100
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
+ 会員先行 抽選結果確認・入金開始
+DESCRIPTION:抽選結果確認・入金期限：2026/12/25 15:00～12/26 2
+ 2:00。\n種別：当落発表\nアーティスト：B'z\nツアー：doco
+ mo presents THE MUSIC STADIUM 2027\nエリア：東京\n受付元：d tick
+ et\nURL：https://bz-vermillion.com/news/261210.html\n出典：B'zセッ
+ トリスト ai-z-lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT

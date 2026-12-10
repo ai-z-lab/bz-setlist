@@ -373,6 +373,36 @@ LOCATION:神奈川 Kアリーナ横浜
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-17-music-stadium-2027-live@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20270417T173000
+DTEND;TZID=Asia/Tokyo:20270417T193000
+SUMMARY:B'z⁠‌​‌⁠｜docomo presents THE MUSIC STADIUM 2027（B’
+ zヘッドライナー）
+DESCRIPTION:OPEN 15:30 / START 17:30。B’zは4/17・4/18の両日ヘッ
+ ドライナー。\n種別：公演\nアーティスト：B'z\nツアー
+ ：docomo presents THE MUSIC STADIUM 2027\nエリア：東京\nURL：https
+ ://bz-vermillion.com/news/261210.html\n出典：B'zセットリスト ai-z
+ -lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-music-stadium-2027-live@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20270418T173000
+DTEND;TZID=Asia/Tokyo:20270418T193000
+SUMMARY:B'z⁠‌​‌⁠｜docomo presents THE MUSIC STADIUM 2027（B’
+ zヘッドライナー）
+DESCRIPTION:OPEN 15:30 / START 17:30。B’zは4/17・4/18の両日ヘッ
+ ドライナー。\n種別：公演\nアーティスト：B'z\nツアー
+ ：docomo presents THE MUSIC STADIUM 2027\nエリア：東京\nURL：https
+ ://bz-vermillion.com/news/261210.html\n出典：B'zセットリスト ai-z
+ -lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-08-14-en-dome-live-東京-東京ドーム@bz-setlist
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20270814T170000
