@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-05T02:55:33Z",
+  "fetchedAt": "2026-12-10T22:55:14Z",
   "complete": true,
   "visits": 13,
   "eventCount": 15,
@@ -9,15 +9,11 @@
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 21
+      "count": 10
     },
     {
       "name": "l.threads.com",
-      "count": 6
-    },
-    {
-      "name": "www.facebook.com",
-      "count": 1
+      "count": 3
     }
   ],
   "pages": [

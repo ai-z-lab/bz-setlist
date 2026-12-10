@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-06T02:22:28Z",
+  "fetchedAt": "2026-12-10T22:55:14Z",
   "complete": true,
   "visits": 15,
   "eventCount": 25,
@@ -9,15 +9,15 @@
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 21
+      "count": 10
     },
     {
       "name": "t.co",
-      "count": 17
+      "count": 4
     },
     {
       "name": "l.threads.com",
-      "count": 2
+      "count": 1
     }
   ],
   "pages": [

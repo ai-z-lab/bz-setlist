@@ -1,23 +1,23 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-09T05:51:35Z",
+  "fetchedAt": "2026-12-10T22:55:14Z",
   "complete": true,
   "visits": 6,
   "eventCount": 23,
   "playlistClicks": 0,
   "topReferrers": [
     {
-      "name": "t.co",
-      "count": 16
-    },
-    {
       "name": "(なし・直接)",
-      "count": 8
+      "count": 2
     },
     {
       "name": "l.threads.com",
-      "count": 5
+      "count": 2
+    },
+    {
+      "name": "t.co",
+      "count": 2
     }
   ],
   "pages": [
