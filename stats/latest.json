@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-09T23:16:14Z",
-  "complete": true,
-  "visits": 6,
-  "eventCount": 12,
+  "fetchedAt": "2026-12-10T05:09:57Z",
+  "complete": false,
+  "visits": 3,
+  "eventCount": 7,
   "playlistClicks": 0,
   "topReferrers": [
     {
-      "name": "l.threads.com",
-      "count": 5
+      "name": "(なし・直接)",
+      "count": 2
     },
     {
-      "name": "(なし・直接)",
+      "name": "l.threads.com",
       "count": 1
     }
   ],
@@ -21,61 +21,37 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 6
+      "count": 3
     }
   ],
   "events": [
     {
-      "path": "event-howto-open",
-      "title": "使い方を開いた",
+      "path": "event-cal-category-ticket",
+      "title": "カレンダー分類：チケット",
       "event": true,
-      "count": 4
-    },
-    {
-      "path": "event-cal-category-ALL",
-      "title": "カレンダー分類：すべて",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-cal-category-live",
-      "title": "カレンダー分類：ライブ日程",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-ics-one",
-      "title": "iPhoneのカレンダーに追加",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-inapp-view",
-      "title": "アプリ内ブラウザで表示",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-10-31-env-okinawa",
-      "title": "公演を表示：10.31（土）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-11-01-env-okinawa",
-      "title": "公演を表示：11.1（日）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
-      "event": true,
-      "count": 1
+      "count": 2
     },
     {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
       "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-filter-artist",
+      "title": "カレンダー絞り込み（アーティスト）",
+      "event": true,
       "count": 1
     },
     {
-      "path": "event-tab-shows",
-      "title": "タブ：セトリ（公演別）",
+      "path": "event-cal-filter-type",
+      "title": "カレンダー絞り込み（種類）",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-gcal-one",
+      "title": "Googleカレンダーに追加",
       "event": true,
       "count": 1
     }
