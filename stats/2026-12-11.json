@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-11T07:13:17Z",
+  "complete": false,
+  "visits": 5,
+  "eventCount": 5,
+  "playlistClicks": 1,
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 2
+    },
+    {
+      "name": "l.threads.com",
+      "count": 2
+    },
+    {
+      "name": "t.co",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 5
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-pl-spotify-2026-12-06-env-takamatsu",
+      "title": "プレイリスト Spotify：12.6（日） レクザムホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
