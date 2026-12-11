@@ -1585,6 +1585,24 @@ LOCATION:
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-music-stadium-2027-docomo-max-entry-start@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20270108T180000
+DTEND;TZID=Asia/Tokyo:20270108T180100
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 ドコモ MAX先行 
+ 受付開始
+DESCRIPTION:ドコモ MAX先行（抽選）。対象：ドコモ MAX／ド
+ コモ ポイ活 MAX の契約者（受付期間中に契約した方も
+ 対象）。受付期間：2027/1/8 18:00～1/24 23:59。抽選結果発
+ 表の日時はd ticketのページに記載なし。\n種別：受付開
+ 始\nアーティスト：B'z\nツアー：docomo presents THE MUSIC STADI
+ UM 2027\nエリア：東京\nURL：https://ssw.web.docomo.ne.jp/ticket/the
+ musicstadium2027/\n出典：B'zセットリスト ai-z-lab.github.io/bz-se
+ tlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-09-env-live-兵庫-glion-arena-kobe@bz-setlist
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20270109T170000
@@ -1663,6 +1681,21 @@ DESCRIPTION:OPEN 15:30 / START 17:00\n種別：公演\nアーティスト
  ア：宮城\nURL：https://bz-vermillion.com/en5/\n出典：B'zセット
  リスト ai-z-lab.github.io/bz-setlist
 LOCATION:宮城 宮城 セキスイハイムスーパーアリーナ
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-music-stadium-2027-docomo-max-entry-deadline@bz-setlist
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20270124T235900
+DTEND;TZID=Asia/Tokyo:20270125T000000
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 ドコモ MAX先行 
+ 受付締切
+DESCRIPTION:ドコモ MAX先行（抽選）の受付締切：2027/1/24 23:
+ 59。\n種別：受付締切\nアーティスト：B'z\nツアー：docomo
+  presents THE MUSIC STADIUM 2027\nエリア：東京\nURL：https://ssw.we
+ b.docomo.ne.jp/ticket/themusicstadium2027/\n出典：B'zセットリスト
+  ai-z-lab.github.io/bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
