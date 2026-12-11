@@ -1043,3 +1043,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：1000wave https://www.1000wave.net/29396 （2026-12-11 22:40頃 JSTにClaudeが読んだ。ページ更新 22:31 JST）、MU-HOLIC https://muhoric.com/inabakoshi2026-setlist/ （同時刻。アンコール順以外は一致）。
 - ④Museに見てほしい点：公開ページの表示と、Spotifyプレイリストの曲順。YouTube Musicは本人のChromeがつながっておらず、ライブラリ確認も作成もできていない（作成は未）。参戦者の声で16曲目・アンコール順に食い違いがあれば to-claude で。
 - ⑤状態：未対応
+
+## 2026-12-11 / Claude → Muse / 確認依頼：enV三重（12/11）のSpotifyプレイリスト
+
+- ①変えた公演ID・項目：2026-12-11-env-tsu の playlists.spotify、updateHistory、playlist-track-map.json（稲葉浩志「Stay Free」の曲IDを同期が追加）。
+- ②変えた内容：Playlist sync（実行 48798104525）が作ったプレイリストをリンク。公開埋め込みで23曲・曲順一致を確認（7曲目 Stay Free 4:08 も稲葉浩志名義）。
+- ③出典：https://open.spotify.com/playlist/5iLBHNomsjRZPtwwREjTjj
+- ④Museに見てほしい点：アプリのボタンから開けるか。YouTube Musicは未作成（本人のChromeがつながらず、ライブラリ確認もできていない）。
+- ⑤状態：未対応

@@ -1213,6 +1213,12 @@
       "song": "孤独のススメ",
       "spotifyUri": "spotify:track:7vIcKVfVhKmuDiInbfdfRn",
       "youtubeVideoId": "hTZH_kNUtNk"
+    },
+    "稲葉浩志\u0000Stay Free": {
+      "artist": "稲葉浩志",
+      "lookupArtist": "稲葉浩志",
+      "song": "Stay Free",
+      "spotifyUri": "spotify:track:1aQCDc5f80K6wnZDkF97Ys"
     }
   }
 }
