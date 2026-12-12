@@ -1,22 +1,26 @@
 {
   "date": "2026-12-11",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-11T10:55:30Z",
-  "complete": false,
-  "visits": 6,
-  "eventCount": 9,
-  "playlistClicks": 1,
+  "fetchedAt": "2026-12-12T07:09:31Z",
+  "complete": true,
+  "visits": 48,
+  "eventCount": 85,
+  "playlistClicks": 3,
   "topReferrers": [
     {
-      "name": "(なし・直接)",
-      "count": 3
-    },
-    {
       "name": "l.threads.com",
-      "count": 2
+      "count": 36
     },
     {
       "name": "t.co",
+      "count": 6
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 5
+    },
+    {
+      "name": "ig_text_feed_profile",
       "count": 1
     }
   ],
@@ -25,7 +29,13 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 6
+      "count": 47
+    },
+    {
+      "path": "/bz-setlist/?media_author_id=63407789731&media_id=4027407175492578777_63407789731&ranking_info_token=GCBkYTk1YTgzN2U5Zjg0YWNmYjI0NDJjZTg3N2VmOTRlNiWOvoYGFcgBFsyk4LENGBM0MDQ5ODQ0NTQyMTk0ODQ1OTcxKANtYXo4EXRocmVhZHNfZWxvX3Y5X3FlAA%3D%3D",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 1
     }
   ],
   "events": [
@@ -33,7 +43,43 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 3
+      "count": 38
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 20
+    },
+    {
+      "path": "event-show-2026-09-18-env-hiroshima",
+      "title": "公演を表示：9.18（金）｜広島県｜広島文化学園HBGホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-12-04-env-matsuyama",
+      "title": "公演を表示：12.4（金）｜愛媛｜松山市民会館 大ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-12-06-env-takamatsu",
+      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-12-11-env-tsu",
+      "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "event": true,
+      "count": 2
     },
     {
       "path": "event-cal-category-ticket",
@@ -60,14 +106,80 @@
       "count": 1
     },
     {
+      "path": "event-pl-spotify-2026-12-11-env-tsu",
+      "title": "プレイリスト Spotify：12.11（金） 三重県文化会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-10-27-env-yokosuka",
+      "title": "プレイリスト YouTube Music：10.27（火） 横須賀芸術劇場 大劇場",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-20-env-yamaguchi",
+      "title": "公演を表示：9.20（日）｜山口県｜KDDI維新ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-22-env-tsuyama",
+      "title": "公演を表示：9.22（火・祝）｜岡山県｜津山文化センター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-02-env-yamanashi",
+      "title": "公演を表示：10.2（金）｜山梨県｜YCC県民文化ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-04-env-gunma",
+      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-12-env-nara",
+      "title": "公演を表示：10.12（月・祝）｜奈良県｜なら100年会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-18-env-ibaraki",
+      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-24-env-tochigi",
+      "title": "公演を表示：10.24（土）｜栃木県｜栃木県総合文化センター メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-27-env-yokosuka",
+      "title": "公演を表示：10.27（火）｜神奈川県｜横須賀芸術劇場 大劇場",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-30-env-kyoto",
+      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-tab-shows",
-      "title": "タブ：セトリ（公演別）",
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
       "event": true,
       "count": 1
     }
