@@ -1,15 +1,15 @@
 {
   "date": "2026-12-12",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-12T07:45:26Z",
+  "fetchedAt": "2026-12-12T09:35:52Z",
   "complete": false,
-  "visits": 55,
-  "eventCount": 87,
+  "visits": 59,
+  "eventCount": 93,
   "playlistClicks": 2,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 51
+      "count": 54
     },
     {
       "name": "t.co",
@@ -17,7 +17,7 @@
     },
     {
       "name": "(なし・直接)",
-      "count": 1
+      "count": 2
     }
   ],
   "pages": [
@@ -25,7 +25,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 55
+      "count": 59
     }
   ],
   "events": [
@@ -33,13 +33,25 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 48
+      "count": 51
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 26
+      "count": 27
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 2
     },
     {
       "path": "event-tour-ALL",
@@ -80,18 +92,6 @@
     {
       "path": "event-show-2026-11-30-env-kyoto",
       "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tab-calendar",
-      "title": "タブ：カレンダー",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tab-news",
-      "title": "タブ：ニュース",
       "event": true,
       "count": 1
     },
