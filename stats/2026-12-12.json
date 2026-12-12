@@ -1,15 +1,15 @@
 {
   "date": "2026-12-12",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-12T09:35:52Z",
+  "fetchedAt": "2026-12-12T11:11:30Z",
   "complete": false,
-  "visits": 59,
-  "eventCount": 93,
+  "visits": 60,
+  "eventCount": 96,
   "playlistClicks": 2,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 54
+      "count": 55
     },
     {
       "name": "t.co",
@@ -25,7 +25,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 59
+      "count": 60
     }
   ],
   "events": [
@@ -33,13 +33,19 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 51
+      "count": 52
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 27
+      "count": 28
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "event": true,
+      "count": 3
     },
     {
       "path": "event-tab-calendar",
@@ -56,12 +62,6 @@
     {
       "path": "event-tour-ALL",
       "title": "ツアー：全部",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-tour-enV",
-      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
       "count": 2
     },
