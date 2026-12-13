@@ -1,23 +1,27 @@
 {
   "date": "2026-12-12",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-12T11:11:30Z",
-  "complete": false,
-  "visits": 60,
-  "eventCount": 96,
+  "fetchedAt": "2026-12-13T05:41:17Z",
+  "complete": true,
+  "visits": 75,
+  "eventCount": 116,
   "playlistClicks": 2,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 55
+      "count": 67
     },
     {
       "name": "t.co",
-      "count": 3
+      "count": 5
     },
     {
       "name": "(なし・直接)",
       "count": 2
+    },
+    {
+      "name": "threads",
+      "count": 1
     }
   ],
   "pages": [
@@ -25,7 +29,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 60
+      "count": 75
     }
   ],
   "events": [
@@ -33,19 +37,19 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 52
+      "count": 63
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 28
+      "count": 35
     },
     {
       "path": "event-tour-enV",
       "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
-      "count": 3
+      "count": 4
     },
     {
       "path": "event-tab-calendar",
@@ -80,6 +84,12 @@
     {
       "path": "event-pl-youtubeMusic-2026-12-11-env-tsu",
       "title": "プレイリスト YouTube Music：12.11（金） 三重県文化会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-04-env-gunma",
+      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
       "event": true,
       "count": 1
     },
