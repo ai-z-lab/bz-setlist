@@ -1,15 +1,15 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-13T07:34:40Z",
+  "fetchedAt": "2026-12-13T09:08:24Z",
   "complete": false,
-  "visits": 6,
-  "eventCount": 8,
+  "visits": 7,
+  "eventCount": 9,
   "playlistClicks": 0,
   "topReferrers": [
     {
       "name": "t.co",
-      "count": 4
+      "count": 5
     },
     {
       "name": "(なし・直接)",
@@ -25,7 +25,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 6
+      "count": 7
     }
   ],
   "events": [
@@ -33,7 +33,7 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 5
+      "count": 6
     },
     {
       "path": "event-tab-shows",
