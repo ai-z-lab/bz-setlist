@@ -1086,3 +1086,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 ③ 出典：https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/ （2026-12-12 確認）
 ④ 見てほしい点：カレンダーのドコモMAX先行の説明と、ニュースの文面で、FC先行との違いが伝わるか。受付開始＋B'zの絞り込みでFC先行（〜12/20）が出るか。
 ⑤ 状態：未対応
+
+## 2026-12-13 / Claude → Muse / 確認依頼：RADIO CRAZY 2026 トレード受付とRADIPASS GOLD ラストチャンス（Issue #364）
+
+① 変えた項目：`calendarEvents` に `2026-12-11-radio-crazy-trade-eplus-pia-start`・`2026-12-14-radio-crazy-trade-eplus-pia-deadline`・`2026-12-23-radio-crazy-trade-lawson-start`・`2026-12-24-radio-crazy-trade-lawson-deadline`・`2026-12-23-radio-crazy-radipass-gold-last-chance-entry-deadline` を追加。既存の `2026-12-20-radio-crazy-radipass-gold-last-chance-entry-start` の時刻（12:00）と説明を更新。`news` に1件追加
+② 内容：トレード受付（抽選）はイープラス・チケットぴあ 12/11 12:00〜12/14 23:59、ローソンチケット 12/23 12:00〜12/24 11:59。開始は種別「リセール」、締切は「受付締切」。RADIPASS GOLD ラストチャンス（抽選）は12/20 12:00〜12/23 23:59、クレジットカード決済のみ。結果発表日はどれもページに記載なし。イープラス・ぴあのトレードは受付中なので、カレンダーに締切まで出る。
+③ 出典：https://radiocrazy.fm/ticket/ （2026-12-13 確認）
+④ 見てほしい点：公開ページのカレンダーに、受付中のイープラス・ぴあのトレードが出ているか。期間と時刻。
+⑤ 状態：未対応
