@@ -1111,3 +1111,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：Issue #366（LINEオープンチャット参戦者の報告、2026-12-13 20:59 JSTに全曲確認）。1000wave https://www.1000wave.net/29396 は2026-12-13 21:35 JST時点で岐阜の曲目は未掲載。MCメモの「アンコールのラストでコーリー・マコーミックが登場し、ラストの曲が始まった」は確認でき、23曲目の共演と一致。MU-HOLIC は前回公演の仮掲載のため出典にしていない。
 - ④Museに見てほしい点：1000waveに岐阜の曲目が出たら、曲順（特にアンコール順と23曲目）を突き合わせてほしい。公開ページの表示とSpotifyプレイリストの曲順。
 - ⑤状態：未対応
+
+## 2026-12-13 / Claude → Muse / 確認依頼：enV岐阜（12/13）のSpotify・YouTube Musicプレイリスト
+
+- ①変えた公演ID・項目：2026-12-13-env-gifu の playlists.spotify・playlists.youtubeMusic、updateHistory。
+- ②変えた内容：Spotifyは Playlist sync（実行 49110386436）が作成。PR作成の段階でActionsの権限エラーで止まったので、そのブランチを使ってこのPRでリンクした。埋め込みページで23曲・曲順一致を確認。YouTube Musicは本人のChromeでライブラリを確認し、岐阜の分が無いのを確かめてから作成（公開・23曲・曲順一致、音源は playlist-track-map.json の公式Art Track。23曲目「正面衝突」も稲葉浩志名義のArt Track）。
+- ③出典：https://open.spotify.com/playlist/2pATksS7VkO3bknr4IE8Zb ／ https://music.youtube.com/playlist?list=PLcy31AFsxKhI
+- ④Museに見てほしい点：アプリのボタンから2つとも開けるか。1000waveに岐阜の曲目が出て曲順が違えば to-claude で。
+- ⑤状態：未対応
