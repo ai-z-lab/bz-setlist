@@ -1,15 +1,15 @@
 {
   "date": "2026-12-14",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-14T07:55:55Z",
+  "fetchedAt": "2026-12-14T09:32:03Z",
   "complete": false,
-  "visits": 68,
-  "eventCount": 110,
-  "playlistClicks": 4,
+  "visits": 73,
+  "eventCount": 125,
+  "playlistClicks": 5,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 49
+      "count": 54
     },
     {
       "name": "(なし・直接)",
@@ -33,7 +33,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 67
+      "count": 72
     },
     {
       "path": "/bz-setlist/?media_author_id=63407789731&media_id=4051246220148214687_63407789731&ranking_info_token=GCBkYWQyYzkxMjNhMzY0MGY5ODRiNTkyZTRkZjE3ZGEzMyWOvoYGFdgEFv6i+LENGBM0MDUxMjQ2MjIyMDEwNTQyMTUzKANjY284EXRocmVhZHNfZWxvX3Y5X3FlAA%3D%3D",
@@ -47,19 +47,31 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 51
+      "count": 56
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 39
+      "count": 42
     },
     {
       "path": "event-show-2026-12-11-env-tsu",
       "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
       "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "event": true,
       "count": 4
+    },
+    {
+      "path": "event-pl-spotify-2026-12-13-env-gifu",
+      "title": "プレイリスト Spotify：12.13（日） 長良川国際会議場 メインホール",
+      "event": true,
+      "count": 3
     },
     {
       "path": "event-tab-calendar",
@@ -74,20 +86,14 @@
       "count": 2
     },
     {
-      "path": "event-pl-spotify-2026-12-13-env-gifu",
-      "title": "プレイリスト Spotify：12.13（日） 長良川国際会議場 メインホール",
-      "event": true,
-      "count": 2
-    },
-    {
       "path": "event-tab-news",
       "title": "タブ：ニュース",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-tour-enV",
-      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
       "event": true,
       "count": 2
     },
@@ -110,14 +116,20 @@
       "count": 1
     },
     {
-      "path": "event-tab-songs",
-      "title": "タブ：曲別ランキング",
+      "path": "event-show-2026-11-30-env-kyoto",
+      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-tour-TMG SAYONARA",
-      "title": "ツアー：TMG SAYONARA2026",
+      "path": "event-show-2026-12-06-env-takamatsu",
+      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
       "event": true,
       "count": 1
     }
