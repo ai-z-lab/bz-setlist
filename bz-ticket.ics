@@ -956,6 +956,27 @@ LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-env-fukui-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20261216T000000
+DTEND;TZID=Asia/Tokyo:20261216T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/18福井 直前販売
+  開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：福井\nURL：https://bz-vermillion
+ .com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:福井 12/18 福井フェニックス・プラザ エルピス大
+ ホール
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-radio-crazy-fm802-program-entry@bz-setlist
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Asia/Tokyo:20261217T000000
@@ -971,6 +992,26 @@ DESCRIPTION:受付元：FM802番組特別受付。抽選受付：2026/12/1
  ：https://radiocrazy.fm/ticket/\n出典：B'zセットリスト ai-z-lab.
  github.io/bz-setlist
 LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-env-ishikawa-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20261218T000000
+DTEND;TZID=Asia/Tokyo:20261218T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/20石川 直前販売
+  開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：石川\nURL：https://bz-vermillion
+ .com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:石川 12/20 本多の森 北電ホール
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1114,6 +1155,26 @@ LOCATION:
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-07-env-kobe-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270107T000000
+DTEND;TZID=Asia/Tokyo:20270107T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/9・1/10神戸 直前
+ 販売 開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：兵庫\nURL：https://bz-vermillion
+ .com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-music-stadium-2027-docomo-max-entry-start@bz-setlist
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Asia/Tokyo:20270108T180000
@@ -1135,6 +1196,26 @@ LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-14-env-nagoya-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270114T000000
+DTEND;TZID=Asia/Tokyo:20270114T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/16・1/17名古屋 直
+ 前販売 開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：愛知\nURL：https://bz-vermillion
+ .com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:愛知 1/16・1/17 ポートメッセなごや 第1展示館
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-19-en-dome-bz-ticket-2-lottery-result@bz-setlist
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Asia/Tokyo:20270119T120000
@@ -1145,6 +1226,26 @@ DESCRIPTION:種別：当落発表\nアーティスト：Koshi Inaba\nツ
  アー：Koshi Inaba LIVE 2027 ～en-DOME～\nURL：https://bz-vermillion.
  com/en-dome/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-env-miyagi-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270121T000000
+DTEND;TZID=Asia/Tokyo:20270121T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/23宮城 直前販売 
+ 開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：宮城\nURL：https://bz-vermillion
+ .com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:宮城 1/23 セキスイハイムスーパーアリーナ
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1161,6 +1262,46 @@ DESCRIPTION:ドコモ MAX先行（抽選・d ticket）の受付締切：20
  cket\nURL：https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/\n出
  典：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-env-yokohama-0128-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270126T000000
+DTEND;TZID=Asia/Tokyo:20270126T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/28横浜 直前販売 
+ 開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：神奈川\nURL：https://bz-vermill
+ ion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:神奈川 1/28 Kアリーナ横浜
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-env-yokohama-0130-door-sale-plan@bz-setlist
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Tokyo:20270128T000000
+DTEND;TZID=Asia/Tokyo:20270128T000100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/30・1/31横浜 直前
+ 販売 開始予定
+DESCRIPTION:受付元：B’z TICKET\n公演の2日前に置いた予定
+ です。受付期間・席種・先着か抽選かは、案内が出た
+ ら更新します。\n公式の案内：公演直前に開放席が発生
+ した場合、B’z PARTY正規会員とClub-Gym会員を対象に、公
+ 演直前（注釈付チケット）の販売をB’z TICKETで実施。
+ 公演によって直前販売を行わない場合もあります。状
+ 況により販売開始が変更となる場合があります。\n種別
+ ：直前販売\nアーティスト：Koshi Inaba\nツアー：Koshi Inaba
+  LIVE 2026-2027 ～enV～\nエリア：神奈川\nURL：https://bz-vermill
+ ion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:神奈川 1/30・1/31 Kアリーナ横浜
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
