@@ -1,15 +1,15 @@
 {
   "date": "2026-12-14",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-14T05:45:32Z",
+  "fetchedAt": "2026-12-14T07:55:55Z",
   "complete": false,
-  "visits": 66,
-  "eventCount": 106,
+  "visits": 68,
+  "eventCount": 110,
   "playlistClicks": 4,
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 47
+      "count": 49
     },
     {
       "name": "(なし・直接)",
@@ -33,7 +33,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 65
+      "count": 67
     },
     {
       "path": "/bz-setlist/?media_author_id=63407789731&media_id=4051246220148214687_63407789731&ranking_info_token=GCBkYWQyYzkxMjNhMzY0MGY5ODRiNTkyZTRkZjE3ZGEzMyWOvoYGFdgEFv6i+LENGBM0MDUxMjQ2MjIyMDEwNTQyMTUzKANjY284EXRocmVhZHNfZWxvX3Y5X3FlAA%3D%3D",
@@ -47,13 +47,13 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 49
+      "count": 51
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 38
+      "count": 39
     },
     {
       "path": "event-show-2026-12-11-env-tsu",
@@ -112,6 +112,12 @@
     {
       "path": "event-tab-songs",
       "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
       "event": true,
       "count": 1
     }
