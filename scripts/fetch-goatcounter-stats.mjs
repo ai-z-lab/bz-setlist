@@ -121,6 +121,11 @@ export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms
     visits: Math.max(0, (total.total ?? 0) - (total.total_events ?? 0)),
     eventCount: total.total_events ?? 0,
     playlistClicks: sum(events.filter((h) => /^event-plg?-/.test(h.path))),
+    // 告知リンク（?from=threads / ?from=x）から開かれた回数。Issue #370
+    announceOpens: {
+      threads: sum(events.filter((h) => h.path === 'event-from-threads')),
+      x: sum(events.filter((h) => h.path === 'event-from-x')),
+    },
     topReferrers,
     ...(referrersError ? { referrersError } : {}),
     pages,
@@ -145,7 +150,7 @@ async function main() {
   for (const day of days) {
     const data = await fetchDayStats(day, { token, now });
     fs.writeFileSync(path.join(dir, `${day}.json`), JSON.stringify(data, null, 2) + '\n');
-    console.log(`${day}: 訪問 ${data.visits} / プレイリストのクリック ${data.playlistClicks}`);
+    console.log(`${day}: 訪問 ${data.visits}（告知から Threads ${data.announceOpens.threads}・X ${data.announceOpens.x}） / プレイリストのクリック ${data.playlistClicks}`);
     if (!latest || day > latest.date) latest = data;
   }
   // 過去の日付を取り直したときに latest.json を古い日へ戻さない

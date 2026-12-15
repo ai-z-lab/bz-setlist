@@ -30,6 +30,7 @@ test('API の結果をまとめる(ページ送り・イベント分け・プレ
       return json({ more: false, hits: [
         { path_id: 3, path: 'event-plg-youtubeMusic-x', title: 'plg', event: true, count: 2 },
         { path_id: 4, path: 'event-tab-cal', title: 'tab', event: true, count: 9 },
+        { path_id: 5, path: 'event-from-threads', title: 'Threadsの告知から開いた', event: true, count: 4 },
       ] });
     }
     throw new Error('unexpected ' + url);
@@ -38,7 +39,8 @@ test('API の結果をまとめる(ページ送り・イベント分け・プレ
   assert.equal(r.visits, 420);
   assert.equal(r.playlistClicks, 7);
   assert.equal(r.pages.length, 1);
-  assert.equal(r.events.length, 3);
+  assert.equal(r.events.length, 4);
+  assert.deepEqual(r.announceOpens, { threads: 4, x: 0 });
   assert.equal(r.complete, false);
   // 流入元はページ(訪問)だけ。合計がページの数と一致する
   assert.deepEqual(r.topReferrers, [{ name: '(なし・直接)', count: 300 }, { name: 't.co', count: 100 }]);
