@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-15T11:35:29Z",
+  "complete": false,
+  "visits": 9,
+  "eventCount": 15,
+  "playlistClicks": 0,
+  "announceOpens": {
+    "threads": 2,
+    "x": 2
+  },
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 3
+    },
+    {
+      "name": "l.threads.com",
+      "count": 3
+    },
+    {
+      "name": "t.co",
+      "count": 2
+    },
+    {
+      "name": "bing.com",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 9
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 6
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-1CHANCE FESTIVAL 2026",
+      "title": "ツアー：1CHANCE FESTIVAL 20262026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
