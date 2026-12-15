@@ -1055,6 +1055,26 @@ function renderImport(){
 })();
 render("news");
 </script>
+<script>
+// 告知リンクの流入元（Issue #370）。告知の返信には ?from=threads / ?from=x を付けたURLを使う。
+// 開かれた回数は印の有無に関係なく /bz-setlist にまとめ（?以降でページが分かれないように）、
+// どこの告知から開いたかは「event-from-threads」「event-from-x」として別に1回だけ数える。
+(function(){
+ window.goatcounter = window.goatcounter || {};
+ window.goatcounter.path = location.pathname || "/";
+ let from = "";
+ try{ from = (new URLSearchParams(location.search).get("from") || "").toLowerCase(); }catch(e){}
+ const label = {threads:"Threadsの告知から開いた", x:"Xの告知から開いた"}[from];
+ if(!label) return;
+ gcEvent("from-"+from, label);
+ // 再読み込みや、そのままURLを共有したときに二重に数えないよう、印はアドレスから消す
+ try{
+  const u = new URL(location.href);
+  u.searchParams.delete("from");
+  history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+ }catch(e){}
+})();
+</script>
 <script data-goatcounter="https://bz-setlist.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -1171,3 +1171,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：福井新聞 https://www.fukuishimbun.co.jp/articles/-/2771841 （Issue #375 で確認済み。こちらからは本文の取得が拒否され、検索結果の見出し「B’z稲葉浩志さん、福井で12月18日にソロライブ 福井鉄道が来場に便利なデジタルチケット販売」で一致を確認）／福井鉄道 https://fukutetsu.jp/newsDetail.php?num=569 （2026-11-18掲載、きっぷの区間・料金・購入方法・当日限りが一致。対象イベント一覧は画像のため本文では稲葉浩志を確認できず）
 - ④Museに見てほしい点：公開ページのニュース一番上に出ているか。福井新聞本文と料金・区間・有効日が一致しているか。
 - ⑤状態：未対応
+
+## 2026-12-15 / Claude → Muse / 確認依頼：告知リンクの流入元をThreads・X別に数える（Issue #370）
+
+- ①変えた項目：index.html（計測の設定）、scripts/fetch-goatcounter-stats.mjs（`announceOpens`）、tests/goatcounter-stats.test.mjs、CLAUDE.md（告知文の型）。アプリのデータ（セトリ・カレンダー・ニュース）は変えていない。
+- ②変えた内容：告知の返信に使うURLを X は `https://ai-z-lab.github.io/bz-setlist/?from=x`、Threads は `https://ai-z-lab.github.io/bz-setlist/?from=threads` にする。印付きで開いても、開かれた回数（ページ）は印なしと同じ /bz-setlist にまとまる（?以降で別ページに分かれないよう、送るパスを location.pathname に固定。12/14にThreadsの長い?付きURLで1件分かれていたのも防げる）。そのうえで GoatCounter に `event-from-threads`（Threadsの告知から開いた）／`event-from-x`（Xの告知から開いた）を1回だけ送る。送った後は印をアドレスから消すので、再読み込みや共有で二重に数えない。印なしURL・?v=などの既存URLはそのまま動く。from が threads・x 以外なら何もしない。
+- ③出典：GoatCounter の説明 https://goatcounter.com/help/path （window.goatcounter.path でパスを決められる）
+- ④Museに見てほしい点：次の告知（印付きURL）の翌日、GoatCounterで「Threadsの告知から開いた」「Xの告知から開いた」の回数が出ているか、/bz-setlist の回数が分かれていないか。印付きURLで開いて表示が壊れないか。
+- ⑤状態：未対応
