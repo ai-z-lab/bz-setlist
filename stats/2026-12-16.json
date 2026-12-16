@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-16T07:05:17Z",
+  "complete": false,
+  "visits": 8,
+  "eventCount": 3,
+  "playlistClicks": 0,
+  "announceOpens": {
+    "threads": 0,
+    "x": 0
+  },
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 7
+    },
+    {
+      "name": "www.facebook.com",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 8
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
