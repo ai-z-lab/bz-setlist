@@ -18,25 +18,8 @@ TZNAME:JST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-16-env-obihiro-goods-start@bz-setlist
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=Asia/Tokyo:20261116T133000
-DTEND;TZID=Asia/Tokyo:20261116T133100
-SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 enV 会場グッズ販
- 売開始
-DESCRIPTION:Koshi Inaba LIVE 2026-2027 ～enV～ 帯広市民文化ホー
- ル 大ホール公演の公式グッズ販売開始予定時刻：13:30
- 。天候・状況により一時中断または中止の場合あり。\n
- 種別：グッズ\nアーティスト：Koshi Inaba\nツアー：Koshi In
- aba LIVE 2026-2027 ～enV～\nエリア：北海道\n受付元：B'z Offic
- ial Website\nURL：https://bz-vermillion.com/en5/goods.html#goodsinfo\n出
- 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
-LOCATION:北海道 帯広市民文化ホール 大ホール
-X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-env-koriyama-goods-start@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20261120T133000
 DTEND;TZID=Asia/Tokyo:20261120T133100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 enV 会場グッズ販
@@ -54,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-bz-party-calendar-2027-december-shipping-deadline@bz-setlis
  t
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20261120T000000
 DTEND;TZID=Asia/Tokyo:20261120T000100
 SUMMARY:B'z⁠‌​‌⁠｜B'zカレンダー2027 12月発送分の注
@@ -81,7 +64,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-env-sendai-goods-start@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20261122T123000
 DTEND;TZID=Asia/Tokyo:20261122T123100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 enV 会場グッズ販
@@ -98,7 +81,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-env-akita-goods-start@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20261123T123000
 DTEND;TZID=Asia/Tokyo:20261123T123100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 enV 会場グッズ販
@@ -115,7 +98,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-01-27@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270127T000000
 DTEND;TZID=Asia/Tokyo:20270127T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『マグマ』アナロ
@@ -130,7 +113,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-02-24@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270224T000000
 DTEND;TZID=Asia/Tokyo:20270224T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『志庵』アナログL
@@ -145,7 +128,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-03-10@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270310T000000
 DTEND;TZID=Asia/Tokyo:20270310T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『Peace Of Mind』アナ
@@ -160,7 +143,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-04-07@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270407T000000
 DTEND;TZID=Asia/Tokyo:20270407T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『Hadou』アナログLP
@@ -175,7 +158,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-05-26@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270526T000000
 DTEND;TZID=Asia/Tokyo:20270526T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『Singing Bird』アナ
@@ -190,7 +173,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-koshi-analog-2027-06-30@bz-setlist
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;TZID=Asia/Tokyo:20270630T000000
 DTEND;TZID=Asia/Tokyo:20270630T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志『只者』アナログL
