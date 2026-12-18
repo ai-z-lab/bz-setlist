@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-18T00:39:40Z",
+  "fetchedAt": "2026-12-18T19:08:07Z",
   "complete": true,
-  "visits": 4,
-  "eventCount": 4,
+  "visits": 12,
+  "eventCount": 15,
   "playlistClicks": 0,
   "announceOpens": {
     "threads": 0,
@@ -13,15 +13,15 @@
   "topReferrers": [
     {
       "name": "(なし・直接)",
-      "count": 2
-    },
-    {
-      "name": "l.threads.com",
-      "count": 1
+      "count": 6
     },
     {
       "name": "t.co",
-      "count": 1
+      "count": 4
+    },
+    {
+      "name": "l.threads.com",
+      "count": 2
     }
   ],
   "pages": [
@@ -29,7 +29,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 4
+      "count": 12
     }
   ],
   "events": [
@@ -37,7 +37,13 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 2
+      "count": 7
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 5
     },
     {
       "path": "event-tab-news",
@@ -46,8 +52,14 @@
       "count": 1
     },
     {
-      "path": "event-tab-shows",
-      "title": "タブ：セトリ（公演別）",
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
       "count": 1
     }
