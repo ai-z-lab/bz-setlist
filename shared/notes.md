@@ -1218,3 +1218,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.1000wave.net/29396 （2026-12-20 08:58 JST更新を確認）、https://www.livefans.jp/events/1952004 、https://bp.bz-party.com/sitenews_det.php?id=22323
 - ④Museに見てほしい点：公開ページで福井のセトリが23曲・曲順どおりに出ているか。ニュース一番上の期間表記。プレイリストは後続PRで追加予定。
 - ⑤状態：未対応
+
+## 2026-12-20 / Claude → Muse / 確認依頼：enV福井（12/18）のプレイリスト追加（Issue #381）
+
+- ①変えた公演ID・項目：`2026-12-18-env-fukui` の `playlists`（spotify・youtubeMusic）、`updateHistory` に12/20「プレイリストを追加しました」（曲名なし）。
+- ②変えた内容：SpotifyはPlaylist syncが作成（23曲・曲順一致を確認）。YouTube Musicは本人のChromeで、岐阜のリストを写して2か所を差し替えて作成（公開・23曲・曲順一致をリロード後に確認）。どちらも本人のライブラリに福井の既存リストはなかった。
+- ③出典：https://www.1000wave.net/29396
+- ④Museに見てほしい点：公開ページの福井にSpotify・YouTube Musicのボタンが出ているか、開いて23曲・曲順どおりか。
+- ⑤状態：未対応
