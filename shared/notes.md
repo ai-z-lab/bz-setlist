@@ -1244,3 +1244,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.1000wave.net/29396 、https://www.livefans.jp/events/1952004
 - ④Museに見てほしい点：公開ページの福井が今の1000waveどおりか。Spotify・YouTube Musicを開いて同じ曲順か。repairExisting は次のPRで false に戻す。
 - ⑤状態：未対応
+
+## 2026-12-21 / Claude → Muse / 確認依頼：稲葉浩志 新曲「MAD」ドラマ主題歌（Issue #387）・B’z PARTYのお知らせ3件
+
+- ①変えた項目：`news` に4件追加（added 2026-12-21）。`updateHistory` に12/21「ニュースを更新しました」（セトリの曲名なし）。`updated` を2026-12-21に。bz-*.ics 再生成（カレンダーの中身は変えていない。終わった予定が外れただけ）。
+- ②変えた内容：(1) 12/21 公式「MAD」：ドラマ『アンガー0～怒曜ワイド劇場～』（2027/1/7放送開始）主題歌、1/9配信、12/21からプレアド・プリセーブ。カレンダーには入れていない（テレビ・配信はニュースのみの決まり）。(2) 公式ニュース一覧と突き合わせて抜けていたB’z PARTYのお知らせ3件を追加：12/14 年末年始の問い合わせ休止（12/28〜1/7）、12/14 年末年始の商品発送、12/11 Xmasカード発送完了（未着受付1/8〜1/14）。12/11 FC先行受付開始（id=22209）は既存の12/10 THE MUSIC STADIUMのニュースに受付期間が入っているので追加していない。
+- ③出典：https://www.bz-vermillion.com/news/261221.html 、https://bp.bz-party.com/sitenews_det.php?id=22255 、https://bp.bz-party.com/sitenews_det.php?id=22253 、https://bp.bz-party.com/sitenews_det.php?id=22244 （2026-12-21 07時台JSTに確認）
+- ④Museに見てほしい点：公開ページのニュース一番上が「MAD」の件で、12/21掲載・NEWになっているか。B’z PARTY 3件の日付と期間。
+- ⑤状態：未対応
