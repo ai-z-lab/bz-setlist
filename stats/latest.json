@@ -1,27 +1,31 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-21T00:24:56Z",
+  "fetchedAt": "2026-12-21T22:10:43Z",
   "complete": true,
-  "visits": 130,
-  "eventCount": 393,
-  "playlistClicks": 11,
+  "visits": 56,
+  "eventCount": 193,
+  "playlistClicks": 3,
   "announceOpens": {
-    "threads": 94,
-    "x": 28
+    "threads": 45,
+    "x": 3
   },
   "topReferrers": [
     {
       "name": "l.threads.com",
-      "count": 77
+      "count": 25
     },
     {
       "name": "t.co",
-      "count": 45
+      "count": 23
     },
     {
       "name": "(なし・直接)",
-      "count": 7
+      "count": 6
+    },
+    {
+      "name": "threads",
+      "count": 1
     },
     {
       "name": "www.facebook.com",
@@ -33,45 +37,27 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 130
+      "count": 56
     }
   ],
   "events": [
     {
-      "path": "event-howto-open",
-      "title": "使い方を開いた",
-      "event": true,
-      "count": 108
-    },
-    {
       "path": "event-from-threads",
       "title": "Threadsの告知から開いた",
       "event": true,
-      "count": 94
+      "count": 45
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 43
     },
     {
       "path": "event-tab-shows",
       "title": "タブ：セトリ（公演別）",
       "event": true,
-      "count": 71
-    },
-    {
-      "path": "event-from-x",
-      "title": "Xの告知から開いた",
-      "event": true,
-      "count": 28
-    },
-    {
-      "path": "event-pl-spotify-2026-12-18-env-fukui",
-      "title": "プレイリスト Spotify：12.18（金） 福井フェニックス・プラザ エルピス大ホール",
-      "event": true,
-      "count": 7
-    },
-    {
-      "path": "event-tour-enV",
-      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
-      "event": true,
-      "count": 7
+      "count": 40
     },
     {
       "path": "event-show-2026-12-13-env-gifu",
@@ -80,50 +66,20 @@
       "count": 6
     },
     {
-      "path": "event-inapp-view",
-      "title": "アプリ内ブラウザで表示",
+      "path": "event-show-2026-12-11-env-tsu",
+      "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
       "event": true,
-      "count": 3
+      "count": 4
     },
     {
-      "path": "event-pl-youtubeMusic-2026-12-18-env-fukui",
-      "title": "プレイリスト YouTube Music：12.18（金） 福井フェニックス・プラザ エルピス大ホール",
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
-      "count": 3
+      "count": 4
     },
     {
-      "path": "event-show-2026-09-18-env-hiroshima",
-      "title": "公演を表示：9.18（金）｜広島県｜広島文化学園HBGホール",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-show-2026-09-22-env-tsuyama",
-      "title": "公演を表示：9.22（火・祝）｜岡山県｜津山文化センター",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-show-2026-09-23-env-tsuyama",
-      "title": "公演を表示：9.23（水・祝）｜岡山県｜津山文化センター",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-show-2026-10-02-env-yamanashi",
-      "title": "公演を表示：10.2（金）｜山梨県｜YCC県民文化ホール",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-show-2026-11-05-env-oita",
-      "title": "公演を表示：11.5（木）｜大分県｜iichikoグランシアタ",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-show-2026-12-18-env-fukui",
-      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
       "event": true,
       "count": 3
     },
@@ -134,68 +90,44 @@
       "count": 3
     },
     {
-      "path": "event-show-2026-04-11",
-      "title": "公演を表示：4.11（土）｜福井｜サンドーム福井",
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-09-20-env-yamaguchi",
-      "title": "公演を表示：9.20（日）｜山口県｜KDDI維新ホール",
+      "path": "event-pl-spotify-2026-12-18-env-fukui",
+      "title": "プレイリスト Spotify：12.18（金） 福井フェニックス・プラザ エルピス大ホール",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-10-04-env-gunma",
-      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
+      "path": "event-show-2026-09-23-env-tsuyama",
+      "title": "公演を表示：9.23（水・祝）｜岡山県｜津山文化センター",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-10-12-env-nara",
-      "title": "公演を表示：10.12（月・祝）｜奈良県｜なら100年会館 大ホール",
+      "path": "event-show-2026-11-14-env-sapporo",
+      "title": "公演を表示：11.14（土）｜北海道｜札幌文化芸術劇場 hitaru",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-10-18-env-ibaraki",
-      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
+      "path": "event-show-2026-11-30-env-kyoto",
+      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-10-24-env-tochigi",
-      "title": "公演を表示：10.24（土）｜栃木県｜栃木県総合文化センター メインホール",
+      "path": "event-show-2026-12-04-env-matsuyama",
+      "title": "公演を表示：12.4（金）｜愛媛｜松山市民会館 大ホール",
       "event": true,
       "count": 2
     },
     {
-      "path": "event-show-2026-10-27-env-yokosuka",
-      "title": "公演を表示：10.27（火）｜神奈川県｜横須賀芸術劇場 大劇場",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-show-2026-10-31-env-okinawa",
-      "title": "公演を表示：10.31（土）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-show-2026-11-01-env-okinawa",
-      "title": "公演を表示：11.1（日）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-show-2026-11-07-env-fukuoka",
-      "title": "公演を表示：11.7（土）｜福岡県｜福岡市民ホール 大ホール",
-      "event": true,
-      "count": 2
-    },
-    {
-      "path": "event-show-2026-11-08-env-fukuoka",
-      "title": "公演を表示：11.8（日）｜福岡県｜福岡市民ホール 大ホール",
+      "path": "event-show-2026-12-06-env-takamatsu",
+      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
       "event": true,
       "count": 2
     },
@@ -206,8 +138,8 @@
       "count": 2
     },
     {
-      "path": "event-tab-songs",
-      "title": "タブ：曲別ランキング",
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
       "event": true,
       "count": 2
     },
@@ -218,32 +150,110 @@
       "count": 2
     },
     {
-      "path": "event-cal-category-live",
-      "title": "カレンダー分類：ライブ日程",
+      "path": "event-gcal-one",
+      "title": "Googleカレンダーに追加",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-pl-spotify-2026-04-05-showcase-sendai2",
-      "title": "プレイリスト Spotify：4.5（日） SENDAI GIGS",
+      "path": "event-pl-youtubeMusic-2026-12-18-env-fukui",
+      "title": "プレイリスト YouTube Music：12.18（金） 福井フェニックス・プラザ エルピス大ホール",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-show-2025-12-06-fyop-tokyo1",
-      "title": "公演を表示：12.6（土）｜東京｜東京ドーム",
+      "path": "event-show-2026-04-11",
+      "title": "公演を表示：4.11（土）｜福井｜サンドーム福井",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-show-2026-10-05-tmg-sayonara-haneda",
-      "title": "公演を表示：10.5（月）｜東京都｜Zepp Haneda (TOKYO)",
+      "path": "event-show-2026-04-12",
+      "title": "公演を表示：4.12（日）｜福井｜サンドーム福井",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-show-2026-11-14-env-sapporo",
-      "title": "公演を表示：11.14（土）｜北海道｜札幌文化芸術劇場 hitaru",
+      "path": "event-show-2026-09-18-env-hiroshima",
+      "title": "公演を表示：9.18（金）｜広島県｜広島文化学園HBGホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-20-env-yamaguchi",
+      "title": "公演を表示：9.20（日）｜山口県｜KDDI維新ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-22-env-tsuyama",
+      "title": "公演を表示：9.22（火・祝）｜岡山県｜津山文化センター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-02-env-yamanashi",
+      "title": "公演を表示：10.2（金）｜山梨県｜YCC県民文化ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-04-env-gunma",
+      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-12-env-nara",
+      "title": "公演を表示：10.12（月・祝）｜奈良県｜なら100年会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-18-env-ibaraki",
+      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-24-env-tochigi",
+      "title": "公演を表示：10.24（土）｜栃木県｜栃木県総合文化センター メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-27-env-yokosuka",
+      "title": "公演を表示：10.27（火）｜神奈川県｜横須賀芸術劇場 大劇場",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-31-env-okinawa",
+      "title": "公演を表示：10.31（土）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-01-env-okinawa",
+      "title": "公演を表示：11.1（日）｜沖縄県｜沖縄コンベンションセンター 劇場棟",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-05-env-oita",
+      "title": "公演を表示：11.5（木）｜大分県｜iichikoグランシアタ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-07-env-fukuoka",
+      "title": "公演を表示：11.7（土）｜福岡県｜福岡市民ホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-08-env-fukuoka",
+      "title": "公演を表示：11.8（日）｜福岡県｜福岡市民ホール 大ホール",
       "event": true,
       "count": 1
     },
@@ -278,44 +288,14 @@
       "count": 1
     },
     {
-      "path": "event-show-2026-11-30-env-kyoto",
-      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
+      "path": "event-show-2026-12-18-env-fukui",
+      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-show-2026-12-11-env-tsu",
-      "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-1CHANCE FESTIVAL 2026",
-      "title": "ツアー：1CHANCE FESTIVAL 20262026",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-ALL",
-      "title": "ツアー：全部",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-FYOP",
-      "title": "ツアー：FYOP2025",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-FYOP naked",
-      "title": "ツアー：FYOP naked2026",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-TMG SAYONARA",
-      "title": "ツアー：TMG SAYONARA2026",
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
       "event": true,
       "count": 1
     }
