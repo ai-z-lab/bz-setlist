@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-22T20:28:38Z",
+  "complete": true,
+  "visits": 9,
+  "eventCount": 16,
+  "playlistClicks": 1,
+  "announceOpens": {
+    "threads": 2,
+    "x": 0
+  },
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 5
+    },
+    {
+      "name": "t.co",
+      "count": 3
+    },
+    {
+      "name": "threads",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 9
+    }
+  ],
+  "events": [
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-pl-spotify-2026-12-18-env-fukui",
+      "title": "プレイリスト Spotify：12.18（金） 福井フェニックス・プラザ エルピス大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-11-env-tsu",
+      "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-13-env-gifu",
+      "title": "公演を表示：12.13（日）｜岐阜｜長良川国際会議場 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
