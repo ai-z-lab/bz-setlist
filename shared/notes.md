@@ -1286,3 +1286,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.1000wave.net/29396 、https://nas405abani.blogspot.com/2026/12/25-koshi-inaba-live-2026-2027-env-by.html 、https://www.livefans.jp/events/1952005
 - ④Museに見てほしい点：公開ページで石川が福井の次に出て、23曲・曲順どおりか。プレイリストは後続PRで追加。
 - ⑤状態：未対応
+
+## 2026-12-23 / Claude → Muse / 確認依頼：enV石川（12/20）のプレイリスト追加（Issue #394）
+
+- ①変えた公演ID・項目：`2026-12-20-env-ishikawa` の `playlists`（spotify・youtubeMusic）、`updateHistory` に12/23「プレイリストを追加しました」（曲名なし）。
+- ②変えた内容：SpotifyはPlaylist syncが作成（Actionsは自動PRを作れず止まったので、リンクはこのPRで反映）。YouTube Musicは本人のChromeで、福島のリストの音源を元に13・20曲目を差し替えて公開で作成。どちらも開き直して23曲・曲順一致を確認。本人のライブラリに石川の既存リストはなかった。
+- ③出典：Issue #394の確定セトリ
+- ④Museに見てほしい点：公開ページの石川にSpotify・YouTube Musicのボタンが出て、開いて23曲・曲順どおりか。
+- ⑤状態：未対応
