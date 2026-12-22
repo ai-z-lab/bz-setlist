@@ -19,7 +19,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-22-env-hall-group-13-resale-club-gym-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261122T120000
 DTEND;TZID=Asia/Tokyo:20261122T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 愛媛・香
@@ -37,7 +37,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-env-miyagi-pia-prereserve-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261123T110000
 DTEND;TZID=Asia/Tokyo:20261123T110100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜enV 宮城 チケットぴあ プレ
@@ -55,7 +55,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-env-sound-creator-stamp-kobe-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261123T120000
 DTEND;TZID=Asia/Tokyo:20261129T235900
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / Koshi Inaba LIVE 2026-2
@@ -72,7 +72,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-radio-crazy-official-6th-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261123T235900
 DTEND;TZID=Asia/Tokyo:20261124T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 オフィシャル6
@@ -87,7 +87,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-env-arena-pia-seven-eleven-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261123T235900
 DTEND;TZID=Asia/Tokyo:20261124T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 チケットぴあ
@@ -103,7 +103,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-en-dome-bz-ticket-1-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261124T120000
 DTEND;TZID=Asia/Tokyo:20261130T235900
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET一次・B’z PARTY先
@@ -119,7 +119,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-radio-crazy-pia-2nd-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261124T235900
 DTEND;TZID=Asia/Tokyo:20261125T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 チケットぴあ2
@@ -135,7 +135,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-radio-crazy-lawson-2nd-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261125T235900
 DTEND;TZID=Asia/Tokyo:20261126T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 ローソンチケ
@@ -151,7 +151,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-radio-crazy-pia-2nd-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261126T180000
 DTEND;TZID=Asia/Tokyo:20261126T180100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 チケットぴあ2
@@ -166,7 +166,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-env-hall-group-13-resale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261127T105900
 DTEND;TZID=Asia/Tokyo:20261127T110000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 愛媛・香
@@ -184,7 +184,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-env-arena-pia-seven-eleven-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261127T200000
 DTEND;TZID=Asia/Tokyo:20261127T200100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 チケットぴあ
@@ -200,7 +200,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-radio-crazy-lawson-2nd-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261128T150000
 DTEND;TZID=Asia/Tokyo:20261128T150100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 ローソンチケ
@@ -215,7 +215,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-env-kyoto-party-ss-direct@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261128T170000
 DTEND;TZID=Asia/Tokyo:20261128T170100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 11/30京都 SS席 B’z 
@@ -232,7 +232,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-env-kyoto-club-s-direct@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261128T170000
 DTEND;TZID=Asia/Tokyo:20261128T170100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 11/30京都 S席 B’z P
@@ -249,7 +249,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-env-sound-creator-stamp-kobe-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261129T235900
 DTEND;TZID=Asia/Tokyo:20261130T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / Koshi Inaba LIVE 2026-2
@@ -266,7 +266,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-radio-crazy-radipass-gold-4th-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T000000
 DTEND;TZID=Asia/Tokyo:20261130T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD第4回
@@ -281,7 +281,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-env-miyagi-pia-prereserve-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T110000
 DTEND;TZID=Asia/Tokyo:20261130T110100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜enV 宮城 チケットぴあ プレ
@@ -298,7 +298,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-env-kyoto-direct-sale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T150000
 DTEND;TZID=Asia/Tokyo:20261130T150100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 11/30京都 直前販売
@@ -315,7 +315,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-radio-crazy-official-final-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T190000
 DTEND;TZID=Asia/Tokyo:20261130T190100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 オフィシャル
@@ -333,7 +333,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-en-dome-bz-ticket-1-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T235900
 DTEND;TZID=Asia/Tokyo:20261201T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET一次・B’z PARTY先
@@ -346,7 +346,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-radio-crazy-seven-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T235900
 DTEND;TZID=Asia/Tokyo:20261201T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 セブン-イレブ
@@ -362,7 +362,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-env-nagoya-sfp-web-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261130T235900
 DTEND;TZID=Asia/Tokyo:20261201T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 名古屋 SF
@@ -383,7 +383,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-env-hall-group-14-resale-party-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261201T120000
 DTEND;TZID=Asia/Tokyo:20261201T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 三重・岐
@@ -401,7 +401,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-env-miyagi-pia-prereserve-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261201T180000
 DTEND;TZID=Asia/Tokyo:20261201T180100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜enV 宮城 チケットぴあ プレ
@@ -418,7 +418,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-radio-crazy-paper-ticket-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261202T190000
 DTEND;TZID=Asia/Tokyo:20261202T190100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 紙チケット抽
@@ -437,7 +437,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-env-sound-creator-stamp-kobe-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261203T100000
 DTEND;TZID=Asia/Tokyo:20261203T100100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / Koshi Inaba LIVE 2026-2
@@ -454,7 +454,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-env-hall-group-14-resale-club-gym-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261203T120000
 DTEND;TZID=Asia/Tokyo:20261203T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 三重・岐
@@ -472,7 +472,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-env-hall-group-14-resale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261204T105900
 DTEND;TZID=Asia/Tokyo:20261204T110000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 三重・岐
@@ -490,7 +490,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-env-hall-group-15-resale-party-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261204T120000
 DTEND;TZID=Asia/Tokyo:20261204T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 福井・石
@@ -508,7 +508,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-env-kagawa-direct-sale-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261204T170000
 DTEND;TZID=Asia/Tokyo:20261204T170100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
@@ -525,7 +525,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-env-arena-general-sale@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261205T100000
 DTEND;TZID=Asia/Tokyo:20261205T100100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 一般発売開始
@@ -539,7 +539,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-env-hall-group-15-resale-club-gym-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T120000
 DTEND;TZID=Asia/Tokyo:20261206T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 福井・石
@@ -557,7 +557,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-env-kagawa-direct-sale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T140000
 DTEND;TZID=Asia/Tokyo:20261206T140100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/6香川 直前販売
@@ -573,7 +573,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-radio-crazy-radipass-gold-4th-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T235900
 DTEND;TZID=Asia/Tokyo:20261207T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD第4回
@@ -588,7 +588,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-radio-crazy-official-final-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T235900
 DTEND;TZID=Asia/Tokyo:20261207T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 オフィシャル
@@ -604,7 +604,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-radio-crazy-paper-ticket-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261206T235900
 DTEND;TZID=Asia/Tokyo:20261207T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 紙チケット抽
@@ -620,7 +620,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-countdown-japan-official-resale-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261207T160000
 DTEND;TZID=Asia/Tokyo:20261207T160100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜COUNTDOWN JAPAN 26/27 公式リセー
@@ -638,7 +638,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-env-mie-direct-sale-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261209T000000
 DTEND;TZID=Asia/Tokyo:20261209T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/11三重 直前販売
@@ -656,7 +656,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-en-dome-bz-ticket-1-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261210T120000
 DTEND;TZID=Asia/Tokyo:20261210T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET一次・B’z PARTY先
@@ -669,7 +669,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-env-mie-direct-sale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261210T220000
 DTEND;TZID=Asia/Tokyo:20261210T220100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/11三重 直前販売
@@ -686,7 +686,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-env-hall-group-15-resale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261211T105900
 DTEND;TZID=Asia/Tokyo:20261211T110000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 福井・石
@@ -704,7 +704,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-radio-crazy-trade-eplus-pia-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261211T120000
 DTEND;TZID=Asia/Tokyo:20261211T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 トレード受付
@@ -721,7 +721,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-music-stadium-2027-fc-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261211T180000
 DTEND;TZID=Asia/Tokyo:20261211T180100
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
@@ -741,7 +741,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-countdown-japan-official-resale-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261214T160000
 DTEND;TZID=Asia/Tokyo:20261214T160100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜COUNTDOWN JAPAN 26/27 公式リセー
@@ -759,7 +759,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-radio-crazy-trade-eplus-pia-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261214T235900
 DTEND;TZID=Asia/Tokyo:20261215T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 トレード受付
@@ -774,7 +774,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-env-fukui-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261216T000000
 DTEND;TZID=Asia/Tokyo:20261216T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/18福井 直前販売
@@ -795,7 +795,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-radio-crazy-fm802-program-entry@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261217T000000
 DTEND;TZID=Asia/Tokyo:20261217T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 FM802番組特別受
@@ -813,7 +813,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-env-ishikawa-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261218T000000
 DTEND;TZID=Asia/Tokyo:20261218T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 12/20石川 直前販売
@@ -834,7 +834,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-radio-crazy-radipass-gold-last-chance-entry-start@bz-setlis
  t
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261220T120000
 DTEND;TZID=Asia/Tokyo:20261220T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD ラス
@@ -851,7 +851,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-music-stadium-2027-fc-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261220T235900
 DTEND;TZID=Asia/Tokyo:20261221T000000
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
@@ -865,8 +865,36 @@ LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-env-arena-equipment-seat-entry-start@bz-setlist
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Asia/Tokyo:20261221T120000
+DTEND;TZID=Asia/Tokyo:20261223T235900
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / enV アリーナ公演 
+ 機材席解放受付 受付開始
+DESCRIPTION:受付元：チケットぴあ（プレリザーブ）\n受付
+ 名：「稲葉浩志」機材席解放受付\n対象公演：\n・2027/1/
+ 9(土)・1/10(日) GLION ARENA KOBE\n・2027/1/16(土)・1/17(日) ポー
+ トメッセなごや 第1展示館\n・2027/1/23(土) セキスイハイ
+ ムスーパーアリーナ\n・2027/1/28(木)・1/30(土)・1/31(日) K
+ アリーナ横浜\n受付期間：2026/12/21 12:00 ～ 2026/12/23 23:59\n
+ 結果発表：2026/12/24 20:00頃から順次\n席種・料金：S席 13\
+ ,000円（税込）\n支払い：クレジットカードのみ（3Dセキ
+ ュア2.0対応のもの）\n受け取り：セブン-イレブンで紙
+ チケット発券（各公演の2週間前10:00から）\n備考：来場
+ 者本人のみ申込可、入場時に顔写真付き身分証が必要
+ 。12/23から稼働予定のB'z TICKET公式リセールとは別の受
+ 付です\n種別：受付開始\nアーティスト：Koshi Inaba\nツア
+ ー：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：アリーナ公演
+ \nURL：https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=13354\n出典
+ ：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:アリーナ公演 1/9・1/10 GLION ARENA KOBE / 1/16・1/17 ポ
+ ートメッセなごや 第1展示館 / 1/23 セキスイハイムスー
+ パーアリーナ / 1/28・1/30・1/31 Kアリーナ横浜
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-radio-crazy-trade-lawson-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261223T120000
 DTEND;TZID=Asia/Tokyo:20261223T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 トレード受付
@@ -881,9 +909,37 @@ LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-env-arena-equipment-seat-entry-deadline@bz-setlist
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Asia/Tokyo:20261223T235900
+DTEND;TZID=Asia/Tokyo:20261224T000000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / enV アリーナ公演 
+ 機材席解放受付 受付締切
+DESCRIPTION:受付元：チケットぴあ（プレリザーブ）\n受付
+ 名：「稲葉浩志」機材席解放受付\n対象公演：\n・2027/1/
+ 9(土)・1/10(日) GLION ARENA KOBE\n・2027/1/16(土)・1/17(日) ポー
+ トメッセなごや 第1展示館\n・2027/1/23(土) セキスイハイ
+ ムスーパーアリーナ\n・2027/1/28(木)・1/30(土)・1/31(日) K
+ アリーナ横浜\n受付期間：2026/12/21 12:00 ～ 2026/12/23 23:59\n
+ 結果発表：2026/12/24 20:00頃から順次\n席種・料金：S席 13\
+ ,000円（税込）\n支払い：クレジットカードのみ（3Dセキ
+ ュア2.0対応のもの）\n受け取り：セブン-イレブンで紙
+ チケット発券（各公演の2週間前10:00から）\n備考：来場
+ 者本人のみ申込可、入場時に顔写真付き身分証が必要
+ 。12/23から稼働予定のB'z TICKET公式リセールとは別の受
+ 付です\n種別：受付締切\nアーティスト：Koshi Inaba\nツア
+ ー：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：アリーナ公演
+ \nURL：https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=13354\n出典
+ ：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:アリーナ公演 1/9・1/10 GLION ARENA KOBE / 1/16・1/17 ポ
+ ートメッセなごや 第1展示館 / 1/23 セキスイハイムスー
+ パーアリーナ / 1/28・1/30・1/31 Kアリーナ横浜
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-radio-crazy-radipass-gold-last-chance-entry-deadline@bz-set
  list
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261223T235900
 DTEND;TZID=Asia/Tokyo:20261224T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 RADIPASS GOLD ラス
@@ -899,7 +955,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-env-arena-general-sale-tba@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261223T000000
 DTEND;TZID=Asia/Tokyo:20261223T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 B'z TICKET リセ
@@ -915,7 +971,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-radio-crazy-trade-lawson-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261224T115900
 DTEND;TZID=Asia/Tokyo:20261224T120000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜RADIO CRAZY 2026 トレード受付
@@ -929,8 +985,36 @@ LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-env-arena-equipment-seat-lottery-result@bz-setlist
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Asia/Tokyo:20261224T200000
+DTEND;TZID=Asia/Tokyo:20261224T200100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜Koshi Inaba / enV アリーナ公演 
+ 機材席解放受付 抽選結果発表
+DESCRIPTION:受付元：チケットぴあ（プレリザーブ）\n受付
+ 名：「稲葉浩志」機材席解放受付\n対象公演：\n・2027/1/
+ 9(土)・1/10(日) GLION ARENA KOBE\n・2027/1/16(土)・1/17(日) ポー
+ トメッセなごや 第1展示館\n・2027/1/23(土) セキスイハイ
+ ムスーパーアリーナ\n・2027/1/28(木)・1/30(土)・1/31(日) K
+ アリーナ横浜\n受付期間：2026/12/21 12:00 ～ 2026/12/23 23:59\n
+ 結果発表：2026/12/24 20:00頃から順次\n席種・料金：S席 13\
+ ,000円（税込）\n支払い：クレジットカードのみ（3Dセキ
+ ュア2.0対応のもの）\n受け取り：セブン-イレブンで紙
+ チケット発券（各公演の2週間前10:00から）\n備考：来場
+ 者本人のみ申込可、入場時に顔写真付き身分証が必要
+ 。12/23から稼働予定のB'z TICKET公式リセールとは別の受
+ 付です\n種別：当落発表\nアーティスト：Koshi Inaba\nツア
+ ー：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：アリーナ公演
+ \nURL：https://t.pia.jp/pia/ticketInformation.do?lotRlsCd=13354\n出典
+ ：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:アリーナ公演 1/9・1/10 GLION ARENA KOBE / 1/16・1/17 ポ
+ ートメッセなごや 第1展示館 / 1/23 セキスイハイムスー
+ パーアリーナ / 1/28・1/30・1/31 Kアリーナ横浜
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-en-dome-bz-ticket-2-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261225T120000
 DTEND;TZID=Asia/Tokyo:20270106T235900
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET二次・B’z PARTY・Cl
@@ -945,7 +1029,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-music-stadium-2027-fc-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20261225T150000
 DTEND;TZID=Asia/Tokyo:20261225T150100
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
@@ -960,7 +1044,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-en-dome-bz-ticket-2-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270106T235900
 DTEND;TZID=Asia/Tokyo:20270107T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET二次・B’z PARTY・Cl
@@ -973,7 +1057,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-env-kobe-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270107T000000
 DTEND;TZID=Asia/Tokyo:20270107T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/9・1/10神戸 直前
@@ -993,7 +1077,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-music-stadium-2027-docomo-max-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270108T180000
 DTEND;TZID=Asia/Tokyo:20270108T180100
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 ドコモ MAX先行 
@@ -1014,7 +1098,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-env-nagoya-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270114T000000
 DTEND;TZID=Asia/Tokyo:20270114T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/16・1/17名古屋 直
@@ -1034,7 +1118,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-en-dome-bz-ticket-2-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270119T120000
 DTEND;TZID=Asia/Tokyo:20270119T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET二次・B’z PARTY・Cl
@@ -1047,7 +1131,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-env-miyagi-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270121T000000
 DTEND;TZID=Asia/Tokyo:20270121T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/23宮城 直前販売 
@@ -1067,7 +1151,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-music-stadium-2027-docomo-max-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270124T235900
 DTEND;TZID=Asia/Tokyo:20270125T000000
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 ドコモ MAX先行 
@@ -1083,7 +1167,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-env-yokohama-0128-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270126T000000
 DTEND;TZID=Asia/Tokyo:20270126T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/28横浜 直前販売 
@@ -1103,7 +1187,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-env-yokohama-0130-door-sale-plan@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270128T000000
 DTEND;TZID=Asia/Tokyo:20270128T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 1/30・1/31横浜 直前
@@ -1123,7 +1207,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-22-en-dome-bz-ticket-3-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270222T120000
 DTEND;TZID=Asia/Tokyo:20270222T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET三次・B’z PARTY・Cl
@@ -1139,7 +1223,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-en-dome-bz-ticket-3-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270228T235900
 DTEND;TZID=Asia/Tokyo:20270301T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET三次・B’z PARTY・Cl
@@ -1153,7 +1237,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-en-dome-bz-ticket-3-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270310T120000
 DTEND;TZID=Asia/Tokyo:20270310T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B’z TICKET三次・B’z PARTY・Cl
@@ -1167,7 +1251,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-en-dome-ponta-pass-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270405T120000
 DTEND;TZID=Asia/Tokyo:20270405T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Pontaパス会員抽選先行 受付
@@ -1182,7 +1266,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-en-dome-ponta-pass-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270411T235900
 DTEND;TZID=Asia/Tokyo:20270412T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Pontaパス会員抽選先行 受付
@@ -1195,7 +1279,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-en-dome-ichihaya-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270412T120000
 DTEND;TZID=Asia/Tokyo:20270412T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜いち早プレリザーブ抽選先
@@ -1211,7 +1295,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-en-dome-seven-eleven-entry-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270414T120000
 DTEND;TZID=Asia/Tokyo:20270414T120100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜セブン-イレブンWEB抽選先行
@@ -1225,7 +1309,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15-en-dome-ponta-pass-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270415T200000
 DTEND;TZID=Asia/Tokyo:20270415T200100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜Pontaパス会員抽選先行 抽選
@@ -1238,7 +1322,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18-en-dome-ichihaya-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270418T235900
 DTEND;TZID=Asia/Tokyo:20270419T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜いち早プレリザーブ抽選先
@@ -1251,7 +1335,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-en-dome-ichihaya-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270422T200000
 DTEND;TZID=Asia/Tokyo:20270422T200100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜いち早プレリザーブ抽選先
@@ -1264,7 +1348,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30-en-dome-seven-eleven-entry-deadline@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270430T235900
 DTEND;TZID=Asia/Tokyo:20270501T000000
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜セブン-イレブンWEB抽選先行
@@ -1277,7 +1361,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08-en-dome-seven-eleven-lottery-result@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270508T200000
 DTEND;TZID=Asia/Tokyo:20270508T200100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜セブン-イレブンWEB抽選先行
@@ -1290,7 +1374,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-en-dome-general-sale@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270515T100000
 DTEND;TZID=Asia/Tokyo:20270515T100100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜一般発売
@@ -1303,7 +1387,7 @@ X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-03-en-dome-bz-ticket-resale-start@bz-setlist
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Asia/Tokyo:20270803T000000
 DTEND;TZID=Asia/Tokyo:20270803T000100
 SUMMARY:Koshi Inaba⁠‌​‌⁠｜B'z TICKET リセール 稼働予定
