@@ -891,6 +891,27 @@ LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-env-arena-group-01-resale-party-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20261223T120000
+DTEND;TZID=Asia/Tokyo:20261223T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 神戸 公
+ 式リセール出品・B’z PARTY購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/9 GLION ARENA KOBE\n・1/10 GLION ARENA KOBE\nリセール出品
+ ・B’z PARTYリセール購入：2026/12/23 12:00 ～ 2026/12/31 10:59\n
+ Club-Gymリセール購入：2026/12/25 12:00 ～ 2026/12/31 10:59\nリセ
+ ール出品は申込者のマイページ「チケット申込履歴」
+ から。出品されてもリセールが成立するとは限りませ
+ ん。\nチケットぴあの機材席解放受付とは別の受付です
+ 。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー：
+ Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：兵庫\nURL：https://bz
+ -vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz
+ -setlist
+LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-env-arena-equipment-seat-entry-deadline@bz-setlist
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Asia/Tokyo:20261223T235900
@@ -933,22 +954,6 @@ DESCRIPTION:受付元：FM802 RADIPASS GOLD。会員向け特別受付【
  nエリア：大阪\nURL：https://radiocrazy.fm/ticket/\n出典：B'zセ
  ットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:大阪 インテックス大阪（稲葉浩志は12/28出演）
-X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-env-arena-general-sale-tba@bz-setlist
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Asia/Tokyo:20261223T000000
-DTEND;TZID=Asia/Tokyo:20261223T000100
-SUMMARY:Koshi Inaba⁠‌​‌⁠｜アリーナ公演 B'z TICKET リセ
- ール 稼働予定
-DESCRIPTION:公式ツアーページ記載：アリーナ公演分のB'z T
- ICKETリセールは2026/12/23(水)より稼働予定。一般発売は12/
- 05 10:00（別項目）。\n種別：注意事項\nアーティスト：Ko
- shi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\nURL：https:/
- /bz-vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io
- /bz-setlist
-LOCATION:
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1010,6 +1015,27 @@ LOCATION:
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-env-arena-group-01-resale-club-gym-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20261225T120000
+DTEND;TZID=Asia/Tokyo:20261225T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 神戸 Club-
+ Gymリセール購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/9 GLION ARENA KOBE\n・1/10 GLION ARENA KOBE\nリセール出品
+ ・B’z PARTYリセール購入：2026/12/23 12:00 ～ 2026/12/31 10:59\n
+ Club-Gymリセール購入：2026/12/25 12:00 ～ 2026/12/31 10:59\nリセ
+ ール出品は申込者のマイページ「チケット申込履歴」
+ から。出品されてもリセールが成立するとは限りませ
+ ん。\nチケットぴあの機材席解放受付とは別の受付です
+ 。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー：
+ Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：兵庫\nURL：https://bz
+ -vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz
+ -setlist
+LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-music-stadium-2027-fc-lottery-result@bz-setlist
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Asia/Tokyo:20261225T150000
@@ -1022,6 +1048,69 @@ DESCRIPTION:抽選結果確認・入金期限：2026/12/25 15:00～12/26 2
  et\nURL：https://bz-vermillion.com/news/261210.html\n出典：B'zセッ
  トリスト ai-z-lab.github.io/bz-setlist
 LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-env-arena-group-01-resale-deadline@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20261231T105900
+DTEND;TZID=Asia/Tokyo:20261231T110000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 神戸 公
+ 式リセール受付終了
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/9 GLION ARENA KOBE\n・1/10 GLION ARENA KOBE\nリセール出品
+ ・B’z PARTYリセール購入：2026/12/23 12:00 ～ 2026/12/31 10:59\n
+ Club-Gymリセール購入：2026/12/25 12:00 ～ 2026/12/31 10:59\nリセ
+ ール出品は申込者のマイページ「チケット申込履歴」
+ から。出品されてもリセールが成立するとは限りませ
+ ん。\nチケットぴあの機材席解放受付とは別の受付です
+ 。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー：
+ Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：兵庫\nURL：https://bz
+ -vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz
+ -setlist
+LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-env-arena-group-02-resale-party-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270104T120000
+DTEND;TZID=Asia/Tokyo:20270104T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 名古屋 
+ 公式リセール出品・B’z PARTY購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/16 ポートメッセなごや 第1展示館\n・1/17 ポート
+ メッセなごや 第1展示館\nリセール出品・B’z PARTYリセ
+ ール購入：2027/1/4 12:00 ～ 2027/1/8 10:59\nClub-Gymリセール購
+ 入：2027/1/6 12:00 ～ 2027/1/8 10:59\nリセール出品は申込者の
+ マイページ「チケット申込履歴」から。出品されても
+ リセールが成立するとは限りません。\nチケットぴあの
+ 機材席解放受付とは別の受付です。\n種別：リセール\n
+ アーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 
+ ～enV～\nエリア：愛知\nURL：https://bz-vermillion.com/en5/\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:愛知 1/16・1/17 ポートメッセなごや 第1展示館
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-env-arena-group-02-resale-club-gym-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270106T120000
+DTEND;TZID=Asia/Tokyo:20270106T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 名古屋 Cl
+ ub-Gymリセール購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/16 ポートメッセなごや 第1展示館\n・1/17 ポート
+ メッセなごや 第1展示館\nリセール出品・B’z PARTYリセ
+ ール購入：2027/1/4 12:00 ～ 2027/1/8 10:59\nClub-Gymリセール購
+ 入：2027/1/6 12:00 ～ 2027/1/8 10:59\nリセール出品は申込者の
+ マイページ「チケット申込履歴」から。出品されても
+ リセールが成立するとは限りません。\nチケットぴあの
+ 機材席解放受付とは別の受付です。\n種別：リセール\n
+ アーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 
+ ～enV～\nエリア：愛知\nURL：https://bz-vermillion.com/en5/\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:愛知 1/16・1/17 ポートメッセなごや 第1展示館
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1058,6 +1147,27 @@ LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-env-arena-group-02-resale-deadline@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270108T105900
+DTEND;TZID=Asia/Tokyo:20270108T110000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 名古屋 
+ 公式リセール受付終了
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/16 ポートメッセなごや 第1展示館\n・1/17 ポート
+ メッセなごや 第1展示館\nリセール出品・B’z PARTYリセ
+ ール購入：2027/1/4 12:00 ～ 2027/1/8 10:59\nClub-Gymリセール購
+ 入：2027/1/6 12:00 ～ 2027/1/8 10:59\nリセール出品は申込者の
+ マイページ「チケット申込履歴」から。出品されても
+ リセールが成立するとは限りません。\nチケットぴあの
+ 機材席解放受付とは別の受付です。\n種別：リセール\n
+ アーティスト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 
+ ～enV～\nエリア：愛知\nURL：https://bz-vermillion.com/en5/\n出
+ 典：B'zセットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:愛知 1/16・1/17 ポートメッセなごや 第1展示館
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-music-stadium-2027-docomo-max-entry-start@bz-setlist
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Asia/Tokyo:20270108T180000
@@ -1076,6 +1186,69 @@ DESCRIPTION:ドコモ MAX先行（抽選・d ticket）。対象：ドコ
  ocomo.ne.jp/ticket/themusicstadium2027/\n出典：B'zセットリスト ai
  -z-lab.github.io/bz-setlist
 LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-11-env-arena-group-03-resale-party-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270111T120000
+DTEND;TZID=Asia/Tokyo:20270111T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 宮城 公
+ 式リセール出品・B’z PARTY購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/23 セキスイハイムスーパーアリーナ\nリセール
+ 出品・B’z PARTYリセール購入：2027/1/11 12:00 ～ 2027/1/18 10:
+ 59\nClub-Gymリセール購入：2027/1/13 12:00 ～ 2027/1/18 10:59\nリ
+ セール出品は申込者のマイページ「チケット申込履歴
+ 」から。出品されてもリセールが成立するとは限りま
+ せん。\nチケットぴあの機材席解放受付とは別の受付で
+ す。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー
+ ：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：宮城\nURL：https:/
+ /bz-vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io
+ /bz-setlist
+LOCATION:宮城 1/23 セキスイハイムスーパーアリーナ
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-env-arena-group-03-resale-club-gym-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270113T120000
+DTEND;TZID=Asia/Tokyo:20270113T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 宮城 Club-
+ Gymリセール購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/23 セキスイハイムスーパーアリーナ\nリセール
+ 出品・B’z PARTYリセール購入：2027/1/11 12:00 ～ 2027/1/18 10:
+ 59\nClub-Gymリセール購入：2027/1/13 12:00 ～ 2027/1/18 10:59\nリ
+ セール出品は申込者のマイページ「チケット申込履歴
+ 」から。出品されてもリセールが成立するとは限りま
+ せん。\nチケットぴあの機材席解放受付とは別の受付で
+ す。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー
+ ：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：宮城\nURL：https:/
+ /bz-vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io
+ /bz-setlist
+LOCATION:宮城 1/23 セキスイハイムスーパーアリーナ
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-env-arena-group-04-resale-party-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270114T120000
+DTEND;TZID=Asia/Tokyo:20270114T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 横浜 公
+ 式リセール出品・B’z PARTY購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/28 Kアリーナ横浜\n・1/30 Kアリーナ横浜\n・1/31 K
+ アリーナ横浜\nリセール出品・B’z PARTYリセール購入：2
+ 027/1/14 12:00 ～ 2027/1/21 10:59\nClub-Gymリセール購入：2027/1/16
+  12:00 ～ 2027/1/21 10:59\nリセール出品は申込者のマイペー
+ ジ「チケット申込履歴」から。出品されてもリセール
+ が成立するとは限りません。\nチケットぴあの機材席解
+ 放受付とは別の受付です。\n種別：リセール\nアーティ
+ スト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\n
+ エリア：神奈川\nURL：https://bz-vermillion.com/en5/\n出典：B'z
+ セットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:神奈川 1/28・1/30・1/31 Kアリーナ横浜
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
@@ -1099,6 +1272,48 @@ LOCATION:愛知 1/16・1/17 ポートメッセなごや 第1展示館
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-env-arena-group-04-resale-club-gym-start@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270116T120000
+DTEND;TZID=Asia/Tokyo:20270116T120100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 横浜 Club-
+ Gymリセール購入受付開始
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/28 Kアリーナ横浜\n・1/30 Kアリーナ横浜\n・1/31 K
+ アリーナ横浜\nリセール出品・B’z PARTYリセール購入：2
+ 027/1/14 12:00 ～ 2027/1/21 10:59\nClub-Gymリセール購入：2027/1/16
+  12:00 ～ 2027/1/21 10:59\nリセール出品は申込者のマイペー
+ ジ「チケット申込履歴」から。出品されてもリセール
+ が成立するとは限りません。\nチケットぴあの機材席解
+ 放受付とは別の受付です。\n種別：リセール\nアーティ
+ スト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\n
+ エリア：神奈川\nURL：https://bz-vermillion.com/en5/\n出典：B'z
+ セットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:神奈川 1/28・1/30・1/31 Kアリーナ横浜
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-env-arena-group-03-resale-deadline@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270118T105900
+DTEND;TZID=Asia/Tokyo:20270118T110000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 宮城 公
+ 式リセール受付終了
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/23 セキスイハイムスーパーアリーナ\nリセール
+ 出品・B’z PARTYリセール購入：2027/1/11 12:00 ～ 2027/1/18 10:
+ 59\nClub-Gymリセール購入：2027/1/13 12:00 ～ 2027/1/18 10:59\nリ
+ セール出品は申込者のマイページ「チケット申込履歴
+ 」から。出品されてもリセールが成立するとは限りま
+ せん。\nチケットぴあの機材席解放受付とは別の受付で
+ す。\n種別：リセール\nアーティスト：Koshi Inaba\nツアー
+ ：Koshi Inaba LIVE 2026-2027 ～enV～\nエリア：宮城\nURL：https:/
+ /bz-vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io
+ /bz-setlist
+LOCATION:宮城 1/23 セキスイハイムスーパーアリーナ
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-19-en-dome-bz-ticket-2-lottery-result@bz-setlist
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Asia/Tokyo:20270119T120000
@@ -1109,6 +1324,27 @@ DESCRIPTION:種別：当落発表\nアーティスト：Koshi Inaba\nツ
  アー：Koshi Inaba LIVE 2027 ～en-DOME～\nURL：https://bz-vermillion.
  com/en-dome/\n出典：B'zセットリスト ai-z-lab.github.io/bz-setlist
 LOCATION:
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-env-arena-group-04-resale-deadline@bz-setlist
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Asia/Tokyo:20270121T105900
+DTEND;TZID=Asia/Tokyo:20270121T110000
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 / ～enV～ 横浜 公
+ 式リセール受付終了
+DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
+ ：\n・1/28 Kアリーナ横浜\n・1/30 Kアリーナ横浜\n・1/31 K
+ アリーナ横浜\nリセール出品・B’z PARTYリセール購入：2
+ 027/1/14 12:00 ～ 2027/1/21 10:59\nClub-Gymリセール購入：2027/1/16
+  12:00 ～ 2027/1/21 10:59\nリセール出品は申込者のマイペー
+ ジ「チケット申込履歴」から。出品されてもリセール
+ が成立するとは限りません。\nチケットぴあの機材席解
+ 放受付とは別の受付です。\n種別：リセール\nアーティ
+ スト：Koshi Inaba\nツアー：Koshi Inaba LIVE 2026-2027 ～enV～\n
+ エリア：神奈川\nURL：https://bz-vermillion.com/en5/\n出典：B'z
+ セットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:神奈川 1/28・1/30・1/31 Kアリーナ横浜
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
