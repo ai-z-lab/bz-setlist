@@ -594,7 +594,9 @@ if (apply) {
   if (linkedShows) {
     const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
     document.data.updated = today;
-    document.data.updateHistory.unshift({ date: today, title: "プレイリスト更新", items: [`${{ spotify: "Spotify", youtubeMusic: "YouTube Music" }[providerArg] || "Spotify / YouTube Music"} のプレイリストリンクを${linkedShows}公演分追加`] });
+    // showIds：アプリのお知らせで「押すとその公演へ飛ぶ」ために使う（本文に公演名が無いため）
+    const linkedShowIds = [...new Set([...report.created, ...report.reused].filter((r) => r.url && !r.dryRun && r.reason !== "existing playlist was not modified").flatMap((r) => r.shows || []))].filter((id) => document.data.shows.some((show) => show.id === id));
+    document.data.updateHistory.unshift({ date: today, title: "プレイリスト更新", items: [`${{ spotify: "Spotify", youtubeMusic: "YouTube Music" }[providerArg] || "Spotify / YouTube Music"} のプレイリストリンクを${linkedShows}公演分追加`], ...(linkedShowIds.length ? { showIds: linkedShowIds } : {}) });
     validateBzData(document.data);
     await saveBzData(document, document.data);
   }
