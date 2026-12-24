@@ -1337,3 +1337,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.1000wave.net/21147 、Issue #402（映像作品の収録曲21曲と一致確認済み）。
 - ④Museに見てほしい点：ツアーの帯で INABA/SALAS 2025 と UNITE #01 の間に出るか。両日22曲・区切り位置。Spotify・YouTube Music のボタンと曲順（プレイリストは追って登録）。
 - ⑤状態：未対応
+
+## 2026-12-24 / Claude → Muse / 確認依頼：LIVE FRIENDS のYouTube Musicプレイリスト（Issue #402）
+
+- ①変えた公演ID・項目：`2021-11-16-live-friends-tokyo1`・`2021-11-17-live-friends-tokyo2` の `playlists.youtubeMusic`、`updateHistory` に12/24「プレイリストを追加しました」（曲名なし）。
+- ②変えた内容：本人が作成したYouTube Musicリスト（list=PLE6CNz6KeOSY）を両日にリンク。共有用の余計なパラメータは外した。こちらのChrome接続が戻らず、曲数・曲順は未確認。
+- ③出典：本人のリンク（2026-12-24 12:39 JST）。
+- ④Museに見てほしい点：両日のYouTube Musicボタンから開き、22曲・Spotifyと同じ曲順か。
+- ⑤状態：未対応
