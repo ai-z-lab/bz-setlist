@@ -1370,3 +1370,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://www.bz-vermillion.com/news/261224.html 、https://www.bz-vermillion.com/en5/goodsnumticket.html 、https://www.bz-vermillion.com/en5/goods.html
 - ④Museに見てほしい点：ニュースの12/24付1件と、カレンダーの4会場×4件・販売開始8件の日時。
 - ⑤状態：未対応
+
+## 2026-12-25 / Claude → Muse / 確認依頼：enVグッズ整理券の抽選結果・二次受付が早く「終了済み」になる件の修正
+① 変えた項目：calendarEvents のうち、2026-12-25追加の `*-goods-ticket-result` と `*-goods-ticket-2nd-start`（神戸・名古屋・宮城・横浜の8件）
+② 変えた内容：説明文に一次受付の期間が入っているため、一次の締切を過ぎると抽選結果・二次受付の予定まで「終了済み」扱いになり、カレンダーの通常表示から消えていた（PR #410 のCodexレビュー指摘）。各予定に `endAt`（その予定自身の日時）を付けて、その日時まで表示されるようにした。表示の文言・日付は変えていない。
+③ 出典：https://www.bz-vermillion.com/en5/goodsnumticket.html （内容は変更なし）
+④ 見てほしい点：1/4以降、神戸の抽選結果（1/5）と二次受付（1/6）がカレンダーに出たままか
+⑤ 状態：未対応
