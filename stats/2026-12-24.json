@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-24T20:05:58Z",
+  "complete": true,
+  "visits": 52,
+  "eventCount": 159,
+  "playlistClicks": 11,
+  "announceOpens": {
+    "threads": 41,
+    "x": 1
+  },
+  "topReferrers": [
+    {
+      "name": "l.threads.com",
+      "count": 41
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 7
+    },
+    {
+      "name": "t.co",
+      "count": 2
+    },
+    {
+      "name": "bing.com",
+      "count": 1
+    },
+    {
+      "name": "threads",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 52
+    }
+  ],
+  "events": [
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 41
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 40
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 18
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-update-jump-2021-11-16-live-friends-tokyo1",
+      "title": "更新から公演へ：11.16（火） 東京ガーデンシアター",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-update-jump-2021-11-17-live-friends-tokyo2",
+      "title": "更新から公演へ：11.17（水） 東京ガーデンシアター",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-tour-LIVE FRIENDS",
+      "title": "ツアー：LIVE FRIENDS2021",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-pl-youtubeMusic-2021-11-17-live-friends-tokyo2",
+      "title": "プレイリスト YouTube Music：11.17（水） 東京ガーデンシアター",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2021-11-16-live-friends-tokyo1",
+      "title": "公演を表示：11.16（火）｜東京｜東京ガーデンシアター",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-12-13-env-gifu",
+      "title": "公演を表示：12.13（日）｜岐阜｜長良川国際会議場 メインホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-dash",
+      "title": "タブ：Dashboard",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-1CHANCE FESTIVAL 2026",
+      "title": "ツアー：1CHANCE FESTIVAL 20262026",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2021-09-29-unite01-yokohama",
+      "title": "プレイリスト Spotify：9.29（水） 横浜アリーナ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2021-11-16-live-friends-tokyo1",
+      "title": "プレイリスト Spotify：11.16（火） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2021-11-17-live-friends-tokyo2",
+      "title": "プレイリスト Spotify：11.17（水） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2026-09-23-env-tsuyama",
+      "title": "プレイリスト Spotify：9.23（水・祝） 津山文化センター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2026-10-23-tmg-sayonara-tokyo",
+      "title": "プレイリスト Spotify：10.23（金） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2026-12-20-env-ishikawa",
+      "title": "プレイリスト Spotify：12.20（日） 本多の森 北電ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-youtubeMusic-2021-11-16-live-friends-tokyo1",
+      "title": "プレイリスト YouTube Music：11.16（火） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-10-23-tmg-sayonara-tokyo",
+      "title": "プレイリスト YouTube Music：10.23（金） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-youtubeMusic-2026-12-13-env-gifu",
+      "title": "プレイリスト YouTube Music：12.13（日） 長良川国際会議場 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2021-11-17-live-friends-tokyo2",
+      "title": "公演を表示：11.17（水）｜東京｜東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2025-11-15-fyop-nagoya1",
+      "title": "公演を表示：11.15（土）｜名古屋｜バンテリンドーム ナゴヤ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2025-11-16-fyop-nagoya2",
+      "title": "公演を表示：11.16（日）｜名古屋｜バンテリンドーム ナゴヤ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-18-env-hiroshima",
+      "title": "公演を表示：9.18（金）｜広島県｜広島文化学園HBGホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-09-23-env-tsuyama",
+      "title": "公演を表示：9.23（水・祝）｜岡山県｜津山文化センター",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-18-env-ibaraki",
+      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-22-env-sendai",
+      "title": "公演を表示：11.22（日）｜宮城｜仙台サンプラザホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-06-env-takamatsu",
+      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-18-env-fukui",
+      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-20-env-ishikawa",
+      "title": "公演を表示：12.20（日）｜石川｜本多の森 北電ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-matrix",
+      "title": "タブ：マトリクス",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-FYOP",
+      "title": "ツアー：FYOP2025",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-FYOP naked",
+      "title": "ツアー：FYOP naked2026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-FYOP+",
+      "title": "ツアー：FYOP+2026",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-UNITE #01",
+      "title": "ツアー：UNITE #012021",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
