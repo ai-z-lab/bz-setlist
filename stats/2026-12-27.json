@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-27T18:59:30Z",
+  "complete": true,
+  "visits": 20,
+  "eventCount": 44,
+  "playlistClicks": 0,
+  "announceOpens": {
+    "threads": 4,
+    "x": 1
+  },
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 9
+    },
+    {
+      "name": "l.threads.com",
+      "count": 8
+    },
+    {
+      "name": "t.co",
+      "count": 3
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 20
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 15
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 6
+    },
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tab-pairs",
+      "title": "タブ：1日目/2日目比較",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-goods",
+      "title": "カレンダー分類：グッズ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-cal-filter-type",
+      "title": "カレンダー絞り込み（種類）",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-11-28-env-wakayama",
+      "title": "公演を表示：11.28（土）｜和歌山｜和歌山県民文化会館 大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-18-env-fukui",
+      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-matrix",
+      "title": "タブ：マトリクス",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-update-jump-2021-11-16-live-friends-tokyo1",
+      "title": "更新から公演へ：11.16（火） 東京ガーデンシアター",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
