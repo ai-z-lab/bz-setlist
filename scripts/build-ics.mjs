@@ -10,7 +10,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const FEEDS = [
   // アプリのカレンダーの分類タブ（calendarEventCategory）と同じ分け方にする
   { file: "bz-live.ics", name: "B'z ライブ日程", category: "live" },
-  { file: "bz-ticket.ics", name: "B'z チケット", category: "ticket" },
+  // チケットには入金期限を入れない（予定が増えすぎないように。入金期限は別のボタンで入れる。Issue #429、2026-12-29）
+  { file: "bz-ticket.ics", name: "B'z チケット", category: "ticket", excludeTypes: ["payment_deadline"] },
+  { file: "bz-payment.ics", name: "B'z 入金期限", types: ["payment_deadline"] },
   { file: "bz-goods.ics", name: "B'z グッズ", category: "goods" },
   { file: "bz-all.ics", name: "B'z すべて", category: null }
 ];
@@ -32,7 +34,9 @@ export function buildFeeds(htmlPath = path.join(root, "index.html")) {
   const all = api.calendarEvents().filter(e => api.calendarIcsTiming(e) && (e.endDate || e.date) >= cutoffStr);
   const out = {};
   for (const f of FEEDS) {
-    const events = f.category ? all.filter(e => api.calendarEventCategory(e) === f.category) : all;
+    let events = f.category ? all.filter(e => api.calendarEventCategory(e) === f.category) : all;
+    if (f.types) events = events.filter(e => f.types.includes(e.type));
+    if (f.excludeTypes) events = events.filter(e => !f.excludeTypes.includes(e.type));
     out[f.file] = api.buildCalendarIcs(events, { name: f.name, dtstamp });
   }
   return out;
