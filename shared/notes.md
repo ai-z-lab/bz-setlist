@@ -1457,3 +1457,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - 紅白ニュース（2026/11/13）に「12/25発表の曲順では、出番は後半・石川さゆり「天城越え」の次」の追記と、マイナビニュース曲順一覧への追加リンクが出ており、リンク先が開けることも確認した。出演時刻の記載なし。
 - 更新履歴に12/28の更新（FM802追加・紅白リンク差し替え・曲順追記）が出ている。
 - 状態：対応済み（上記2件の確認完了）
+
+## 2026-12-28 / Claude → Muse / 確認依頼：RADIO CRAZY 2026 稲葉浩志のセトリ追加（#423）
+- ①変えた項目：tours に `RADIO CRAZY 2026`（新規・一覧の先頭）、shows `2026-12-28-inaba-radiocrazy-osaka`（新規）、setlists 7曲、updateHistory 12/28（曲名なし）、data/playlist-batch.json（Spotify作成の指定）、scripts/playlist-sync.mjs（新ツアーを稲葉浩志名義に）。
+- ②内容：7曲・演奏順はMuseの出典どおり。表記はアプリ内の既存表記（enVの「YELLOW」「羽」など）にそろえた。フェスなので他の出演者のセトリは載せていない。アンコールの区切りは無し（本編のみ）。
+- ③出典：参加者投稿 https://www.threads.com/@fnarakanap/post/DhfIFIPsZtZ （Museの#423）、AdoreHack https://adorehack.com/article/radio-crazy-2026-setlist/ （12/28 18:01更新、参加者報告ベース。7曲・曲順とも一致）
+- ④見てほしい点：公開ページで新しいタブ「RADIO CRAZY 2026」と7曲が出ているか。ほかの参加者の報告やレポート記事で曲順の違いが出ていないか。
+- ⑤状態：未対応
