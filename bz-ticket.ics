@@ -895,12 +895,30 @@ DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Tokyo:20261225T150000
 DTEND;TZID=Asia/Tokyo:20261225T150100
 SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
- 会員先行 抽選結果確認・入金開始
-DESCRIPTION:抽選結果確認・入金期限：2026/12/25 15:00～12/26 2
- 2:00。\n種別：当落発表\nアーティスト：B'z\nツアー：doco
- mo presents THE MUSIC STADIUM 2027\nエリア：東京\n受付元：d tick
- et\nURL：https://bz-vermillion.com/news/261210.html\n出典：B'zセッ
- トリスト ai-z-lab.github.io/bz-setlist
+ 会員先行 当落発表（入金期限 12/26 22:00）
+DESCRIPTION:抽選結果確認・入金：2026/12/25 15:00～12/26 22:00
+ 。当落発表から入金期限まで約31時間しかないため、入
+ 金期限を別の予定にも入れています。\n種別：当落発表
+ \nアーティスト：B'z\nツアー：docomo presents THE MUSIC STADIUM 
+ 2027\nエリア：東京\n受付元：d ticket\nURL：https://bz-vermillio
+ n.com/news/261210.html\n出典：B'zセットリスト ai-z-lab.github.io/
+ bz-setlist
+LOCATION:東京 MUFGスタジアム（国立競技場）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-music-stadium-2027-fc-payment-deadline@bz-setlist
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Tokyo:20261226T220000
+DTEND;TZID=Asia/Tokyo:20261226T220100
+SUMMARY:B'z⁠‌​‌⁠｜THE MUSIC STADIUM 2027 アーティストFC
+ 会員先行 入金期限
+DESCRIPTION:当選した方の入金期限：2026/12/26 22:00（抽選結
+ 果確認・入金は12/25 15:00から）。出典：B'z公式ニュース
+ 。\n種別：入金期限\nアーティスト：B'z\nツアー：docomo p
+ resents THE MUSIC STADIUM 2027\nエリア：東京\n受付元：d ticket\n
+ URL：https://bz-vermillion.com/news/261210.html\n出典：B'zセットリ
+ スト ai-z-lab.github.io/bz-setlist
 LOCATION:東京 MUFGスタジアム（国立競技場）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
