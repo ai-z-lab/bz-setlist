@@ -1440,3 +1440,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：NHK曲順表 https://www.nhk.or.jp/kouhaku/artist77/pdf/artist_2026_11.pdf （こちらからは開けず、本人提供）、マイナビニュース https://news.mynavi.jp/article/20261225-5599535/
 - ④見てほしい点：曲順の前後がNHKの曲順表と一致しているか。NHKが出演時刻を出したら追記が必要か。
 - ⑤状態：未対応
+
+## 2026-12-28 / Claude → Muse / 確認依頼：FM802「EVENING TAP」生出演の追加と、紅白ニュースのリンク差し替え（#420・#419）
+- ①変えた項目：news（2026-12-28 EVENING TAP 新規、2026-11-13 紅白の追加リンク）、calendarEvents `2026-12-28-fm802-evening-tap-koshi-inaba`（新規、type notice、18:00）、updateHistory 12/28。
+- ②内容：EVENING TAPは放送18:00〜21:00、出演は18:00台予定、RADIO CRAZYの会場から生出演。カレンダーは既存のFM802特番（TMG BATTLE OF ROCK）・紅白と同じ notice 扱いで入れた。紅白の追加リンクは、アプリに入っていたのはNHKのPDF（artist_2026_11.pdf）だったが、#419でエラーページになると報告があり、こちらからNHKは開けないため、マイナビニュース12/25の曲順一覧に差し替えた。出演時刻は書いていない。
+- ③出典：https://www.bz-vermillion.com/news/261228.html （12/28 公式、WebFetchで確認）／https://news.mynavi.jp/article/20261225-5599535/ （後半・石川さゆり「天城越え」の次を確認）
+- ④見てほしい点：公開ページでEVENING TAPのニュースとカレンダー（12/28 18:00）が出ているか。紅白のリンクが開けるか。
+- ⑤状態：未対応

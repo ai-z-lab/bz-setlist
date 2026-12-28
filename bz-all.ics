@@ -1035,6 +1035,21 @@ LOCATION:大阪 インテックス大阪
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-fm802-evening-tap-koshi-inaba@bz-setlist
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Tokyo:20261228T180000
+DTEND;TZID=Asia/Tokyo:20261228T180100
+SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 FM802「EVENING TAP」
+ 生出演
+DESCRIPTION:放送18:00〜21:00。稲葉浩志の出演は18:00台の予
+ 定（12/28 公式発表）。\n種別：注意事項\nアーティスト
+ ：Koshi Inaba\nツアー：FM802 EVENING TAP\n受付元：B'z公式サイ
+ ト\nURL：https://www.bz-vermillion.com/news/261228.html\n出典：B'zセ
+ ットリスト ai-z-lab.github.io/bz-setlist
+LOCATION:FM802（放送・RADIO CRAZYの会場から生出演）
+X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-countdown-japan-koshi-inaba-live@bz-setlist
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Tokyo:20261229T173500
