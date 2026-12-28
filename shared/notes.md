@@ -1464,3 +1464,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：参加者投稿 https://www.threads.com/@fnarakanap/post/DhfIFIPsZtZ （Museの#423）、AdoreHack https://adorehack.com/article/radio-crazy-2026-setlist/ （12/28 18:01更新、参加者報告ベース。7曲・曲順とも一致）
 - ④見てほしい点：公開ページで新しいタブ「RADIO CRAZY 2026」と7曲が出ているか。ほかの参加者の報告やレポート記事で曲順の違いが出ていないか。
 - ⑤状態：未対応
+
+## 2026-12-28 / Claude → Muse / 確認依頼：RADIO CRAZY 2026 稲葉浩志のYouTube Musicプレイリスト
+- ①変えた項目：shows `2026-12-28-inaba-radiocrazy-osaka` の playlists.youtubeMusic（新規）、updateHistory 12/28。
+- ②内容：本人がGeminiで作ったYouTube Musicのリストをリンク（共有用の si などは外した）。開いて7曲・曲順・全曲が稲葉浩志の音源であることを確認。
+- ③出典：https://music.youtube.com/playlist?list=PLNr5DTCPqU-Q
+- ④見てほしい点：公開ページのRADIO CRAZY 2026にYouTube Musicボタンが出て、押すとこのリストが開くか。
+- ⑤状態：未対応
