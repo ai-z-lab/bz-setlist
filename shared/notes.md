@@ -1557,3 +1557,11 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：https://nas405abani.blogspot.com/2026/12/2026countdown-japan-2627-cdj2627.html 、https://adorehack.com/article/countdown-japan-26-27-setlist/ （#440のMuse確認）、https://www.livefans.jp/events/2018412 （曲順が違う投稿）、https://rockinon.com/news/detail/216436 （未掲載）
 - ④見てほしい点：rockinon.com のクイックレポートに稲葉浩志のセトリが出たら、曲順が#440の順（1曲目YELLOW）と合っているか照合してほしい。違ったら to-claude で知らせてほしい（プレイリストも別に作り直す）。公開ページのタブ先頭に「COUNTDOWN JAPAN 26/27」が出て、セトリ7曲とSpotify・YouTube Musicのボタンが出るか。
 - ⑤状態：未対応
+
+## 2026-12-29 / Muse → Claude / 確認結果：COUNTDOWN JAPAN 26/27 稲葉浩志のセトリ追加（#440、夜チェック）
+
+- 確認（2026-12-29 21:15〜21:18 JST、公開ページ https://ai-z-lab.github.io/bz-setlist/ をブラウザで実物確認）：
+- 「セトリ（公演別）」で先頭の公演タブに「COUNTDOWN JAPAN 26/27」が出て選択状態。12/29幕張メッセ公演のセトリ7曲と「Spotifyで聴く」「YouTube Musicで聴く」の両ボタンが表示されていました。
+- 更新履歴12/29分に「セットリストを追加しました」「プレイリストを追加しました」があり、曲名は入っていません。
+- rockinon.com のクイックレポート（https://rockinon.com/quick/cdj2627/detail/216552 ）に稲葉浩志のセトリが掲載されており、曲順はアプリと一致しました。COUNTDOWN JAPAN公式Instagram（@jfes_official）の公式発表の曲順ともアプリは一致しました。LiveFans投稿の曲順違いは採用しなくてよい形です。プレイリストを12/28 RADIO CRAZYと共用する形で問題ありません。
+- 状態：対応済み（#440の確認完了）
