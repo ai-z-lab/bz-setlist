@@ -706,7 +706,7 @@ function calendarOneByOneHint(){
  return `<div class="subChoice"><div class="subChoiceTitle">方法1：1件だけ入れる</div><div class="subStep">下の予定の一覧で、入れたい予定の ${btn} を押す。</div><div class="calendarActions"><a class="icsExportBtn subBtn" href="#calendarList" data-scroll-list="1">予定の一覧へ ↓</a></div></div>`;
 }
 function calendarOtherAppsBox(){
- const copies = CALENDAR_SUB_FEEDS.map(f=>`<button type="button" class="${calendarSubBtnClass(f)}" data-copy-url="https://${CALENDAR_SUB_BASE}${f.file}">${calendarSubBtnText(f,"copy")}</button>`).join("");
+ const copies = CALENDAR_SUB_FEEDS.map(f=>`<button type="button" class="${calendarSubBtnClass(f)}" data-copy-url="https://${CALENDAR_SUB_BASE}${f.file}" data-copy-feed="${f.key}">${calendarSubBtnText(f,"copy")}</button>`).join("");
  // いま上に出しているのと反対のカレンダー(iPhoneならGoogle、MacなどならApple)のリンクも出す
  let alt = "";
  if(!calendarIsAndroid()){
@@ -715,7 +715,7 @@ function calendarOtherAppsBox(){
   const links = CALENDAR_SUB_FEEDS.map(f=>{
    const feed = "webcal://" + CALENDAR_SUB_BASE + f.file;
    const href = iosLike ? `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(feed)}` : feed;
-   return `<a class="${calendarSubBtnClass(f)}" href="${href}">${calendarSubBtnText(f,"short")}</a>`;
+   return `<a class="${calendarSubBtnClass(f)}" data-sub-feed="${f.key}" data-sub-how="other" href="${href}">${calendarSubBtnText(f,"short")}</a>`;
   }).join("");
   alt = `<div class="subStep">${label}：</div><div class="calendarActions">${links}</div>`;
  }
@@ -725,7 +725,7 @@ function calendarRecoBox(){
  return `<div class="recoBox">★ おすすめ：ライブ日程・チケット・グッズを、別々に入れる<small>ボタンの色は、上のタブと同じ色です。別々に入れると、自分のカレンダーでも色を分けられて見やすくなります。「すべて」は1つにまとまり、色分けできません。「チケット」には入金期限は入りません。入金を忘れたくない人は「入金期限」も入れてください。</small></div>`;
 }
 function renderCalendarSubscribeAndroid(){
- const copies = CALENDAR_SUB_FEEDS.map(f=>`<button type="button" class="${calendarSubBtnClass(f)}" data-copy-url="https://${CALENDAR_SUB_BASE}${f.file}">${calendarSubBtnText(f,"copy")}</button>`).join("");
+ const copies = CALENDAR_SUB_FEEDS.map(f=>`<button type="button" class="${calendarSubBtnClass(f)}" data-copy-url="https://${CALENDAR_SUB_BASE}${f.file}" data-copy-feed="${f.key}">${calendarSubBtnText(f,"copy")}</button>`).join("");
  return `<div class="subBox"><div class="subTitle">カレンダーに入れる（Android）</div>${calendarOneByOneHint()}<div class="subChoiceTitle">方法2：まとめて入れる（自動で更新）</div>${calendarRecoBox()}<div class="subStep">① 入れたいものの「URLをコピー」を押す（ライブだけなら赤いボタン）</div><div class="calendarActions">${copies}</div><div class="subStep">② 下のボタンでGoogleカレンダーの設定ページを開く<br>③ Chromeの右上メニュー（⋮）で「PC版サイト」にチェックを付ける<br>④ 欄にURLを貼って「カレンダーを追加」を押す</div><div class="calendarActions"><a class="icsExportBtn subBtn" href="https://calendar.google.com/calendar/u/0/r/settings/addbyurl">Googleカレンダーの設定ページを開く</a></div><div class="subAuto">一度やれば、予定が増えたとき自動で入ります。</div>${calendarOtherAppsBox()}<div class="subNote">※Androidは、機種やアプリの版によって動きが違います。うまくいかないときは、パソコンで同じ手順をするか、予定の一覧にある「Googleカレンダーに追加」で1件ずつ入れてください。</div></div>`;
 }
 function renderCalendarSubscribe(){
@@ -799,10 +799,10 @@ function downloadCalendarIcsOne(eventId){
  setTimeout(()=>URL.revokeObjectURL(url), 60000);
 }
 function bindCalendarFilters(){
- document.querySelectorAll('a[href^="https://calendar.google.com/"]').forEach(a=>{ if(!a.dataset.gcBound){ a.dataset.gcBound="1"; a.addEventListener("click", ()=>gcEvent("gcal-one", "Googleカレンダーに追加")); } });
+ document.querySelectorAll('a[href^="https://calendar.google.com/"]:not([data-sub-feed])').forEach(a=>{ if(!a.dataset.gcBound){ a.dataset.gcBound="1"; a.addEventListener("click", ()=>gcEvent("gcal-one", "Googleカレンダーに追加")); } });
  document.querySelectorAll("[data-scroll-list]").forEach(a=>{ a.onclick=ev=>{ ev.preventDefault(); const el=document.querySelector("#calendarList"); if(el) el.scrollIntoView({behavior:"smooth", block:"start"}); }; });
- document.querySelectorAll("[data-copy-url]").forEach(btn=>{ if(!btn.dataset.gcBound){ btn.dataset.gcBound="1"; btn.addEventListener("click", ()=>{ const url=btn.dataset.copyUrl; const done=()=>{ const old=btn.dataset.label||btn.textContent; btn.dataset.label=old; btn.textContent="コピーしました"; setTimeout(()=>{btn.textContent=old;},2000); gcEvent("sub-copy","購読URLコピー："+old); }; try{ navigator.clipboard.writeText(url).then(done, ()=>{ prompt("このURLをコピーしてください", url); }); }catch(e){ prompt("このURLをコピーしてください", url); } }); } });
- document.querySelectorAll("[data-sub-feed]").forEach(a=>{ if(!a.dataset.gcBound){ a.dataset.gcBound="1"; a.addEventListener("click", ()=>gcEvent("sub-"+a.dataset.subFeed, "カレンダー購読："+a.textContent)); } });
+ document.querySelectorAll("[data-copy-url]").forEach(btn=>{ if(!btn.dataset.gcBound){ btn.dataset.gcBound="1"; btn.addEventListener("click", ()=>{ const url=btn.dataset.copyUrl; const done=()=>{ const old=btn.dataset.label||btn.textContent; btn.dataset.label=old; btn.textContent="コピーしました"; setTimeout(()=>{btn.textContent=old;},2000); const feed=CALENDAR_SUB_FEEDS.find(f=>f.key===btn.dataset.copyFeed); gcEvent("sub-copy-"+(feed?feed.key:"unknown"),"カレンダーURLコピー："+(feed?feed.label:"不明")); }; try{ navigator.clipboard.writeText(url).then(done, ()=>{ prompt("このURLをコピーしてください", url); }); }catch(e){ prompt("このURLをコピーしてください", url); } }); } });
+ document.querySelectorAll("[data-sub-feed]").forEach(a=>{ if(!a.dataset.gcBound){ a.dataset.gcBound="1"; a.addEventListener("click", ()=>{ const feed=CALENDAR_SUB_FEEDS.find(f=>f.key===a.dataset.subFeed); const label=feed?feed.label:a.dataset.subFeed; const other=a.dataset.subHow==="other"; gcBeacon("sub-"+a.dataset.subFeed+(other?"-other":""), "自分のカレンダーに入れる："+label+(other?"（別のカレンダーアプリ）":"")); }); } });
  document.querySelectorAll("[data-ics-event]").forEach(a=>a.onclick=ev=>{ev.preventDefault(); downloadCalendarIcsOne(a.dataset.icsEvent);});
  document.querySelectorAll("[data-calendar-type]").forEach(btn=>btn.onclick=()=>{selectedCalendarTypes=calendarToggleSelection(selectedCalendarTypes, btn.dataset.calendarType); gcEvent("cal-filter-type","カレンダー絞り込み（種類）"); renderCalendar();});
  document.querySelectorAll("[data-calendar-artist]").forEach(btn=>btn.onclick=()=>{selectedCalendarArtists=calendarToggleSelection(selectedCalendarArtists, btn.dataset.calendarArtist); gcEvent("cal-filter-artist","カレンダー絞り込み（アーティスト）"); renderCalendar();});
