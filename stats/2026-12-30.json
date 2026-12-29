@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-29T23:04:58Z",
+  "complete": false,
+  "visits": 6,
+  "eventCount": 12,
+  "playlistClicks": 0,
+  "announceOpens": {
+    "threads": 1,
+    "x": 1
+  },
+  "calendarAdds": {
+    "live": 0,
+    "ticket": 0,
+    "payment": 0,
+    "goods": 0,
+    "all": 0,
+    "oneByOne": 0
+  },
+  "topReferrers": [
+    {
+      "name": "t.co",
+      "count": 3
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 2
+    },
+    {
+      "name": "l.threads.com",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 6
+    }
+  ],
+  "events": [
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-update-jump-2026-12-29-inaba-cdj-makuhari",
+      "title": "更新から公演へ：12.29（火） 幕張メッセ",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-COUNTDOWN JAPAN 26/27",
+      "title": "ツアー：COUNTDOWN JAPAN 26/272026",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
