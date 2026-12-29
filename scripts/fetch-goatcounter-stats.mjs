@@ -62,6 +62,17 @@ function makeGet(token, fetchImpl, sleep) {
   };
 }
 
+// アプリの CALENDAR_SUB_FEEDS と同じ分類
+export const CALENDAR_FEED_KEYS = ['live', 'ticket', 'payment', 'goods', 'all'];
+export function calendarAdds(events, sum = (l) => l.reduce((n, h) => n + h.count, 0)) {
+  const out = {};
+  for (const k of CALENDAR_FEED_KEYS) {
+    out[k] = sum(events.filter((h) => h.path === `event-sub-${k}` || h.path === `event-sub-${k}-other` || h.path === `event-sub-copy-${k}`));
+  }
+  out.oneByOne = sum(events.filter((h) => h.path === 'event-gcal-one' || h.path === 'event-ics-one'));
+  return out;
+}
+
 export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), now = new Date() } = {}) {
   const get = makeGet(token, fetchImpl, sleep);
   const range = jstDayRange(day);
@@ -126,6 +137,8 @@ export async function fetchDayStats(day, { token, fetchImpl = fetch, sleep = (ms
       threads: sum(events.filter((h) => h.path === 'event-from-threads')),
       x: sum(events.filter((h) => h.path === 'event-from-x')),
     },
+    // 「自分のカレンダーに入れる」系のボタンが押された回数。分類ごと（ボタン・別アプリ用・URLコピーを合計）と、1件ずつの追加
+    calendarAdds: calendarAdds(events, sum),
     topReferrers,
     ...(referrersError ? { referrersError } : {}),
     pages,

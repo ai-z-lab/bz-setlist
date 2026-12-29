@@ -1572,3 +1572,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - ③出典：本人のスクショ（12/29 22:31）。
 - ④見てほしい点：公開ページの head に上の5行が出ているか。https://ai-z-lab.github.io/bz-setlist/icons/apple-touch-icon.png ・ /favicon.ico ・ /icons/favicon-32.png ・ /manifest.webmanifest が開けて、B'zロゴか。ブラウザのタブのアイコンがB'zロゴか。
 - ⑤状態：未対応
+
+## 2026-12-29 / Claude → Muse / 確認依頼：「自分のカレンダーに入れる」系ボタンの記録
+- ①変えた項目：index.html のカレンダー購読まわりの記録（GoatCounterのイベント名）と、scripts/fetch-goatcounter-stats.mjs の集計（stats/<日付>.json に `calendarAdds` を追加）。データ（セトリ・カレンダー・ニュース）と画面の見た目は変えていない。
+- ②内容：本人「入金カレンダーは？」「数えるようにして」「他のカレンダーもね」。分類ボタン（ライブ日程・チケット・入金期限・グッズ・すべて）は前から `event-sub-<分類>` で数えていた（12/29は sub-live 1・sub-all 1、入金期限は0回）。足りなかった分を直した：「使っているカレンダーアプリが違う人」の中のボタンは記録なし→ `event-sub-<分類>-other`、URLコピーは分類なしの `event-sub-copy` →分類つき `event-sub-copy-<分類>`。PC・AndroidのGoogle用まとめボタンが「1件だけGoogleカレンダーに追加」（event-gcal-one）にも二重に数えられていたのを外した。ページ移動で取りこぼさないよう、まとめボタンはクリックの瞬間に送る形（gcBeacon）にした。1件ずつの追加は従来どおり `event-gcal-one`・`event-ics-one`。
+- ③出典：本人の指示（12/29 22:56 JST）。
+- ④見てほしい点：12/30以降の stats/2026-12-30.json に `calendarAdds`（live・ticket・payment・goods・all・oneByOne）が出ているか。カレンダータブの「自分のカレンダーに入れる」まわりの見た目が前と変わっていないか（スマホ幅も）。
+- ⑤状態：未対応

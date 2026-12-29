@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { jstDate, jstDayRange, fetchDayStats, defaultDays } from '../scripts/fetch-goatcounter-stats.mjs';
+import { jstDate, jstDayRange, fetchDayStats, defaultDays, calendarAdds } from '../scripts/fetch-goatcounter-stats.mjs';
 
 test('日本時間の日付と範囲', () => {
   assert.equal(jstDate(new Date('2026-12-01T15:30:00Z')), '2026-12-02');
@@ -78,4 +78,13 @@ test('一時的な 404 は取り直す', async () => {
   const r = await fetchDayStats('2026-12-01', { token: 't', fetchImpl, sleep: async () => {} });
   assert.equal(r.visits, 8);
   assert.equal(n, 2);
+});
+
+test('自分のカレンダーに入れるボタンの回数を分類ごとにまとめる', () => {
+  const ev = (path, count) => ({ path, count, event: true });
+  const r = calendarAdds([
+    ev('event-sub-payment', 2), ev('event-sub-payment-other', 1), ev('event-sub-copy-payment', 1),
+    ev('event-sub-live', 3), ev('event-sub-copy', 9), ev('event-gcal-one', 2), ev('event-ics-one', 1), ev('event-tab-calendar', 7),
+  ]);
+  assert.deepEqual(r, { live: 3, ticket: 0, payment: 4, goods: 0, all: 0, oneByOne: 3 });
 });
