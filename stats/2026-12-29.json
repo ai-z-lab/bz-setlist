@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2026-12-29T03:43:13Z",
+  "complete": false,
+  "visits": 61,
+  "eventCount": 186,
+  "playlistClicks": 1,
+  "announceOpens": {
+    "threads": 54,
+    "x": 2
+  },
+  "topReferrers": [
+    {
+      "name": "l.threads.com",
+      "count": 53
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 5
+    },
+    {
+      "name": "t.co",
+      "count": 2
+    },
+    {
+      "name": "threads",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 61
+    }
+  ],
+  "events": [
+    {
+      "path": "event-from-threads",
+      "title": "Threadsの告知から開いた",
+      "event": true,
+      "count": 54
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 51
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 20
+    },
+    {
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
+      "event": true,
+      "count": 9
+    },
+    {
+      "path": "event-update-jump-2026-12-28-inaba-radiocrazy-osaka",
+      "title": "更新から公演へ：12.28（月） インテックス大阪",
+      "event": true,
+      "count": 8
+    },
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-tour-1CHANCE FESTIVAL 2026",
+      "title": "ツアー：1CHANCE FESTIVAL 20262026",
+      "event": true,
+      "count": 4
+    },
+    {
+      "path": "event-inapp-view",
+      "title": "アプリ内ブラウザで表示",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tour-TMG SAYONARA",
+      "title": "ツアー：TMG SAYONARA2026",
+      "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-cal-filter-type",
+      "title": "カレンダー絞り込み（種類）",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-from-x",
+      "title": "Xの告知から開いた",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-show-2026-11-28-env-wakayama",
+      "title": "公演を表示：11.28（土）｜和歌山｜和歌山県民文化会館 大ホール",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-pairs",
+      "title": "タブ：1日目/2日目比較",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-FYOP naked",
+      "title": "ツアー：FYOP naked2026",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-INABA/SALAS 2025",
+      "title": "ツアー：INABA/SALAS 20252025",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tour-RADIO CRAZY 2026",
+      "title": "ツアー：RADIO CRAZY 20262026",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-cal-category-ticket",
+      "title": "カレンダー分類：チケット",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-pl-spotify-2026-12-28-inaba-radiocrazy-osaka",
+      "title": "プレイリスト Spotify：12.28（月） インテックス大阪",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-06-27-fyop-naked-yokohama1",
+      "title": "公演を表示：6.27（土）｜神奈川｜Kアリーナ横浜",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-06-28-fyop-naked-yokohama2",
+      "title": "公演を表示：6.28（日）｜神奈川｜Kアリーナ横浜",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-05-tmg-sayonara-haneda",
+      "title": "公演を表示：10.5（月）｜東京都｜Zepp Haneda (TOKYO)",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-10-21-tmg-sayonara-nagoya",
+      "title": "公演を表示：10.21（水）｜愛知県｜Zepp Nagoya",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-13-env-gifu",
+      "title": "公演を表示：12.13（日）｜岐阜｜長良川国際会議場 メインホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-18-env-fukui",
+      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-show-2026-12-20-env-ishikawa",
+      "title": "公演を表示：12.20（日）｜石川｜本多の森 北電ホール",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-all",
+      "title": "カレンダー購読：すべて",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-live",
+      "title": "カレンダー購読：公演",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-songs",
+      "title": "タブ：曲別ランキング",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
