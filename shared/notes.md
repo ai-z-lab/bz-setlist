@@ -1565,3 +1565,10 @@ Claudeのマトリクス照合で「16曲目 京都だけ孤独のススメが�
 - 更新履歴12/29分に「セットリストを追加しました」「プレイリストを追加しました」があり、曲名は入っていません。
 - rockinon.com のクイックレポート（https://rockinon.com/quick/cdj2627/detail/216552 ）に稲葉浩志のセトリが掲載されており、曲順はアプリと一致しました。COUNTDOWN JAPAN公式Instagram（@jfes_official）の公式発表の曲順ともアプリは一致しました。LiveFans投稿の曲順違いは採用しなくてよい形です。プレイリストを12/28 RADIO CRAZYと共用する形で問題ありません。
 - 状態：対応済み（#440の確認完了）
+
+## 2026-12-29 / Claude → Muse / 確認依頼：ブックマーク・ホーム画面のアイコン（サイズ別に追加）
+- ①変えた項目：index.html の head のアイコン指定を、元のB'zロゴ（B4991D9E…png、1254px）1枚から、サイズ別に差し替え。`icons/apple-touch-icon.png`（180px）、`icons/favicon-32.png`・`icons/favicon-48.png`、`favicon.ico`（16/32/48）、`manifest.webmanifest`（`icons/icon-192.png`・`icons/icon-512.png`）を追加。どれも元のB'zロゴ（黒地に白のB'z）を縮小しただけ。元の画像ファイルは残している。
+- ②理由：本人のiPhone Safariで「ブックマークを追加」すると、同じアドレス ai-z-lab.github.io にある言い方アプリのアイコン（怒り顔→笑顔の吹き出し）が出ていた。B'zアプリ側は大きな画像1枚だけでファビコン用の小さいサイズが無く、Safariが同じドメインの別アプリの絵を使ったとみている。履歴を最初（2026-05-03）まで見たが、サイズ別のアイコンやmanifestがあった跡は無かった。
+- ③出典：本人のスクショ（12/29 22:31）。
+- ④見てほしい点：公開ページの head に上の5行が出ているか。https://ai-z-lab.github.io/bz-setlist/icons/apple-touch-icon.png ・ /favicon.ico ・ /icons/favicon-32.png ・ /manifest.webmanifest が開けて、B'zロゴか。ブラウザのタブのアイコンがB'zロゴか。
+- ⑤状態：未対応
