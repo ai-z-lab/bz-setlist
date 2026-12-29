@@ -21,5 +21,10 @@ test('URLコピーは分類つき sub-copy-<分類> で数える', () => {
 });
 
 test('まとめて入れるボタンを「1件だけGoogleカレンダーに追加」と二重に数えない', () => {
-  assert.match(html, /a\[href\^="https:\/\/calendar\.google\.com\/"\]:not\(\[data-sub-feed\]\)/);
+  assert.match(html, /a\.calendarGcalLink\[href\^="https:\/\/calendar\.google\.com\/"\]/);
+});
+
+test('AndroidのGoogleカレンダー設定ページのボタンは sub-android-settings で数える（1件追加と混ぜない）', () => {
+  assert.match(html, /data-gc-settings="1" href="https:\/\/calendar\.google\.com\/calendar\/u\/0\/r\/settings\/addbyurl"/);
+  assert.match(html, /gcBeacon\("sub-android-settings"/);
 });
