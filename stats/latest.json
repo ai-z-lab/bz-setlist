@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-29T21:52:12Z",
+  "fetchedAt": "2026-12-29T23:03:33Z",
   "complete": true,
   "visits": 98,
   "eventCount": 279,
@@ -9,6 +9,14 @@
   "announceOpens": {
     "threads": 74,
     "x": 9
+  },
+  "calendarAdds": {
+    "live": 1,
+    "ticket": 0,
+    "payment": 0,
+    "goods": 0,
+    "all": 1,
+    "oneByOne": 0
   },
   "topReferrers": [
     {
