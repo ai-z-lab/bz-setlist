@@ -84,7 +84,7 @@ test('自分のカレンダーに入れるボタンの回数を分類ごとに�
   const ev = (path, count) => ({ path, count, event: true });
   const r = calendarAdds([
     ev('event-sub-payment', 2), ev('event-sub-payment-other', 1), ev('event-sub-copy-payment', 1),
-    ev('event-sub-live', 3), ev('event-sub-copy', 9), ev('event-gcal-one', 2), ev('event-ics-one', 1), ev('event-tab-calendar', 7),
+    ev('event-sub-live', 3), ev('event-sub-copy', 9), ev('event-gcal-one', 2), ev('event-ics-one', 1), ev('event-tab-calendar', 7), ev('event-sub-android-settings', 1),
   ]);
-  assert.deepEqual(r, { live: 3, ticket: 0, payment: 4, goods: 0, all: 0, oneByOne: 3 });
+  assert.deepEqual(r, { live: 3, ticket: 0, payment: 4, goods: 0, all: 0, oneByOne: 3, androidSettings: 1 });
 });

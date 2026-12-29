@@ -70,6 +70,8 @@ export function calendarAdds(events, sum = (l) => l.reduce((n, h) => n + h.count
     out[k] = sum(events.filter((h) => h.path === `event-sub-${k}` || h.path === `event-sub-${k}-other` || h.path === `event-sub-copy-${k}`));
   }
   out.oneByOne = sum(events.filter((h) => h.path === 'event-gcal-one' || h.path === 'event-ics-one'));
+  // Androidの「Googleカレンダーの設定ページを開く」（どの分類を入れたかは分からない）
+  out.androidSettings = sum(events.filter((h) => h.path === 'event-sub-android-settings'));
   return out;
 }
 
