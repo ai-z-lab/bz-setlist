@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-29T23:03:33Z",
+  "fetchedAt": "2026-12-30T01:53:17Z",
   "complete": true,
   "visits": 98,
   "eventCount": 279,
@@ -16,7 +16,8 @@
     "payment": 0,
     "goods": 0,
     "all": 1,
-    "oneByOne": 0
+    "oneByOne": 0,
+    "androidSettings": 0
   },
   "topReferrers": [
     {
