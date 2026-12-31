@@ -841,21 +841,6 @@ LOCATION:大阪 インテックス大阪
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-28-fm802-evening-tap-koshi-inaba@bz-setlist
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Asia/Tokyo:20261228T180000
-DTEND;TZID=Asia/Tokyo:20261228T180100
-SUMMARY:Koshi Inaba⁠‌​‌⁠｜稲葉浩志 FM802「EVENING TAP」
- 生出演
-DESCRIPTION:放送18:00〜21:00。稲葉浩志の出演は18:00台の予
- 定（12/28 公式発表）。\n種別：注意事項\nアーティスト
- ：Koshi Inaba\nツアー：FM802 EVENING TAP\n受付元：B'z公式サイ
- ト\nURL：https://www.bz-vermillion.com/news/261228.html\n出典：B'zセ
- ットリスト ai-z-lab.github.io/bz-setlist
-LOCATION:FM802（放送・RADIO CRAZYの会場から生出演）
-X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-29-countdown-japan-koshi-inaba-live@bz-setlist
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Asia/Tokyo:20261229T173500
@@ -913,25 +898,6 @@ DESCRIPTION:受付元：B’z TICKET（公式リセール）\n対象公演
  -vermillion.com/en5/\n出典：B'zセットリスト ai-z-lab.github.io/bz
  -setlist
 LOCATION:兵庫 1/9・1/10 GLION ARENA KOBE
-X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-nhk-kouhaku-koshi-inaba@bz-setlist
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Asia/Tokyo:20261231T220000
-DTEND;TZID=Asia/Tokyo:20261231T220100
-SUMMARY:Koshi Inaba⁠‌​‌⁠｜第77回NHK紅白歌合戦 稲葉浩
- 志ソロ初出場（22時台）
-DESCRIPTION:稲葉浩志の出番は22時台（12/30発表の最終タイ
- ムテーブルの「22:00ごろ〜」の枠。石川さゆりの次、玉
- 置浩二の前）。特別企画で「タッチ」を披露。分単位
- の時刻は出ていないため、22:00から入れています。番組
- は19:20〜23:45。NHK ONEで同時・見逃し配信あり。\n種別：
- 注意事項\nアーティスト：Koshi Inaba\nツアー：第77回NHK紅
- 白歌合戦\n受付元：公式サイト\nURL：https://bz-vermillion.com
- /news/261113.html\n出典：B'zセットリスト ai-z-lab.github.io/bz-se
- tlist
-LOCATION:NHK（放送）
 X-BZSETLIST-ORIGIN:ai-z-lab.github.io/bz-setlist
 END:VEVENT
 BEGIN:VEVENT
