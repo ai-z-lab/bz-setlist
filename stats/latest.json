@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "timezone": "Asia/Tokyo",
-  "fetchedAt": "2026-12-31T01:43:57Z",
+  "fetchedAt": "2026-12-31T20:59:29Z",
   "complete": true,
-  "visits": 14,
-  "eventCount": 38,
+  "visits": 22,
+  "eventCount": 46,
   "playlistClicks": 0,
   "announceOpens": {
-    "threads": 1,
-    "x": 3
+    "threads": 13,
+    "x": 0
   },
   "calendarAdds": {
-    "live": 0,
-    "ticket": 0,
-    "payment": 0,
-    "goods": 0,
+    "live": 1,
+    "ticket": 1,
+    "payment": 1,
+    "goods": 1,
     "all": 0,
     "oneByOne": 0,
     "androidSettings": 0
   },
   "topReferrers": [
     {
-      "name": "(なし・直接)",
-      "count": 8
-    },
-    {
-      "name": "t.co",
-      "count": 5
-    },
-    {
       "name": "l.threads.com",
+      "count": 14
+    },
+    {
+      "name": "(なし・直接)",
+      "count": 7
+    },
+    {
+      "name": "chatgpt.com",
       "count": 1
     }
   ],
@@ -38,7 +38,7 @@
       "path": "/bz-setlist",
       "title": "B'z Live Calendar & Setlist",
       "event": false,
-      "count": 14
+      "count": 22
     }
   ],
   "events": [
@@ -46,131 +46,77 @@
       "path": "event-howto-open",
       "title": "使い方を開いた",
       "event": true,
-      "count": 6
-    },
-    {
-      "path": "event-from-x",
-      "title": "Xの告知から開いた",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-tab-shows",
-      "title": "タブ：セトリ（公演別）",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-update-jump-2026-12-29-inaba-cdj-makuhari",
-      "title": "更新から公演へ：12.29（火） 幕張メッセ",
-      "event": true,
-      "count": 3
-    },
-    {
-      "path": "event-tour-enV",
-      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
-      "event": true,
-      "count": 2
+      "count": 15
     },
     {
       "path": "event-from-threads",
       "title": "Threadsの告知から開いた",
       "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-09-22-env-tsuyama",
-      "title": "公演を表示：9.22（火・祝）｜岡山県｜津山文化センター",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-09-23-env-tsuyama",
-      "title": "公演を表示：9.23（水・祝）｜岡山県｜津山文化センター",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-10-04-env-gunma",
-      "title": "公演を表示：10.4（日）｜群馬県｜美喜仁桐生文化会館 シルクホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-10-18-env-ibaraki",
-      "title": "公演を表示：10.18（日）｜茨城県｜ザ・ヒロサワ・シティ会館 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-10-24-env-tochigi",
-      "title": "公演を表示：10.24（土）｜栃木県｜栃木県総合文化センター メインホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-11-22-env-sendai",
-      "title": "公演を表示：11.22（日）｜宮城｜仙台サンプラザホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-11-28-env-wakayama",
-      "title": "公演を表示：11.28（土）｜和歌山｜和歌山県民文化会館 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-11-30-env-kyoto",
-      "title": "公演を表示：11.30（月）｜京都｜ロームシアター京都 メインホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-04-env-matsuyama",
-      "title": "公演を表示：12.4（金）｜愛媛｜松山市民会館 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-06-env-takamatsu",
-      "title": "公演を表示：12.6（日）｜香川｜レクザムホール 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-11-env-tsu",
-      "title": "公演を表示：12.11（金）｜三重｜三重県文化会館 大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-13-env-gifu",
-      "title": "公演を表示：12.13（日）｜岐阜｜長良川国際会議場 メインホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-18-env-fukui",
-      "title": "公演を表示：12.18（金）｜福井｜福井フェニックス・プラザ エルピス大ホール",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-show-2026-12-20-env-ishikawa",
-      "title": "公演を表示：12.20（日）｜石川｜本多の森 北電ホール",
-      "event": true,
-      "count": 1
+      "count": 13
     },
     {
       "path": "event-tab-calendar",
       "title": "タブ：カレンダー",
       "event": true,
+      "count": 3
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-ALL",
+      "title": "カレンダー分類：すべて",
+      "event": true,
       "count": 1
     },
     {
-      "path": "event-tab-songs",
-      "title": "タブ：曲別ランキング",
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-cal-filter-artist",
+      "title": "カレンダー絞り込み（アーティスト）",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-cal-filter-type",
+      "title": "カレンダー絞り込み（種類）",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-goods",
+      "title": "カレンダー購読：グッズ",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-live",
+      "title": "カレンダー購読：公演",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-payment",
+      "title": "自分のカレンダーに入れる：入金期限",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-sub-ticket",
+      "title": "カレンダー購読：チケット",
       "event": true,
       "count": 1
     },
@@ -181,20 +127,14 @@
       "count": 1
     },
     {
-      "path": "event-tour-COUNTDOWN JAPAN 26/27",
-      "title": "ツアー：COUNTDOWN JAPAN 26/272026",
+      "path": "event-tour-enV",
+      "title": "ツアー：稲葉浩志 ～enV～2026-2027",
       "event": true,
       "count": 1
     },
     {
-      "path": "event-tour-INABA/SALAS 2025",
-      "title": "ツアー：INABA/SALAS 20252025",
-      "event": true,
-      "count": 1
-    },
-    {
-      "path": "event-tour-TMG SAYONARA",
-      "title": "ツアー：TMG SAYONARA2026",
+      "path": "event-tour-RADIO CRAZY 2026",
+      "title": "ツアー：RADIO CRAZY 20262026",
       "event": true,
       "count": 1
     }
