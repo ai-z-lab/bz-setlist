@@ -32,6 +32,11 @@ test('7日たったらNEWは消える', () => {
   assert.equal(isNew({ date: '2027-01-02', added: '2027-01-02' }), true);
 });
 
+test('掲載6日目はNEW、8日目はNEWなし（#460）', () => {
+  assert.equal(at('2027-01-07T12:00:00+09:00')({ date: '2027-01-01', added: '2027-01-01' }), true);
+  assert.equal(at('2027-01-09T12:00:00+09:00')({ date: '2027-01-01', added: '2027-01-01' }), false);
+});
+
 test('added が無ければ発表日で数える', () => {
   const isNew = at('2027-01-02T09:00:00+09:00');
   assert.equal(isNew({ date: '2026-12-30' }), true);
