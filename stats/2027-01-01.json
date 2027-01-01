@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Tokyo",
+  "fetchedAt": "2027-01-01T21:24:50Z",
+  "complete": true,
+  "visits": 11,
+  "eventCount": 14,
+  "playlistClicks": 0,
+  "announceOpens": {
+    "threads": 0,
+    "x": 0
+  },
+  "calendarAdds": {
+    "live": 0,
+    "ticket": 0,
+    "payment": 0,
+    "goods": 0,
+    "all": 0,
+    "oneByOne": 0,
+    "androidSettings": 0
+  },
+  "topReferrers": [
+    {
+      "name": "(なし・直接)",
+      "count": 10
+    },
+    {
+      "name": "bing.com",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "path": "/bz-setlist",
+      "title": "B'z Live Calendar & Setlist",
+      "event": false,
+      "count": 11
+    }
+  ],
+  "events": [
+    {
+      "path": "event-tab-calendar",
+      "title": "タブ：カレンダー",
+      "event": true,
+      "count": 5
+    },
+    {
+      "path": "event-cal-category-ALL",
+      "title": "カレンダー分類：すべて",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-howto-open",
+      "title": "使い方を開いた",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-tab-shows",
+      "title": "タブ：セトリ（公演別）",
+      "event": true,
+      "count": 2
+    },
+    {
+      "path": "event-cal-category-live",
+      "title": "カレンダー分類：ライブ日程",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tab-news",
+      "title": "タブ：ニュース",
+      "event": true,
+      "count": 1
+    },
+    {
+      "path": "event-tour-ALL",
+      "title": "ツアー：全部",
+      "event": true,
+      "count": 1
+    }
+  ]
+}
